@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "collection": "Core Indian consumer-dispute reference statutes",
+  "retrieved_at_utc": "2026-11-24T19:47:01.854904+00:00",
+  "documents": [
+    {
+      "title": "The Consumer Protection Act, 2019",
+      "date": "2019-08-09",
+      "document_as_of": "2026-09-01",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+      "source_record_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/15256",
+      "local_filename": "consumer_protection_act_2019_as_on_2026-09-01.pdf",
+      "publisher": "India Code, Government of India",
+      "court": null,
+      "retrieved_at_utc": "2026-11-24T19:47:01.854904+00:00",
+      "terms_availability": {
+        "availability": "Public official reference PDF; no credentials or term acceptance used",
+        "document_specific_open_license": null,
+        "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+      },
+      "http_status": 200,
+      "final_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+      "status": "downloaded",
+      "bytes": 627796,
+      "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+      "pages": 42,
+      "scope_note": "The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage."
+    },
+    {
+      "title": "The Real Estate (Regulation and Development) Act, 2016",
+      "date": "2016-03-25",
+      "gazette_publication_date": "2016-03-26",
+      "source_page_publication_date": "2025-09-12",
+      "document_as_of": null,
+      "publisher": "Government of Maharashtra, Housing Department (Gazette of India reproduction)",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s30bf727e907c5fc9d5356f11e4c45d613/uploads/2025/09/202509122034412027.pdf",
+      "source_record_url": "https://housing.maharashtra.gov.in/en/document/the-real-estate-regulation-and-development-act-2016/",
+      "local_filename": "real_estate_regulation_development_act_2016_original_gazette.pdf",
+      "historical_reference": true,
+      "status": "downloaded",
+      "http_status": 200,
+      "final_url": "https://cdnbbsr.s3waas.gov.in/s30bf727e907c5fc9d5356f11e4c45d613/uploads/2025/09/202509122034412027.pdf",
+      "bytes": 576388,
+      "sha256": "312d8c92bb8a3be7b915281197f65e45b8951af53bcb32548d434067b6591127",
+      "pages": 39,
+      "retrieved_at_utc": "2026-11-24T19:57:01.600811+00:00",
+      "scope_note": "Original enactment/Gazette text as hosted by an official state department. Not represented as consolidated current law; amendment and commencement coverage require separate verification.",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or term acceptance required",
+        "policy_url": "https://housing.maharashtra.gov.in/en/website-policies/",
+        "document_specific_open_license": null,
+        "note": "No document-specific open licence asserted; source and publication provenance preserved. Public access does not by itself establish unrestricted reuse."
+      }
+    },
+    {
+      "title": "The Consumer Protection Act, 1986 (historical reference copy)",
+      "date": "1986-12-24",
+      "document_as_of": null,
+      "historical_reference": true,
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3194cf6c2de8e00c05fcf16c498adc7bf/uploads/2021/08/2021081463.pdf",
+      "source_record_url": "https://haryanafood.gov.in/document/the-consumer-protection-act-1986/",
+      "source_page_last_updated": "2021-08-14",
+      "local_filename": "consumer_protection_act_1986_historical.pdf",
+      "publisher": "Food, Civil Supplies and Consumer Affairs Department, Government of Haryana",
+      "court": null,
+      "retrieved_at_utc": "2026-11-24T20:03:05.592063+00:00",
+      "status": "downloaded",
+      "http_status": 200,
+      "final_url": "https://cdnbbsr.s3waas.gov.in/s3194cf6c2de8e00c05fcf16c498adc7bf/uploads/2021/08/2021081463.pdf",
+      "bytes": 100127,
+      "sha256": "acade8c9920682c2ee9649a84a78c8503b0ba7d048e423b940330a083463f30b",
+      "pages": 22,
+      "scope_note": "Historical reference text. The file has no verified consolidation/as-of date; do not treat the website upload date as amendment coverage or apply it as current law.",
+      "terms_availability": {
+        "availability": "Public official PDF; no authentication or agreement required",
+        "policy_url": "https://haryanafood.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "note": "Official source and attribution retained; no blanket open licence asserted."
+      }
+    }
+  ],
+  "failed_source_attempts": [
+    {
+      "title": "The Real Estate (Regulation and Development) Act, 2016",
+      "date": "2016-03-25",
+      "document_as_of": "2026-05-15",
+      "source_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_17_19_00033_201616_1517807328405&filename=a2016-16.pdf&type=actfile",
+      "source_record_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2158",
+      "local_filename": "real_estate_regulation_development_act_2016_as_on_2026-05-15.pdf",
+      "publisher": "India Code, Government of India",
+      "court": null,
+      "retrieved_at_utc": "2026-11-24T19:47:01.854904+00:00",
+      "terms_availability": {
+        "availability": "Public official reference PDF; no credentials or term acceptance used",
+        "document_specific_open_license": null,
+        "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+      },
+      "status": "blocked",
+      "error": "HTTPSConnectionPool(host='upload.indiacode.nic.in', port=443): Max retries exceeded with url: /showfile?actid=AC_CEN_17_19_00033_201616_1517807328405&filename=a2016-16.pdf&type=actfile (Caused by ConnectTimeoutError(<HTTPSConnection(host='upload.indiacode.nic.in', port=443) at 0x7044a3a14690>, 'Connection to upload.indiacode.nic.in timed out. (connect timeout=40)'))"
+    },
+    {
+      "title": "The Real Estate (Regulation and Development) Act, 2016",
+      "date": "2016-03-25",
+      "publisher": "India Code, Government of India",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2158/4/A2016-16.pdf",
+      "local_filename": "real_estate_regulation_development_act_2016.pdf",
+      "historical_reference": false,
+      "retrieved_at_utc": "2026-11-24T19:54:12.326373+00:00",
+      "document_as_of": null,
+      "terms_availability": {
+        "availability": "Public official PDF, no credentials or acceptance required",
+        "document_specific_open_license": null,
+        "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse."
+      },
+      "status": "blocked",
+      "error": "HTTPSConnectionPool(host='www.indiacode.nic.in', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "title": "The Consumer Protection Act, 1986",
+      "date": "1986-12-24",
+      "publisher": "India Code, Government of India",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/5743/1/cons_pr_act_1986.pdf",
+      "local_filename": "consumer_protection_act_1986_historical.pdf",
+      "historical_reference": true,
+      "retrieved_at_utc": "2026-11-24T19:54:12.326373+00:00",
+      "document_as_of": null,
+      "terms_availability": {
+        "availability": "Public official PDF, no credentials or acceptance required",
+        "document_specific_open_license": null,
+        "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse."
+      },
+      "status": "blocked",
+      "error": "HTTPSConnectionPool(host='www.indiacode.nic.in', port=443): Read timed out. (read timeout=20)",
+      "resolved_by_alternative_source_url": "https://cdnbbsr.s3waas.gov.in/s3194cf6c2de8e00c05fcf16c498adc7bf/uploads/2021/08/2021081463.pdf"
+    }
+  ],
+  "downloaded_count": 3,
+  "coverage_note": "Three official reference snapshots. Consumer Protection Act 1986 is historical with unverified consolidation date; RERA is the original Gazette enactment; Consumer Protection Act 2019 retains its printed as-of date. State rules and subsequent amendments are not comprehensively collected.",
+  "completed_at_utc": "2026-11-24T20:03:05.592425+00:00"
+}

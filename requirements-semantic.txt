@@ -1,0 +1,17 @@
+# Optional local semantic scenario retrieval; existing classifier pins stay unchanged.
+-r requirements-app.txt
+onnxruntime==1.32.0
+tokenizers==0.23.3
+# Resolved optional runtime dependencies, recorded after a clean pip check.
+flatbuffers==25.12.19
+packaging==26.4
+protobuf==7.36.2
+huggingface-hub==2.5.0
+filelock==4.3.1
+fsspec==2026.9.0
+hf-xet==1.8.0
+httpx2==2.16.2
+httpcore2==2.16.2
+pyyaml==6.0.4
+tqdm==4.70.1
+truststore==0.10.5

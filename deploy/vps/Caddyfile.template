@@ -1,0 +1,20 @@
+# Replace API_HOST with the selected API hostname. This is a site fragment:
+# merge it into an existing Caddy configuration; do not overwrite other sites.
+API_HOST {
+    @api path /api/*
+    handle @api {
+        header Cache-Control "no-store, no-transform"
+        reverse_proxy 127.0.0.1:3000 {
+            flush_interval -1
+            transport http {
+                dial_timeout 5s
+                response_header_timeout 30s
+                read_timeout 12m
+                write_timeout 12m
+            }
+        }
+    }
+    handle {
+        respond "Not found" 404
+    }
+}

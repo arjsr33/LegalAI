@@ -1,0 +1,713 @@
+{
+  "retrieved_at_utc": "2026-11-27T09:51:30.098702+00:00",
+  "dataset": "Indian Supreme Court Judgments — public metadata only",
+  "publisher": "Dattam Labs",
+  "registry_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+  "documentation_url": "https://github.com/vanga/indian-supreme-court-judgments",
+  "license": "CC-BY-4.0",
+  "attribution": "Indian Supreme Court Judgments, Dattam Labs / AWS Open Data; judgments sourced from eCourts / Supreme Court of India.",
+  "rights_notes": [
+    "Publisher registry and repository identify CC BY 4.0. Preserve attribution, source URLs and retrieval date.",
+    "Metadata download is not verified current law, relevance annotation or ground truth for scenario explanations.",
+    "Source labels and disposal metadata are not independent legal advice or predicted entitlement.",
+    "No judgment PDF, TAR archive, website workspace or frozen training artifact is modified by this script."
+  ],
+  "scope": "metadata/parquet/*.parquet only; English and regional PDF archives excluded",
+  "object_count": 77,
+  "total_bytes": 48614001,
+  "objects": [
+    {
+      "key": "metadata/parquet/year=1950/metadata.parquet",
+      "bytes": 60343,
+      "etag": "\"79c7e055461ef1079e4afbc14fbdf294\"",
+      "last_modified": "2026-04-11T05:46:06.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1950/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1950/metadata.parquet",
+      "sha256": "d0e8bb3eb4c266fa8abb0ee0294b7831dac4da8425eaa092e6b632eefa85f44a"
+    },
+    {
+      "key": "metadata/parquet/year=1951/metadata.parquet",
+      "bytes": 85845,
+      "etag": "\"e9fea03e57c1551445d0f17d936f98da\"",
+      "last_modified": "2026-04-11T05:46:06.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1951/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1951/metadata.parquet",
+      "sha256": "e6ce04687e9005403a1c26734e970320b7ffd83a589bd1ad80a9c5f8f5ac5ead"
+    },
+    {
+      "key": "metadata/parquet/year=1952/metadata.parquet",
+      "bytes": 129660,
+      "etag": "\"693ccb6d37d9b93490d4b0a18b8f7ed4\"",
+      "last_modified": "2026-04-11T05:46:07.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1952/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1952/metadata.parquet",
+      "sha256": "d5ecad30fddae8bd9b76e876e07dd04164dc264bf7c262e9e1027080225eb7c3"
+    },
+    {
+      "key": "metadata/parquet/year=1953/metadata.parquet",
+      "bytes": 157920,
+      "etag": "\"b691dc0cded0cf43df82994db8ba88cb\"",
+      "last_modified": "2026-04-11T05:46:07.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1953/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1953/metadata.parquet",
+      "sha256": "fb8be1c341b1cc3f37b216ee86c4eac558e346562157a71258553a2fd37e5b2a"
+    },
+    {
+      "key": "metadata/parquet/year=1954/metadata.parquet",
+      "bytes": 202216,
+      "etag": "\"39efc98ee708f8dbc142d8ca6793d243\"",
+      "last_modified": "2026-04-11T05:46:07.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1954/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1954/metadata.parquet",
+      "sha256": "ed6c975b33a6a1da6b7d734a44c1a2378e50a5a97efc2718b874df04c4f70ed1"
+    },
+    {
+      "key": "metadata/parquet/year=1955/metadata.parquet",
+      "bytes": 207350,
+      "etag": "\"997f01347bf0e26fa926da78ebe16009\"",
+      "last_modified": "2026-04-11T06:00:11.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1955/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1955/metadata.parquet",
+      "sha256": "2d287f8ebfd4099d374fa799ff828b8e144dc2866e8e8b5124fd0952351f524c"
+    },
+    {
+      "key": "metadata/parquet/year=1956/metadata.parquet",
+      "bytes": 102049,
+      "etag": "\"2effd452fbfe7a49c8eac1aad7f9694b\"",
+      "last_modified": "2026-04-11T06:00:10.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1956/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1956/metadata.parquet",
+      "sha256": "ac3cd3d2ec5248d43d82ea63e0a1ec5338fde4f7408539d1d4231bc8e5c39fd9"
+    },
+    {
+      "key": "metadata/parquet/year=1957/metadata.parquet",
+      "bytes": 160867,
+      "etag": "\"e620ef78886b17988e4b7cf34e1de20e\"",
+      "last_modified": "2026-04-11T06:00:11.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1957/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1957/metadata.parquet",
+      "sha256": "db07168dbd017994e7768808663b68b188fb8c12e52e70ea24dc9093e7ca2ee4"
+    },
+    {
+      "key": "metadata/parquet/year=1958/metadata.parquet",
+      "bytes": 247463,
+      "etag": "\"b92ad7a5e8b648035307315b98e9cf0a\"",
+      "last_modified": "2026-04-11T06:00:11.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1958/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1958/metadata.parquet",
+      "sha256": "956ed697c907fbc7ef8155c5b1a467c7413f6a7f7301d803e61068ab9b4934da"
+    },
+    {
+      "key": "metadata/parquet/year=1959/metadata.parquet",
+      "bytes": 339910,
+      "etag": "\"2eeceee8ab46fd4974b422708624600b\"",
+      "last_modified": "2026-04-11T06:00:12.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1959/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1959/metadata.parquet",
+      "sha256": "2071efdc893471671c309a7d2207964af088f804c93cdfaf45f4efa4e5bc3257"
+    },
+    {
+      "key": "metadata/parquet/year=1960/metadata.parquet",
+      "bytes": 436468,
+      "etag": "\"6eeee80a9286fa998db623aa4e5ccd5c\"",
+      "last_modified": "2026-04-11T06:35:04.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1960/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1960/metadata.parquet",
+      "sha256": "c3b5aa60b3498ce58848c65cb03e8cb3d5db3dd1d69ce1e7fb03288fe9bdaea8"
+    },
+    {
+      "key": "metadata/parquet/year=1961/metadata.parquet",
+      "bytes": 598048,
+      "etag": "\"cb1fc3d82a5acfa2b0bb532780f8f719\"",
+      "last_modified": "2026-04-11T06:35:01.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1961/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1961/metadata.parquet",
+      "sha256": "a61131fd734a09d7ba42b5339a4e296f0ed02f4f5a71ae14a6400d4acf2e041c"
+    },
+    {
+      "key": "metadata/parquet/year=1962/metadata.parquet",
+      "bytes": 780567,
+      "etag": "\"ffde890653c185f246deb876479215e4\"",
+      "last_modified": "2026-04-11T06:35:05.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1962/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1962/metadata.parquet",
+      "sha256": "a67e85b5ffa0374e6958dab6e5891fb4a365cbd168a5081340c13843aaeeac58"
+    },
+    {
+      "key": "metadata/parquet/year=1963/metadata.parquet",
+      "bytes": 597369,
+      "etag": "\"5e49de95d2047acf67dfc08871a6576c\"",
+      "last_modified": "2026-04-11T06:35:03.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1963/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1963/metadata.parquet",
+      "sha256": "7c7843769e3090adcb4ef469723ec77d37bec07a130813cce7ed4491c7f19c21"
+    },
+    {
+      "key": "metadata/parquet/year=1964/metadata.parquet",
+      "bytes": 653717,
+      "etag": "\"5c4b96e0a512390db87bcb0ee3414580\"",
+      "last_modified": "2026-04-11T06:35:02.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1964/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1964/metadata.parquet",
+      "sha256": "88c330749a775f582648cd86a6e9764b352c3269ba3a50622ca9fbe004b30e1b"
+    },
+    {
+      "key": "metadata/parquet/year=1965/metadata.parquet",
+      "bytes": 494417,
+      "etag": "\"e8b0d76ca0d38ab9bf0644185013464b\"",
+      "last_modified": "2026-04-11T07:05:02.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1965/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1965/metadata.parquet",
+      "sha256": "a4a62d60d7d1e8587092d04541899e18e981e1105b6e31ca1482677a215c9c1e"
+    },
+    {
+      "key": "metadata/parquet/year=1966/metadata.parquet",
+      "bytes": 524300,
+      "etag": "\"7319b86e7874fd925dec4489e86ff7cc\"",
+      "last_modified": "2026-04-11T07:04:59.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1966/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1966/metadata.parquet",
+      "sha256": "c1ea84b4d794c8da21d8855fc498075a9e0f4b0a3fb69fe4aff9f73283be04c2"
+    },
+    {
+      "key": "metadata/parquet/year=1967/metadata.parquet",
+      "bytes": 500330,
+      "etag": "\"3ec2aa4a9c13a7362862e192f18d9858\"",
+      "last_modified": "2026-04-11T07:05:00.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1967/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1967/metadata.parquet",
+      "sha256": "c3dcefecbd4ed34b5a5d89b5b115ed517f744fbe941693075d0d6ab9aac654a1"
+    },
+    {
+      "key": "metadata/parquet/year=1968/metadata.parquet",
+      "bytes": 556969,
+      "etag": "\"ecf5e7d55a114fd1165acbe259ef64a7\"",
+      "last_modified": "2026-04-11T07:05:01.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1968/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1968/metadata.parquet",
+      "sha256": "7486ae5cbd5f4f6ac0cbcd98b8ed22541cdb5554fd9e7f898de1f643f0f6e3dc"
+    },
+    {
+      "key": "metadata/parquet/year=1969/metadata.parquet",
+      "bytes": 640437,
+      "etag": "\"a5213622fdc692ba80a494de88ece225\"",
+      "last_modified": "2026-04-11T07:05:01.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1969/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1969/metadata.parquet",
+      "sha256": "2d053c9c2edd7f1cd4400aa19395dd4b64df891222d3805f3b8b848502d5bcff"
+    },
+    {
+      "key": "metadata/parquet/year=1970/metadata.parquet",
+      "bytes": 576460,
+      "etag": "\"612317025b296470e2e22a6e9a99bf6e\"",
+      "last_modified": "2026-04-11T07:26:19.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1970/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1970/metadata.parquet",
+      "sha256": "242a4d279e2a3d7fc75bcdabefadc25ff3352709ffb457bf79a00d5e97b77385"
+    },
+    {
+      "key": "metadata/parquet/year=1971/metadata.parquet",
+      "bytes": 609078,
+      "etag": "\"26242da1b0fd3298c514af0ce1c6d123\"",
+      "last_modified": "2026-04-11T07:26:23.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1971/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1971/metadata.parquet",
+      "sha256": "0f5a541e435395dab246372d94099854ba97e0a698b4ddfe9876825faff53d66"
+    },
+    {
+      "key": "metadata/parquet/year=1972/metadata.parquet",
+      "bytes": 549405,
+      "etag": "\"64e2bf35b43eb56b2b45f377121d075c\"",
+      "last_modified": "2026-04-11T07:26:23.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1972/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1972/metadata.parquet",
+      "sha256": "8d6821b9ebd604dbafe297606d6974346e348380ff59b066b07e64e7e7f76669"
+    },
+    {
+      "key": "metadata/parquet/year=1973/metadata.parquet",
+      "bytes": 534976,
+      "etag": "\"1fbed43357467dfbca723664468afdfd\"",
+      "last_modified": "2026-04-11T07:26:23.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1973/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1973/metadata.parquet",
+      "sha256": "23dadb7b25809e77e8d6976a476b2e002d863eef2ee736f2cfac1e96a99da662"
+    },
+    {
+      "key": "metadata/parquet/year=1974/metadata.parquet",
+      "bytes": 507287,
+      "etag": "\"553a58a3c397c4625bbca68c68c39496\"",
+      "last_modified": "2026-04-11T07:26:21.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1974/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1974/metadata.parquet",
+      "sha256": "0cf10d4e8a51bcd08e4dc55f4fd571d09294d57359106d34e1a7e92c824d618e"
+    },
+    {
+      "key": "metadata/parquet/year=1975/metadata.parquet",
+      "bytes": 588641,
+      "etag": "\"21b44e78d0c50c5aa450522f326e7ad6\"",
+      "last_modified": "2026-04-11T07:54:53.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1975/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1975/metadata.parquet",
+      "sha256": "1330a46185e52374edde8efd088575e88bf4d1d19b4fd505d89ad4498972df6b"
+    },
+    {
+      "key": "metadata/parquet/year=1976/metadata.parquet",
+      "bytes": 612008,
+      "etag": "\"0fb23d018e372bce9300a7ecb4225288\"",
+      "last_modified": "2026-04-11T07:54:53.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1976/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1976/metadata.parquet",
+      "sha256": "38c54a514bb546e0051f18b3c094e275f4cfcee85cb7454c572074f46fe79609"
+    },
+    {
+      "key": "metadata/parquet/year=1977/metadata.parquet",
+      "bytes": 483843,
+      "etag": "\"78273f860c2ae4d9359fbef5cb3fa4d2\"",
+      "last_modified": "2026-04-11T07:54:50.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1977/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1977/metadata.parquet",
+      "sha256": "e284dc634ada2264fd1f864d29514312104bf5143dcf4fc2292d823858de0da0"
+    },
+    {
+      "key": "metadata/parquet/year=1978/metadata.parquet",
+      "bytes": 417343,
+      "etag": "\"ba6cf663298c7030099eff301fac8aed\"",
+      "last_modified": "2026-04-11T07:54:51.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1978/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1978/metadata.parquet",
+      "sha256": "781e35f41f7f281f4d9b60aac8e037ea56208db61cfdaf7de45c9ec6fe4d3889"
+    },
+    {
+      "key": "metadata/parquet/year=1979/metadata.parquet",
+      "bytes": 477605,
+      "etag": "\"f10cb6bee8f57aa75e9a93c530ce1ab1\"",
+      "last_modified": "2026-04-11T07:54:53.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1979/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1979/metadata.parquet",
+      "sha256": "317ba6d5755df3da1fcb16090ce4e646505330ff52d2190defd539c1aaf0f87b"
+    },
+    {
+      "key": "metadata/parquet/year=1980/metadata.parquet",
+      "bytes": 458668,
+      "etag": "\"c8951ab4a63e13e35559f8788bbce000\"",
+      "last_modified": "2026-04-11T09:20:17.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1980/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1980/metadata.parquet",
+      "sha256": "d0c820daefeb68492bee6b0bdcbe425afa1920b67309f73cee5efc9719a9c70e"
+    },
+    {
+      "key": "metadata/parquet/year=1981/metadata.parquet",
+      "bytes": 362477,
+      "etag": "\"5daa610839db7e90bbc853da191bcd03\"",
+      "last_modified": "2026-04-11T09:20:16.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1981/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1981/metadata.parquet",
+      "sha256": "d6a98df2321ff19fa8d2d3bffaae69b194ae6f8ce9c5c8f0c2a3808a977b6f95"
+    },
+    {
+      "key": "metadata/parquet/year=1982/metadata.parquet",
+      "bytes": 232025,
+      "etag": "\"72cd9d3005b91afa477aa67e0068cfe9\"",
+      "last_modified": "2026-04-11T09:20:16.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1982/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1982/metadata.parquet",
+      "sha256": "b194efd99349a7ced448ddf60eec367a6dcde76b15326ebb0ffeba692dfee9a3"
+    },
+    {
+      "key": "metadata/parquet/year=1983/metadata.parquet",
+      "bytes": 289003,
+      "etag": "\"c56ebd7cdaf8567bee67a36c4187ea17\"",
+      "last_modified": "2026-04-11T09:20:15.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1983/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1983/metadata.parquet",
+      "sha256": "73569a0f3d563bf685f409bc2527393280d3380b8a7a9eaf66a7a1676bac357f"
+    },
+    {
+      "key": "metadata/parquet/year=1984/metadata.parquet",
+      "bytes": 363223,
+      "etag": "\"24e9c744b7f17fcd002971018fda831b\"",
+      "last_modified": "2026-04-11T09:20:17.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1984/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1984/metadata.parquet",
+      "sha256": "b679f58d270541127f64ce9b37c9123784c7bf1ba889e516b9c2ed739aa5a0d1"
+    },
+    {
+      "key": "metadata/parquet/year=1985/metadata.parquet",
+      "bytes": 435731,
+      "etag": "\"f4ae3f2c00286c16e9e3328b0f98e98a\"",
+      "last_modified": "2026-04-11T09:45:30.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1985/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1985/metadata.parquet",
+      "sha256": "de9687979382cc000dccd8e8a19ac411285d5108158aa3ddc82ca99885dce089"
+    },
+    {
+      "key": "metadata/parquet/year=1986/metadata.parquet",
+      "bytes": 322638,
+      "etag": "\"e1b94050d5449fae5477cdbbf07f5b1e\"",
+      "last_modified": "2026-04-11T09:45:30.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1986/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1986/metadata.parquet",
+      "sha256": "5be4e806ececfed59637ccca269f220434bd5b32fb8b3aa1c7418d4d5aa08940"
+    },
+    {
+      "key": "metadata/parquet/year=1987/metadata.parquet",
+      "bytes": 503330,
+      "etag": "\"81a7d6189c1410e24a90da3f9f156f35\"",
+      "last_modified": "2026-04-11T09:45:34.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1987/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1987/metadata.parquet",
+      "sha256": "1a993b3e4f8a3ab5dd57bc915dbb0d759503159dc267e8e430151fc32434c164"
+    },
+    {
+      "key": "metadata/parquet/year=1988/metadata.parquet",
+      "bytes": 576844,
+      "etag": "\"1681552bd6afe048a1d832987b5f8386\"",
+      "last_modified": "2026-04-11T09:45:33.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1988/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1988/metadata.parquet",
+      "sha256": "9806efb7132bb3edb50697a5643e085d65dab94b8957623d0b3dc0e0f0aacfb4"
+    },
+    {
+      "key": "metadata/parquet/year=1989/metadata.parquet",
+      "bytes": 450064,
+      "etag": "\"729237aea466c22dd8e29a2f84f6fa8f\"",
+      "last_modified": "2026-04-11T09:45:34.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1989/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1989/metadata.parquet",
+      "sha256": "ff0256b951cdcd19d86938c270a101409951dab812f6c5e1769a2e10ed74c256"
+    },
+    {
+      "key": "metadata/parquet/year=1990/metadata.parquet",
+      "bytes": 456319,
+      "etag": "\"aebac12ef4657adb7d46f94c42f32110\"",
+      "last_modified": "2026-04-11T10:16:58.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1990/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1990/metadata.parquet",
+      "sha256": "69638f0105752f2dee8db9941e8591745d5e0c231c527b8df557ace0c7b0cf81"
+    },
+    {
+      "key": "metadata/parquet/year=1991/metadata.parquet",
+      "bytes": 402055,
+      "etag": "\"b42d9d96a1674677769df1e15469c380\"",
+      "last_modified": "2026-04-11T10:17:00.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1991/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1991/metadata.parquet",
+      "sha256": "d808edc4de32b2dfc366389f3dc252b7a6d3de155a9268b719d393d109c365f1"
+    },
+    {
+      "key": "metadata/parquet/year=1992/metadata.parquet",
+      "bytes": 412490,
+      "etag": "\"2b3f881b489493857c8c0be830160eb2\"",
+      "last_modified": "2026-04-11T10:16:59.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1992/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1992/metadata.parquet",
+      "sha256": "f352f9a193e3f8018b504e1271d9bc95914ddf3401aba007e66fa1522d6cdbe3"
+    },
+    {
+      "key": "metadata/parquet/year=1993/metadata.parquet",
+      "bytes": 449994,
+      "etag": "\"57c4b642d41b80f493c4fd7822e83185\"",
+      "last_modified": "2026-04-11T10:17:00.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1993/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1993/metadata.parquet",
+      "sha256": "e792d3db6f7109430a7c4ff1db15b9c7bdd33f54b4063624d60356451e17115d"
+    },
+    {
+      "key": "metadata/parquet/year=1994/metadata.parquet",
+      "bytes": 706203,
+      "etag": "\"cd99215871b142ab18fc424624cb254b\"",
+      "last_modified": "2026-04-11T10:17:01.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1994/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1994/metadata.parquet",
+      "sha256": "9faa01554f569bd8117612299366365900139d5ca69177922930ece64e5bbbf9"
+    },
+    {
+      "key": "metadata/parquet/year=1995/metadata.parquet",
+      "bytes": 1033814,
+      "etag": "\"3de9a4bcbb678d305d7b74f11fe60334\"",
+      "last_modified": "2026-04-11T11:06:23.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1995/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1995/metadata.parquet",
+      "sha256": "6879a927a5776d30e2c50098f58191596f930e0c95098bd37e30ad536a4a2b5e"
+    },
+    {
+      "key": "metadata/parquet/year=1996/metadata.parquet",
+      "bytes": 1765084,
+      "etag": "\"9448e5038f8e7db0800af26b8fc14f56\"",
+      "last_modified": "2026-04-11T11:06:25.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1996/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1996/metadata.parquet",
+      "sha256": "ac8fc75e69cdb63d9856491ad46842fa4295fc93c8c300e1a76c260ce67d3ff1"
+    },
+    {
+      "key": "metadata/parquet/year=1997/metadata.parquet",
+      "bytes": 971590,
+      "etag": "\"70232213ddb1a3ef771421a13774556a\"",
+      "last_modified": "2026-04-11T11:06:22.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1997/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1997/metadata.parquet",
+      "sha256": "d742d448dacacffe7a95bbdcf419bfc15adf232d0dfaf2dfe1abaa45e8127639"
+    },
+    {
+      "key": "metadata/parquet/year=1998/metadata.parquet",
+      "bytes": 564133,
+      "etag": "\"7342970cdc798498a509f9e093fe6125\"",
+      "last_modified": "2026-04-11T11:06:18.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1998/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1998/metadata.parquet",
+      "sha256": "aa0e4cfc7bd9c4405e71f6b74e323cd1045c86aa66ad062b11c56ffdfc83548d"
+    },
+    {
+      "key": "metadata/parquet/year=1999/metadata.parquet",
+      "bytes": 656646,
+      "etag": "\"ce9250d6ebcb87a7a654f9e54ecf14db\"",
+      "last_modified": "2026-04-11T11:06:19.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=1999/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=1999/metadata.parquet",
+      "sha256": "5f36aceb2fa207455cccc13baa56d4941a358e7d8d9a4c435ad8f00fb3e8638b"
+    },
+    {
+      "key": "metadata/parquet/year=2000/metadata.parquet",
+      "bytes": 692663,
+      "etag": "\"6d719375e70c9c16b8472f57b4be8db8\"",
+      "last_modified": "2026-04-11T11:40:59.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2000/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2000/metadata.parquet",
+      "sha256": "aa9d51ae60124c6d87e40c7a0db98ee736ab35dad545df6b975e83522a38932c"
+    },
+    {
+      "key": "metadata/parquet/year=2001/metadata.parquet",
+      "bytes": 687672,
+      "etag": "\"dd1a4f9b9a1ab0d37676f9adf704c40a\"",
+      "last_modified": "2026-04-11T11:40:54.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2001/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2001/metadata.parquet",
+      "sha256": "b7bead4ec7057cc6b3899145a5b341310fd322bceaf8a3da59a6eac425be869e"
+    },
+    {
+      "key": "metadata/parquet/year=2002/metadata.parquet",
+      "bytes": 644927,
+      "etag": "\"332b4a88fb28cbd648452ae14cc642e7\"",
+      "last_modified": "2026-04-11T11:40:57.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2002/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2002/metadata.parquet",
+      "sha256": "e5eade26d5c302a893506e1fc78032a069bbe1be56b0a9ca0c7534318742fece"
+    },
+    {
+      "key": "metadata/parquet/year=2003/metadata.parquet",
+      "bytes": 832106,
+      "etag": "\"5cbdbc22835f10c3d164ead16c4a49fd\"",
+      "last_modified": "2026-04-11T11:40:59.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2003/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2003/metadata.parquet",
+      "sha256": "6691dd3aacf82a573290db36c8583b22f4716d8a5b91bcc4dd5ce3a559926d64"
+    },
+    {
+      "key": "metadata/parquet/year=2004/metadata.parquet",
+      "bytes": 811831,
+      "etag": "\"68cc10a078132dcb19e979e0555e6274\"",
+      "last_modified": "2026-04-11T11:40:59.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2004/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2004/metadata.parquet",
+      "sha256": "4b4f2cfe831b4eba21c0601b34f2a44f45b3a26591070eaf611f14d2d7432b8c"
+    },
+    {
+      "key": "metadata/parquet/year=2005/metadata.parquet",
+      "bytes": 709554,
+      "etag": "\"60b1fc0b7f0b82dbc37f0bad35bb0376\"",
+      "last_modified": "2026-04-11T12:19:17.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2005/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2005/metadata.parquet",
+      "sha256": "4be2a9d9e489f9c82be95355ebe9f9f45a7f3df6820715d68e0ea720ba8570b0"
+    },
+    {
+      "key": "metadata/parquet/year=2006/metadata.parquet",
+      "bytes": 1136462,
+      "etag": "\"9af1ed692734e88bb57f379e0cfef026\"",
+      "last_modified": "2026-04-11T12:19:20.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2006/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2006/metadata.parquet",
+      "sha256": "6571d8c6929fc5dd5f51dd5bdfad17b22ebee99661bf87e22daaaa923a92a941"
+    },
+    {
+      "key": "metadata/parquet/year=2007/metadata.parquet",
+      "bytes": 1448990,
+      "etag": "\"f3658e855fb3385f7356a6bc24fcdcdc\"",
+      "last_modified": "2026-04-11T12:19:27.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2007/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2007/metadata.parquet",
+      "sha256": "e408f0088efd60779e74a6770636228fd3f2e0f2187ced90991e6328406d565d"
+    },
+    {
+      "key": "metadata/parquet/year=2008/metadata.parquet",
+      "bytes": 1628969,
+      "etag": "\"24ce177ae684acac0f5915840d658cfa\"",
+      "last_modified": "2026-04-11T12:19:27.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2008/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2008/metadata.parquet",
+      "sha256": "b2fd4a0df6c852bea2d5e01881ccf0b7424aed3f780837d4c7f6e304b0f1016d"
+    },
+    {
+      "key": "metadata/parquet/year=2009/metadata.parquet",
+      "bytes": 1433347,
+      "etag": "\"42895bd23bbf5dabf66128eeb5d7797c\"",
+      "last_modified": "2026-04-11T12:19:23.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2009/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2009/metadata.parquet",
+      "sha256": "1a8f82204d873090cc0abe77256e99f4aaef6db04f3d40cc323333f5bb4c9fb0"
+    },
+    {
+      "key": "metadata/parquet/year=2010/metadata.parquet",
+      "bytes": 999108,
+      "etag": "\"afa55f587e665cd2ec3101b8756ee589\"",
+      "last_modified": "2026-04-11T12:56:49.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2010/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2010/metadata.parquet",
+      "sha256": "8df1db3387d844d20f0b44f713d865c6fa2dc842bfcfd587cbd6cd901ed829ef"
+    },
+    {
+      "key": "metadata/parquet/year=2011/metadata.parquet",
+      "bytes": 932751,
+      "etag": "\"ee7a284989d695e0a109abead3b1c646\"",
+      "last_modified": "2026-04-11T12:56:50.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2011/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2011/metadata.parquet",
+      "sha256": "693838f93dfef749a60c69b5d7f44303db396bb0ae81c2cd128ef0fa435153ee"
+    },
+    {
+      "key": "metadata/parquet/year=2012/metadata.parquet",
+      "bytes": 684977,
+      "etag": "\"5bcfee2886590e8736243ef7c604cd56\"",
+      "last_modified": "2026-04-11T12:56:50.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2012/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2012/metadata.parquet",
+      "sha256": "8c4f46019496f629a632bd8004c30b0a6897a81cef8d495ad5ff2b132521581f"
+    },
+    {
+      "key": "metadata/parquet/year=2013/metadata.parquet",
+      "bytes": 935967,
+      "etag": "\"cb27b210690e6765531de6f3c6ab2680\"",
+      "last_modified": "2026-04-11T12:56:50.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2013/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2013/metadata.parquet",
+      "sha256": "8dbd6349d81a4528179a43563f92d11af7ac4fcfae22a13c3ae8f375a0aab362"
+    },
+    {
+      "key": "metadata/parquet/year=2014/metadata.parquet",
+      "bytes": 879794,
+      "etag": "\"650e6c740615dc78fc10a7dd4fccd01f\"",
+      "last_modified": "2026-04-11T12:56:50.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2014/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2014/metadata.parquet",
+      "sha256": "8b3a0c0165bfd2fa32e7b02f0999452c376391ebbce49b1a9af991e2923ca139"
+    },
+    {
+      "key": "metadata/parquet/year=2015/metadata.parquet",
+      "bytes": 837458,
+      "etag": "\"c8c12dfd89c1923c7ead9f70a3106671\"",
+      "last_modified": "2026-04-11T13:34:28.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2015/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2015/metadata.parquet",
+      "sha256": "5c48e39bb04470607b4027a3929ef8d658f47ab7a8f45dc26ce6e0001f9c3520"
+    },
+    {
+      "key": "metadata/parquet/year=2016/metadata.parquet",
+      "bytes": 652076,
+      "etag": "\"013999ddb0420bbc1fd2c17cd7616dbd\"",
+      "last_modified": "2026-04-11T13:34:27.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2016/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2016/metadata.parquet",
+      "sha256": "a3d7c3f5f74ea6a91606d447dc2041e0ab355bf098d93249fcbf5e38a83255fd"
+    },
+    {
+      "key": "metadata/parquet/year=2017/metadata.parquet",
+      "bytes": 807830,
+      "etag": "\"e97364aa17915541244b6d087d683afa\"",
+      "last_modified": "2026-04-11T13:34:28.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2017/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2017/metadata.parquet",
+      "sha256": "4f0aad964fab5c7e6bc38cbddb0ebb3e442707f0072bf87e5e3ea99368c40b0b"
+    },
+    {
+      "key": "metadata/parquet/year=2018/metadata.parquet",
+      "bytes": 852502,
+      "etag": "\"8bfa0dd8d5b3a2c8ed42325e7ffdaae0\"",
+      "last_modified": "2026-04-11T13:34:26.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2018/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2018/metadata.parquet",
+      "sha256": "c0910c78652ab80d1f64ffb38cbfc1c7b517ae4109e1629265a802ebb543e839"
+    },
+    {
+      "key": "metadata/parquet/year=2019/metadata.parquet",
+      "bytes": 1136767,
+      "etag": "\"a4dc2f8d88ac233047735b9954228fd7\"",
+      "last_modified": "2026-04-11T13:34:27.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2019/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2019/metadata.parquet",
+      "sha256": "b5e8411a452bfc95eaafc160dfbefa0e5254a8b8d38be4907ecd4686c7387a4b"
+    },
+    {
+      "key": "metadata/parquet/year=2020/metadata.parquet",
+      "bytes": 627923,
+      "etag": "\"21db805de751fc62a16d02b3026a5f6f\"",
+      "last_modified": "2026-04-11T13:53:43.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2020/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2020/metadata.parquet",
+      "sha256": "eeb78c99c5b2ed58efab3e4d94198d2b314c805071319962995577596e879fc0"
+    },
+    {
+      "key": "metadata/parquet/year=2021/metadata.parquet",
+      "bytes": 771190,
+      "etag": "\"06298fc3d861651d40ce27586b29293f\"",
+      "last_modified": "2026-04-11T16:56:44.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2021/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2021/metadata.parquet",
+      "sha256": "0cf3ccc214591e3b9c8c891949a1bf93c1a0c18adfcca51ca531f3a6e6da5439"
+    },
+    {
+      "key": "metadata/parquet/year=2022/metadata.parquet",
+      "bytes": 1098148,
+      "etag": "\"c56f4b4367943928ab7444381e4b2575\"",
+      "last_modified": "2026-04-11T13:54:03.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2022/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2022/metadata.parquet",
+      "sha256": "2cb1083586ea297dfa43e92edb576638e932d41def03a8d4734ddfcd4a8371c1"
+    },
+    {
+      "key": "metadata/parquet/year=2023/metadata.parquet",
+      "bytes": 963467,
+      "etag": "\"4cd46d5528c5affb58efa8f6ad50938c\"",
+      "last_modified": "2026-04-11T13:53:51.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2023/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2023/metadata.parquet",
+      "sha256": "7e69c6d55b0435614223a5cd29357235224077287a4cb4715a1e166b8a39319c"
+    },
+    {
+      "key": "metadata/parquet/year=2024/metadata.parquet",
+      "bytes": 895264,
+      "etag": "\"899823ca77c2dde7e5768196da11a232\"",
+      "last_modified": "2026-04-11T13:53:49.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2024/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2024/metadata.parquet",
+      "sha256": "07ce1a080d8313ac67fd3374957a7bba044c48c174839eedf3523d9aa2f653ee"
+    },
+    {
+      "key": "metadata/parquet/year=2025/metadata.parquet",
+      "bytes": 969598,
+      "etag": "\"d04750e7d133734c395caa91db0b89b2\"",
+      "last_modified": "2026-04-11T14:00:02.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2025/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2025/metadata.parquet",
+      "sha256": "edfea4bc4dac6fe7f7f2d0f8b92b1ab09b0bdfafd5bf53819b85238a780f17ab"
+    },
+    {
+      "key": "metadata/parquet/year=2026/metadata.parquet",
+      "bytes": 297438,
+      "etag": "\"2a725af5cc91e26352ab2bd080895a00\"",
+      "last_modified": "2026-11-18T23:01:03.000Z",
+      "url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year=2026/metadata.parquet",
+      "local_path": "data/raw/indian_case_metadata/year=2026/metadata.parquet",
+      "sha256": "1ae5a78947a44a324864598482b3ec5e039a1319bcd4c7b29ef336ef2affa20b"
+    }
+  ]
+}

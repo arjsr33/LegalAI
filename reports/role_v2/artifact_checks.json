@@ -1,0 +1,334 @@
+{
+  "status": "passed",
+  "trained_new_models": false,
+  "test_predictions_recomputed": false,
+  "baseline_originals_and_snapshots_preserved": true,
+  "frozen_code_plan_raw_data_and_model_hashes_verified": true,
+  "saved_model_reproduces_selected_dev_scores": true,
+  "unlabelled_document_span_api_matches_record_api": true,
+  "completed_classifier_fits": 19,
+  "grouped_cv_folds": 3,
+  "grouped_cv_convergence_warnings": [],
+  "model_load_seconds": 0.9493614090024494,
+  "representative_document_spans": 96,
+  "warm_document_inference_seconds_median_of_five": 0.0541392529848963,
+  "warm_document_inference_seconds_all_five": [
+    0.05763698200462386,
+    0.04618682200089097,
+    0.051647684013005346,
+    0.0541392529848963,
+    0.06121341994730756
+  ],
+  "process_peak_rss_mb": 181.81640625,
+  "latency_scope": "Provided spans and whole-document text on this laptop, after model load; excludes PDF parsing, segmentation, retrieval, web serving and network time.",
+  "validation_metrics": {
+    "accuracy": 0.77439446366782,
+    "macro_f1": 0.5646063427532122,
+    "weighted_f1": 0.7579474267025281,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.7529095792300806,
+        "recall": 0.8529411764705882,
+        "f1-score": 0.7998097955301949,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.32432432432432434,
+        "recall": 0.17142857142857143,
+        "f1-score": 0.22429906542056074,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.5263157894736842,
+        "recall": 0.2631578947368421,
+        "f1-score": 0.3508771929824561,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.7821939586645469,
+        "recall": 0.846815834767642,
+        "f1-score": 0.8132231404958677,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.782608695652174,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.7422680412371134,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.9217877094972067,
+        "recall": 0.859375,
+        "f1-score": 0.889487870619946,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.8996282527881041,
+        "recall": 0.9508840864440079,
+        "f1-score": 0.9245463228271251,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.4810126582278481,
+        "recall": 0.2676056338028169,
+        "f1-score": 0.3438914027149321,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.4358974358974359,
+        "recall": 0.4722222222222222,
+        "f1-score": 0.4533333333333333,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.62,
+        "recall": 0.2672413793103448,
+        "f1-score": 0.37349397590361444,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.8876404494382022,
+        "recall": 0.8586956521739131,
+        "f1-score": 0.8729281767955801,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.5517241379310345,
+        "recall": 0.5517241379310345,
+        "f1-score": 0.5517241379310345,
+        "support": 29.0
+      },
+      "accuracy": 0.77439446366782,
+      "macro avg": {
+        "precision": 0.6127725377788186,
+        "recall": 0.543690303248397,
+        "f1-score": 0.5646063427532122,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.7555725385397295,
+        "recall": 0.77439446366782,
+        "f1-score": 0.7579474267025281,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        841,
+        6,
+        4,
+        44,
+        2,
+        8,
+        9,
+        0,
+        27,
+        31,
+        5,
+        1,
+        8
+      ],
+      [
+        34,
+        12,
+        3,
+        11,
+        1,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        19,
+        6,
+        10,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        47,
+        10,
+        1,
+        492,
+        7,
+        2,
+        12,
+        0,
+        0,
+        0,
+        8,
+        0,
+        2
+      ],
+      [
+        10,
+        0,
+        0,
+        5,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        7,
+        0,
+        165,
+        10,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        21,
+        0,
+        0,
+        484,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        90,
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        38,
+        1,
+        4,
+        0,
+        3
+      ],
+      [
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0,
+        5,
+        0
+      ],
+      [
+        21,
+        0,
+        0,
+        45,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        10,
+        0,
+        79,
+        0
+      ],
+      [
+        10,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        16
+      ]
+    ]
+  }
+}

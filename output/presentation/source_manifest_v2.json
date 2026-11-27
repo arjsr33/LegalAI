@@ -1,0 +1,96 @@
+{
+  "slides": 12,
+  "final_path": "output/presentation/deliverables/Bharat_Legal_AI_v2.pptx",
+  "pptx_sha256": "3fbeebee3d4faf1ae30a2fdd9c3893be20c9f747ab4da974a627664ef4f426f9",
+  "sources": [
+    {
+      "path": "reports/role_v2/summary.json",
+      "sha256": "8cbebcc47292eeba4847b32ac8399bf8428d1716fd973d2e0c051d179ff95d08"
+    },
+    {
+      "path": "reports/ingestion/validation.json",
+      "sha256": "e9a3e12b577ddf1771fc31ca102c11561c89d0cd96965f8159dc8eebe9b63342"
+    },
+    {
+      "path": "data/evaluation/retrieval_queries.json",
+      "sha256": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf"
+    },
+    {
+      "path": "reports/retrieval/development_v1.json",
+      "sha256": "9a5c0a898ca3fb44ba27ffe4a14e32c39179c8665c21b06cd11a5e2f802deee2"
+    },
+    {
+      "path": "reports/retrieval/evaluation_v1.json",
+      "sha256": "b3230a516fc05fd73e873e39b542598aaca44530a79ce43dbc1ea2d53c0f9925"
+    },
+    {
+      "path": "reports/retrieval/express_transport_regression_v1.json",
+      "sha256": "cd34d037d0a947368cd0685408ebed3644a22029bfcb61092dc166d1cbb810d7"
+    },
+    {
+      "path": "reports/application/transport_comparison.json",
+      "sha256": "20a18b78bcaa7ff4e84a12fc601932dcf57a4d5c1c60241a69180fdd0bbe2aa8"
+    },
+    {
+      "path": "reports/application/automated_checks.json",
+      "sha256": "0ee79f7c523eabf5a184f6c37756151811d59c4a6da80d15c5f39d70157fe262"
+    },
+    {
+      "path": "reports/application/frontend_checks.json",
+      "sha256": "bc1707610bff6f324115b1f6a35e0767827a887c2c6f924ee22225d591e6bfaa"
+    },
+    {
+      "path": "web/package.json",
+      "sha256": "abfeb7814fd6507a2ac9df93c998a3ab8289335fb3e40de7bd7bd5daf7c377dd"
+    },
+    {
+      "path": "server/package.json",
+      "sha256": "200665cdb3759db473fc9e8d2dc4499523d716f7091cc19a6031661b6d829a08"
+    },
+    {
+      "path": "server/src/app.mjs",
+      "sha256": "38578843837317bd30ae7a0a398e397676da28e959776b63086ddfb1c6c2b3c1"
+    },
+    {
+      "path": "server/src/workspace.mjs",
+      "sha256": "1d58c34538987ceb796ca8f36cc144a2f750b39962e4735c7e82717c807b2abd"
+    },
+    {
+      "path": "server/src/launch.mjs",
+      "sha256": "0e7383267a826e98177ad128755384b266ad1dec39ee6e9c79fec187ca2a6f71"
+    },
+    {
+      "path": "output/screenshots/home.jpg",
+      "sha256": "fc366bff524c07cdf10b347098a5f5803be774eecdef1e3dc7d275adbcaf3589"
+    },
+    {
+      "path": "output/screenshots/search.jpg",
+      "sha256": "cdb62178deaea9a6139e1e7e754a371c631a3f0b4d71f52fa0fe9c3259bceb5d"
+    },
+    {
+      "path": "output/screenshots/reader.jpg",
+      "sha256": "ad8a9a33aaf9eb2855c8e50bb4a7dc1252f58452df63171988cd5378d2ce2a07"
+    },
+    {
+      "path": "output/screenshots/comparison.jpg",
+      "sha256": "f29de1a430fa2a55276bed2ba82416a83e86c58b2e0352b8f6368f1accca7359"
+    },
+    {
+      "path": "output/screenshots/packet.jpg",
+      "sha256": "87008711435ac19c63883fb9941bfcf91767556aef5fa2c5ff16cb7452e7cd91"
+    }
+  ],
+  "native_charts": [
+    3,
+    7,
+    8
+  ],
+  "native_tables": [
+    11
+  ],
+  "editable_architecture": [
+    4
+  ],
+  "screen_capture_status": "Actual application screenshots embedded.",
+  "verification_limit": "Artifact Tool rendering and package checks do not establish an inspection in Microsoft PowerPoint."
+}

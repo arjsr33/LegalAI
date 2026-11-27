@@ -1,0 +1,1011 @@
+{
+  "Abstract": [
+    {
+      "type": "paragraph",
+      "text": "Bharat Legal AI is a local website for researching selected Indian consumer disputes. It connects an issue query to original judgment passages, physical PDF pages, saved evidence, case comparison and a research packet. The collection covers housing and builder disputes, defective goods and warranties, and insurance claims. Its purpose is to support inspection and organisation of legal documents. It does not decide a person's entitlement, supply a comprehensive statement of current Indian law or predict a court outcome."
+    },
+    {
+      "type": "paragraph",
+      "text": "The implementation combines a provenance-preserving PDF pipeline, SQLite full-text retrieval, a FastAPI service and a browser interface. The reference collection contains 52 Supreme Court judgments and three statute snapshots. Extraction accounts for 1,254 pages and 3,360 passages. Every passage retains exact offsets into its page and document text; report headnotes and statutes are separated from the judgment regions supplied to the classifier."
+    },
+    {
+      "type": "paragraph",
+      "text": "The machine-learning component is a locally trained rhetorical-role classifier using sparse word, neighbouring-text and structural features, followed by sequence decoding. A bounded experiment completed 19 classifier fits. The promoted model achieved development macro-F1 0.5646, compared with 0.4385 for the preserved baseline. Its mean grouped training cross-validation macro-F1 was 0.5498. The previously inspected original test was reused only for an exploratory comparison. These scores describe supplied BUILD spans, not consumer-domain extraction quality or legal-answer correctness."
+    },
+    {
+      "type": "paragraph",
+      "text": "The practical contribution is a repeatable search-to-export workflow in which evidence stays inspectable and predicted roles can be corrected without rewriting source text. Developer-curated retrieval checks and software checks assess the implementation separately from the role benchmark. Independent legal relevance assessment and participant usability studies remain future work."
+    },
+    {
+      "type": "heading",
+      "text": "Keywords"
+    },
+    {
+      "type": "paragraph",
+      "text": "Indian legal documents; consumer disputes; rhetorical roles; sparse classification; evidence retrieval; source provenance; local research website."
+    }
+  ],
+  "Contents": [
+    {
+      "type": "paragraph",
+      "text": "1 Problem and scope\t4"
+    },
+    {
+      "type": "paragraph",
+      "text": "2 Related work and design rationale\t5"
+    },
+    {
+      "type": "paragraph",
+      "text": "3 Users and requirements\t6"
+    },
+    {
+      "type": "paragraph",
+      "text": "4 Reference collection\t7"
+    },
+    {
+      "type": "paragraph",
+      "text": "5 Provenance and reuse\t8"
+    },
+    {
+      "type": "paragraph",
+      "text": "6 System architecture\t9"
+    },
+    {
+      "type": "paragraph",
+      "text": "7 Extraction and source mapping\t10"
+    },
+    {
+      "type": "paragraph",
+      "text": "8 Supervised training data\t11"
+    },
+    {
+      "type": "paragraph",
+      "text": "9 Classification method\t12"
+    },
+    {
+      "type": "paragraph",
+      "text": "10 Experiment design and results\t13"
+    },
+    {
+      "type": "paragraph",
+      "text": "11 Interpretation of model performance\t14"
+    },
+    {
+      "type": "paragraph",
+      "text": "12 Storage and retrieval\t15"
+    },
+    {
+      "type": "paragraph",
+      "text": "13 Research home\t16"
+    },
+    {
+      "type": "paragraph",
+      "text": "14 Issue search\t17"
+    },
+    {
+      "type": "paragraph",
+      "text": "15 Judgment reader\t18"
+    },
+    {
+      "type": "paragraph",
+      "text": "16 Comparison and corrections\t19"
+    },
+    {
+      "type": "paragraph",
+      "text": "17 Research packet\t20"
+    },
+    {
+      "type": "paragraph",
+      "text": "18 Retrieval evaluation\t21"
+    },
+    {
+      "type": "paragraph",
+      "text": "19 Verification and limitations\t22"
+    },
+    {
+      "type": "paragraph",
+      "text": "20 Reproduction and future work\t23"
+    },
+    {
+      "type": "paragraph",
+      "text": "References\t24"
+    },
+    {
+      "type": "heading",
+      "text": "Abbreviations"
+    },
+    {
+      "type": "paragraph",
+      "text": "API means application programming interface. BUILD is the Benchmark for Understanding Indian Legal Documents. CPU is central processing unit. FTS5 is SQLite's full-text search extension. NLP is natural language processing. OCR is optical character recognition. RERA refers to the Real Estate Regulation and Development Act. TF-IDF is term frequency inverse document frequency."
+    }
+  ],
+  "1 Problem and scope": [
+    {
+      "type": "paragraph",
+      "text": "A consumer dispute judgment may contain the purchaser's account, an insurer's defence, an earlier forum's order, quoted precedent and the Supreme Court's own conclusion. A keyword match alone does not distinguish these speakers and procedural levels. A researcher must read enough context to determine what a passage says and why it matters, then preserve the reference for a comparison or report."
+    },
+    {
+      "type": "paragraph",
+      "text": "The project addresses that document-handling task over a deliberately bounded Indian collection. A typical task is to locate cases discussing delay in possession, compare passages about defective goods, or inspect an insurance claim dispute. The user can move from a result to its physical PDF page and original source rather than relying on a generated paraphrase. A research packet collects selected evidence and the user's notes for later review."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Area",
+          "Included research topics"
+        ],
+        [
+          "Housing",
+          "Builder delay, possession, refunds, compensation and forum questions"
+        ],
+        [
+          "Goods and warranty",
+          "Vehicle and equipment defects, repair or replacement, seed quality and consumer status"
+        ],
+        [
+          "Insurance",
+          "Claim repudiation, disclosure, policy interpretation, survey evidence and procedural questions"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Project objectives"
+    },
+    {
+      "type": "paragraph",
+      "text": "The implementation must preserve document identity and source locations, support filtered evidence retrieval, use the trained classifier to organise judgment passages, maintain a persistent research workspace, and produce an export whose quotations can be checked. These objectives are observable through source-integrity checks and a complete browser workflow."
+    },
+    {
+      "type": "paragraph",
+      "text": "The project does not collect every Indian court decision or state rule. It has no facility for evaluating a person's complete dispute, estimating damages, forecasting success, or submitting a complaint to an authority. Multilingual search, arbitrary document uploads, online accounts and public hosting are outside the implemented scope. The small collection and the target laptop make an offline, inspectable workflow a practical engineering choice."
+    }
+  ],
+  "2 Related work and design rationale": [
+    {
+      "type": "paragraph",
+      "text": "Kalamkar and colleagues introduced a corpus for structuring legal documents into rhetorical roles [1]. The BUILD author release describes sequential sentence classification and supplies role definitions and training material [2]. This provides a supervised basis for distinguishing functions such as facts, arguments and court rulings. The present project uses that resource for a local classifier; it does not claim to reproduce the paper's neural baseline or its reported experimental setting."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malik and colleagues studied semantic segmentation with a 13-role corpus and a multitask model [3]. Their framing helps explain why role organisation is useful: a judgment is a sequence of different information functions. It also highlights a transfer issue for this project. A model trained on supplied legal spans is not automatically validated on longer passages extracted from consumer-dispute PDFs. The application therefore displays predictions as aids for review."
+    },
+    {
+      "type": "paragraph",
+      "text": "Full-text retrieval and a source reader meet a different requirement from classification. SQLite FTS5 provides tokenised full-text matching and a BM25 ranking function [4]. The application uses it to find candidate passages in a small local collection, while the role classifier provides an additional organisational view. Neither stage establishes whether a case is legally applicable to the user's circumstances."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Approach",
+          "Contribution here",
+          "Limit"
+        ],
+        [
+          "Role classification",
+          "Organise passages by document function",
+          "Prediction errors and domain shift"
+        ],
+        [
+          "Keyword retrieval",
+          "Find source-linked candidate evidence",
+          "Vocabulary mismatch and incomplete relevance labels"
+        ],
+        [
+          "Research workspace",
+          "Save notes, corrections and quotations",
+          "Requires the researcher's interpretation"
+        ],
+        [
+          "Generated legal answer",
+          "Not implemented",
+          "No unsupported answer-accuracy claim"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Sparse CPU models were chosen to fit the available machine and to make repeated experiments affordable. The application does not depend on an external generative API. General assistants can also search and compare documents, so the project's assessed contribution is its persistent, source-located workflow and reproducible local implementation, rather than a claim that document comparison is unique."
+    }
+  ],
+  "3 Users and requirements": [
+    {
+      "type": "paragraph",
+      "text": "The primary user is a student or researcher reading consumer-dispute judgments. A legal reader may also use the collection as a preliminary research aid, while retaining responsibility for relevance, later case treatment and applicable law. The website is designed for one local research workspace rather than a multi-user legal practice management system."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Requirement",
+          "Implemented behaviour"
+        ],
+        [
+          "Find evidence",
+          "Search passage text and case titles; apply category, date and role filters"
+        ],
+        [
+          "Inspect context",
+          "Read extracted passages and open the original PDF at its physical page"
+        ],
+        [
+          "Review organisation",
+          "Distinguish predicted labels, human corrections and source regions"
+        ],
+        [
+          "Compare sources",
+          "Select cases and inspect quoted passages organised by role"
+        ],
+        [
+          "Keep research",
+          "Persist pinned evidence, packet title, notes and correction events"
+        ],
+        [
+          "Export",
+          "Create HTML and PDF packets with quotations, pages and source links"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quality requirements"
+    },
+    {
+      "type": "paragraph",
+      "text": "Source evidence must survive extraction, indexing and export. Every displayed quotation should resolve to a stored document and physical PDF page. Model loading must verify the registered artifact before deserialisation, and human corrections must remain separate from the model's original prediction. Invalid filters and unknown source identifiers should produce explicit errors rather than misleading results."
+    },
+    {
+      "type": "paragraph",
+      "text": "The target machine is an Intel Core i5-6200U laptop with approximately 16 GB RAM. The implementation uses CPU inference and local storage; the available GPUs are not required. Training and application measurements are reported for their actual run and scope. A warm classifier timing on already supplied spans is not presented as an end-to-end website latency measurement."
+    },
+    {
+      "type": "paragraph",
+      "text": "The acceptance task is concrete: search an issue, inspect the original source, retain evidence from selected cases, compare passages, save a note and export a packet. Browser inspection and API checks are necessary because model scores alone cannot demonstrate this workflow."
+    }
+  ],
+  "4 Reference collection": [
+    {
+      "type": "paragraph",
+      "text": "The reference collection is separate from the supervised training dataset. It supplies searchable evidence and demonstration material, with manually assigned topic categories. It does not arrive with expert labels for rhetorical roles, legal outcomes or query relevance. All 55 PDFs are represented in the extraction artifacts."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Collection",
+          "PDFs",
+          "Pages",
+          "Purpose"
+        ],
+        [
+          "Housing",
+          "18",
+          "589",
+          "Curated judgment retrieval"
+        ],
+        [
+          "Goods and warranty",
+          "14",
+          "194",
+          "Curated judgment retrieval"
+        ],
+        [
+          "Insurance",
+          "20",
+          "368",
+          "Curated judgment retrieval"
+        ],
+        [
+          "Statute references",
+          "3",
+          "103",
+          "Dated or historical reference text"
+        ],
+        [
+          "Total",
+          "55",
+          "1254",
+          "52 judgments and 3 statutes"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Housing sources include decisions concerning possession, refund, compensation and consumer-forum questions. Goods sources include vehicle defects, electronic equipment, industrial machinery and seed quality. Insurance sources concern matters such as policy disclosure, registration, delayed intimation, exclusion clauses and the assessment of loss. Selection aims at a useful range of research issues rather than statistical representativeness."
+    },
+    {
+      "type": "heading",
+      "text": "Statute version status"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Consumer Protection Act 2019 snapshot is printed as on 1 September 2026. RERA 2016 is an original Gazette enactment hosted by Maharashtra's Housing Department. The Consumer Protection Act 1986 copy is retained as a historical reference with no verified consolidation date. These distinctions are preserved in document metadata and in the interface; a website upload date is not treated as proof of amendment coverage [8-10]."
+    },
+    {
+      "type": "paragraph",
+      "text": "State rules, commencement notifications, subsequent amendments, regulator directions and later treatment of judgments are not comprehensively collected. The presence of a statutory reference supports source inspection but does not establish the law applicable to every current dispute. Expanding the collection should follow a documented selection and version-control policy."
+    }
+  ],
+  "5 Provenance and reuse": [
+    {
+      "type": "paragraph",
+      "text": "Each source manifest records case identity, date, source or download URL, local filename and SHA-256 digest. PDF page counts and terms notes are retained. The pipeline checks the actual file digest against the manifest before using its text. Stable document identifiers derive from the source hash, so an altered PDF cannot silently retain the same document identity."
+    },
+    {
+      "type": "paragraph",
+      "text": "Twenty-nine selected judgments were obtained through the Indian Supreme Court Judgments collection listed in the AWS Open Data registry. Its provider declares CC BY 4.0, and those records retain the dataset attribution and licence link [5]. The remaining selected judgments were retrieved as public official court PDFs. Their manifests retain source-specific website policy information without asserting that public access creates an unrestricted open-data licence."
+    },
+    {
+      "type": "paragraph",
+      "text": "The BUILD training provenance preserves a separate licence discrepancy. The original author page states CC BY-SA 4.0, whereas the saved Hugging Face metadata identifies Apache 2.0 [2, 6]. Access, publisher-checksum verification and a permissive metadata tag do not resolve that discrepancy. The project keeps both statements rather than silently selecting the more permissive interpretation."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Artifact",
+          "Preserved evidence"
+        ],
+        [
+          "Raw PDF",
+          "Original file bytes and source SHA-256"
+        ],
+        [
+          "Source manifest",
+          "Identity, date, download location and terms notes"
+        ],
+        [
+          "Extracted text",
+          "Exact Unicode page text and deterministic document text"
+        ],
+        [
+          "Passage",
+          "Document id, physical page, quote and end-exclusive offsets"
+        ],
+        [
+          "Prediction",
+          "Passage id, model hash, experiment and role"
+        ],
+        [
+          "Research edit",
+          "Separate correction or note with persistent storage"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Attribution and source traceability remain part of the research packet. Any later distribution of data or artifacts must consider the recorded source terms and any applicable conditions. The report makes no blanket claim that all Indian judgments, downloaded PDFs or training annotations are public-domain material."
+    }
+  ],
+  "6 System architecture": [
+    {
+      "type": "paragraph",
+      "text": "Figure 1  Data preparation and the local research workflow"
+    },
+    {
+      "type": "paragraph",
+      "text": "Preparation first validates the source collection, extracts pages, constructs exact-offset passages and indexes them. The registered role_v2 model runs over judgment-body passages during index construction, and its results are cached with the model hash. Statutes, headnotes and unclassified regions are not assigned invented judgment roles."
+    },
+    {
+      "type": "paragraph",
+      "text": "At research time the browser communicates with one loopback FastAPI service [7]. The API obtains ranked evidence and document metadata from SQLite, serves original local PDFs, and stores workspace changes. Search does not require a new classifier fit or a generative response. Packet routes construct HTML or PDF from the selected source passages and the user's saved notes."
+    },
+    {
+      "type": "paragraph",
+      "text": "This separation makes failures easier to inspect. A source mismatch belongs to ingestion, an absent candidate belongs to retrieval, an incorrect role belongs to classification, and an incorrect source link belongs to citation handling. A successful result in one layer is not used as evidence that another layer is correct."
+    }
+  ],
+  "7 Extraction and source mapping": [
+    {
+      "type": "paragraph",
+      "text": "System Poppler tools provide PDF page counts and UTF-8 text in layout-preserving mode. The pipeline keeps each physical page's text unchanged. Document text is the sequence of page strings joined by a newline, a form-feed character and another newline. Page and passage offsets count Python Unicode code points, with an exclusive end. They do not represent PDF glyph coordinates or JavaScript byte offsets."
+    },
+    {
+      "type": "paragraph",
+      "text": "Passages remain local to a page and to an evidence region. The segmenter prefers paragraph boundaries, then sentence endings, then whitespace when a long paragraph has no suitable sentence boundary. The lower target is 100 characters and the maximum is 1,200. Short captions and residual source fragments are retained, so the minimum is a soft target. This is a practical segmentation heuristic, not a gold sentence annotation."
+    },
+    {
+      "type": "paragraph",
+      "text": "Court report headnotes can contain statements beginning with 'Held' that summarise a decision. They must not be treated as the court's own body text merely because they sound authoritative. Verified court-delivery phrases and standalone judgment or order headings identify the transition. A constrained author-and-'Leave granted' pattern handles an observed older report. Uncertain boundaries would be marked unclassified instead of being asserted as reasoning. Appended records of proceedings are separated as report material."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Observed output",
+          "Count"
+        ],
+        [
+          "Documents",
+          "55"
+        ],
+        [
+          "Physical pages",
+          "1254"
+        ],
+        [
+          "Passages",
+          "3360"
+        ],
+        [
+          "Judgment body passages",
+          "2601"
+        ],
+        [
+          "Report material passages",
+          "352"
+        ],
+        [
+          "Statute passages",
+          "407"
+        ],
+        [
+          "Extraction failures",
+          "0"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "All exact page and passage slices passed validation. Representative rendered PDFs were also inspected across the three case categories and statutes. Older OCR errors, margin letters, running headers, footnotes, signature stamps and watermarks remain visible where extracted. Exact offsets establish reproducibility of that text, not perfect transcription. A repeated full build reproduced 60 output artifacts byte-for-byte."
+    }
+  ],
+  "8 Supervised training data": [
+    {
+      "type": "paragraph",
+      "text": "The supervised role data comes from the saved OpenNyAI InRhetoricalRoles release, with its publisher revision and checksums preserved [6]. The actual downloaded splits contain 247 training, 30 development and 50 test judgments. These local file counts, rather than a count quoted from a different publication or release, define the experiment."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Split",
+          "Raw judgments",
+          "Retained",
+          "Labelled spans"
+        ],
+        [
+          "Training",
+          "247",
+          "242",
+          "28010"
+        ],
+        [
+          "Development",
+          "30",
+          "30",
+          "2890"
+        ],
+        [
+          "Original test",
+          "50",
+          "50",
+          "4158"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Training preparation removed five documents and 976 spans under a recorded duplicate policy. One identical annotation copy was retained while its duplicate was excluded. Where identical judgment text had conflicting annotation versions, both copies were quarantined. Of the 242 retained training documents, 240 contribute labelled rows; retained source indices 69 and 225 contain no labelled spans. Vocabulary and classifier fitting use the contributing training rows."
+    },
+    {
+      "type": "paragraph",
+      "text": "The development data contains an alternative annotation version for one judgment, a repeated interval with conflicting ANALYSIS and STA labels, and a known text-offset mismatch. The implementation preserves the official scoring rows. Context and decoding are grouped by document and annotation version, ordered by source interval, and collapsed over matching duplicate intervals before predictions are broadcast back. It does not invent a consensus label to make the score look better."
+    },
+    {
+      "type": "heading",
+      "text": "Role taxonomy"
+    },
+    {
+      "type": "paragraph",
+      "text": "The 13 labels are PREAMBLE, FAC, ISSUE, ARG_PETITIONER, ARG_RESPONDENT, ANALYSIS, STA, PRE_RELIED, PRE_NOT_RELIED, RATIO, RLC, RPC and NONE. They describe introductions, facts, issues, competing arguments, analysis, statutory material, precedent treatment, ratio, lower-court rulings, present-court rulings and other text. These are document functions, not risk levels or case outcomes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Exact and whitespace-normalised comparisons found no cross-split text matches in the recorded audit. That check does not exclude near duplicates or related litigation. Consumer judgments in the research collection supply no independent gold role labels."
+    }
+  ],
+  "9 Classification method": [
+    {
+      "type": "heading",
+      "text": "Sparse text and context"
+    },
+    {
+      "type": "paragraph",
+      "text": "The baseline represents each supplied span independently with TF-IDF word features and a linear support-vector classifier. TF-IDF gives greater weight to terms that are informative relative to their frequency across the training collection [11]. Vocabulary and inverse-document-frequency values are fitted on training data only. Sparse matrices keep the experiment appropriate for CPU execution."
+    },
+    {
+      "type": "paragraph",
+      "text": "The selected second model adds text from neighbouring spans and structural features. The neighbouring text can help distinguish a continuation of facts from a new argument or ruling. Structural features describe where a span occurs and other observable properties of the document. Context construction uses supplied text and source positions; it never substitutes neighbouring gold labels as inference features."
+    },
+    {
+      "type": "heading",
+      "text": "Classifier and class balance"
+    },
+    {
+      "type": "paragraph",
+      "text": "The promoted classifier is LinearSVC with C equal to 1 and balanced class weighting [12]. A linear classifier learns a score for each role from the sparse feature vector. Class weighting addresses the unequal label frequencies during fitting, but does not guarantee accurate prediction for rare roles. Its decision scores are not calibrated probabilities, so the product does not display an invented percentage confidence."
+    },
+    {
+      "type": "heading",
+      "text": "Sequence decoding"
+    },
+    {
+      "type": "paragraph",
+      "text": "Judgment spans have an order. A transition model estimates adjacent-role patterns from training sequences with smoothing. Dynamic programming combines classifier evidence with weighted transition evidence to select a sequence of roles. The selected transition weight is 0.15 and temperature is 0.5. Development data selects these settings; transitions are not fitted on development or test labels."
+    },
+    {
+      "type": "paragraph",
+      "text": "Decoding groups documents and annotation versions separately. Matching duplicate intervals share a single sequence position, and the prediction is mapped back to every original scoring row. Unit checks compare decoding with exhaustive search on small sequences, verify that zero transition weight agrees with independent argmax decisions, and test boundaries and serialisation. This prevents context from one judgment leaking into another."
+    },
+    {
+      "type": "paragraph",
+      "text": "At integration, the registry identifies the selected saved artifact and frozen inference-code hashes. Indexing checks these before loading the model, predicts only judgment regions and caches labels. Application construction performs no additional model training."
+    }
+  ],
+  "10 Experiment design and results": [
+    {
+      "type": "paragraph",
+      "text": "The second training round followed a bounded plan and preserved the first baseline, its result files and a hash-checked snapshot. The experiment compared word, character, context and structural profiles; varied classifier settings; and included a logistic-regression comparison. Completed stages are resumable, and saved artifacts are verified before reuse."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Recorded experiment item",
+          "Count"
+        ],
+        [
+          "Full-training classifier candidates",
+          "13"
+        ],
+        [
+          "Cross-validation classifier fits",
+          "6"
+        ],
+        [
+          "Total classifier fit events",
+          "19"
+        ],
+        [
+          "Decoder settings including zero-weight reference",
+          "10"
+        ],
+        [
+          "Grouped training folds",
+          "3"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Development macro-F1 selected the candidate and decoder. Macro-F1 averages the individual role F1 scores, giving small classes a voice; weighted-F1 is dominated more strongly by common classes. Accuracy alone would obscure weak argument and precedent labels. A grouped three-fold training comparison checked whether the selected approach improved over the baseline when whole judgments stayed together."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Assessment",
+          "Baseline macro F1",
+          "Selected macro F1"
+        ],
+        [
+          "Development",
+          "0.4385",
+          "0.5646"
+        ],
+        [
+          "Grouped training CV mean",
+          "0.4144",
+          "0.5498"
+        ],
+        [
+          "Reused original test exploratory",
+          "0.4982",
+          "0.6502"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "All three grouped folds improved and the recorded promotion gate passed. These folds are an internal robustness check, not an independently collected final test. The model was frozen before the later comparison on the original test, and the saved selection records state that the test was not used to choose this configuration."
+    },
+    {
+      "type": "paragraph",
+      "text": "The logged bounded round took about 476 seconds including orchestration. That measured duration is not a promise for another machine or for later experiments. The final model file contains 11,186,273 bytes. Existing reports retain the full candidate table, convergence information, package versions, model hash and source hashes."
+    }
+  ],
+  "11 Interpretation of model performance": [
+    {
+      "type": "paragraph",
+      "text": "On development data the selected model achieved accuracy 0.7744 and weighted-F1 0.7579. On the reused original test it achieved macro-F1 0.6502, weighted-F1 0.7980 and accuracy 0.8025. The latter assessment covers 50 judgments and 4,158 supplied spans. It remains exploratory because this test had already been inspected after the first baseline."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Role",
+          "Test support",
+          "Selected F1"
+        ],
+        [
+          "FAC",
+          "933",
+          "0.8542"
+        ],
+        [
+          "ANALYSIS",
+          "1256",
+          "0.8133"
+        ],
+        [
+          "ARG_PETITIONER",
+          "253",
+          "0.5437"
+        ],
+        [
+          "ARG_RESPONDENT",
+          "82",
+          "0.4196"
+        ],
+        [
+          "RATIO",
+          "131",
+          "0.5812"
+        ],
+        [
+          "RPC",
+          "197",
+          "0.8549"
+        ],
+        [
+          "PRE_NOT_RELIED",
+          "1",
+          "0.0000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The table shows why a single headline score is insufficient. Facts and present-court rulings have useful benchmark performance, while arguments are substantially less reliable. PRE_NOT_RELIED has only one test example and F1 equal to zero; that support cannot establish broad behaviour. Even a plausible role label must be checked against the actual text and procedural context."
+    },
+    {
+      "type": "paragraph",
+      "text": "The benchmark uses dataset-supplied annotated spans. The website instead classifies heuristically segmented consumer passages, often containing multiple sentences and layout artifacts. No fresh independently labelled consumer-domain role test has been completed. The report therefore does not transfer benchmark accuracy to the website, call the test unseen, or describe role performance as legal-answer accuracy."
+    },
+    {
+      "type": "paragraph",
+      "text": "A saved-artifact check reproduced the selected development scores and verified the unlabelled supplied-span API. One measured warm inference call took a median of about 0.033 seconds for a 96-span document over five calls, excluding model load, PDF processing, retrieval, HTTP serving and browser rendering. It is an inference measurement with a narrow scope."
+    }
+  ],
+  "12 Storage and retrieval": [
+    {
+      "type": "paragraph",
+      "text": "Figure 2  Main stored entities and their source relationships"
+    },
+    {
+      "type": "paragraph",
+      "text": "The SQLite database stores documents, pages and passages with foreign-key relationships. Separate tables hold model predictions, human corrections, correction events, pins and workspace notes. A metadata table records the corpus fingerprint and index information. The FTS5 table indexes passage search text and case titles, while original evidence text stays unchanged in the passage records."
+    },
+    {
+      "type": "paragraph",
+      "text": "Search removes common query stopwords, quotes individual terms and combines retained terms with OR. FTS5 uses a Porter and Unicode tokenizer. BM25 ranks matching passages, with the case title weighted above passage text. Category, date and effective-role filters are passed as parameters. Passage results remain linked to document identity, physical page, original PDF and source metadata."
+    },
+    {
+      "type": "paragraph",
+      "text": "The effective role is a human correction when one exists, otherwise the saved model prediction. Correcting a label does not overwrite the prediction. Clearing the correction restores the model value, and the event history remains separately stored. A changed corpus is refused when it would otherwise replace an existing workspace containing research edits; the user can preserve that workspace in a separate database."
+    },
+    {
+      "type": "paragraph",
+      "text": "Retrieval is lexical rather than a semantic-embedding search system. A query with different vocabulary can miss a relevant passage, and repeated passages from one case can occupy many initial result positions. The evaluation therefore collapses passage rankings into distinct-case order before computing case-level metrics. These choices make the current behaviour inspectable and expose where later ranking work may be useful."
+    }
+  ],
+  "13 Research home": [
+    {
+      "type": "paragraph",
+      "text": "Figure 3  Research home in the running local application"
+    },
+    {
+      "type": "paragraph",
+      "text": "The home view introduces the bounded research task and the available document categories. It gives the user a route into issue search and the saved workspace. Collection counts and the trained-model description help explain what the local application contains without suggesting coverage of every Indian judgment."
+    },
+    {
+      "type": "paragraph",
+      "text": "The normal task begins with an issue, not with a request for a legal conclusion. The user decides which result deserves inspection and whether it belongs in the research packet. This keeps the intended outcome concrete: a set of source-linked quotations and the researcher's own notes."
+    }
+  ],
+  "14 Issue search": [
+    {
+      "type": "paragraph",
+      "text": "Figure 4  Issue query and source-linked search results"
+    },
+    {
+      "type": "paragraph",
+      "text": "The results view exposes case identity, category, date, source region and physical PDF page. Category, date and rhetorical-role filters narrow the candidate evidence. The interface also provides loading, empty and error states so a failed request is not mistaken for proof that no relevant case exists."
+    },
+    {
+      "type": "paragraph",
+      "text": "Results are candidate evidence ranked by lexical similarity. The score is not a probability that a case applies. A researcher should open the passage, read surrounding text and inspect the original page before using it. Different queries may be needed when the relevant court text uses different terms."
+    }
+  ],
+  "15 Judgment reader": [
+    {
+      "type": "paragraph",
+      "text": "Figure 5  Judgment reader with original evidence and source navigation"
+    },
+    {
+      "type": "paragraph",
+      "text": "The reader brings extracted evidence and its source together. A selected result resolves to the relevant document and physical page, and the original PDF remains available for visual checking. Passage labels are explicitly model predictions or human corrections. Headnotes and statute regions retain their source-region identity."
+    },
+    {
+      "type": "paragraph",
+      "text": "The physical PDF page number is distinct from a printed law-report page or a paragraph number in the judgment. Exact character offsets refer to the saved extracted text. OCR errors and signature stamps can affect reading order, so the original PDF remains the authority for checking layout and transcription."
+    }
+  ],
+  "16 Comparison and corrections": [
+    {
+      "type": "paragraph",
+      "text": "Figure 6  Comparison of selected cases with evidence organised by role"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comparison groups passages from selected cases under rhetorical roles. It helps a reader place facts, competing arguments, analysis and orders alongside each other while retaining the original wording. It does not generate a new holding or infer that two cases are legally equivalent."
+    },
+    {
+      "type": "paragraph",
+      "text": "A user can correct a misleading role label and save research notes. The correction is an explicit workspace edit, not an independently adjudicated training annotation. Persistent storage allows a refresh or restart to retain the research task. Source passages and the original model labels remain available for review."
+    }
+  ],
+  "17 Research packet": [
+    {
+      "type": "paragraph",
+      "text": "The packet combines pinned quotations with the researcher's chosen title and notes. Each item carries case identity, decision date, physical PDF page, source link and the label's provenance. HTML and PDF exports preserve this evidence context rather than replacing it with an unsupported generated legal answer."
+    },
+    {
+      "type": "paragraph",
+      "text": "The server escapes source strings and user notes when constructing HTML. Long quotations and URLs require readable wrapping in exported documents. An exported packet is a record of the selected research material; the researcher must still review relevance, citation context and any later legal developments before relying on it."
+    }
+  ],
+  "18 Retrieval evaluation": [
+    {
+      "type": "paragraph",
+      "text": "A frozen set contains 30 developer-curated issue queries: ten per category, divided into 15 development and 15 evaluation queries. Each query has a distinct expected case and a verified local-PDF evidence anchor. The source hash, physical page and whitespace-normalised quote offsets were checked before application search rankings were inspected. The frozen question-set digest is recorded in the evaluation artifacts."
+    },
+    {
+      "type": "paragraph",
+      "text": "The evaluator requests ranked passages and preserves their order while collapsing duplicate case PDFs. It paginates until five distinct cases are found or results are exhausted. Known-target case Hit at 5 records whether the expected case occurs among those five cases. MRR at 5 averages reciprocal target rank, assigning zero when the target is absent. API or pagination errors remain in the denominator and are reported separately."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Split",
+          "Queries",
+          "Hit at 5",
+          "MRR at 5",
+          "Errors"
+        ],
+        [
+          "Development",
+          "15",
+          "1.0000",
+          "0.9000",
+          "0"
+        ],
+        [
+          "Evaluation",
+          "15",
+          "0.9333",
+          "0.8222",
+          "0"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The evaluation run's median complete HTTP search latency was 0.192 seconds and its nearest-rank 95th percentile was 0.502 seconds. This includes pagination and JSON parsing, and excludes source validation, classifier training, browser rendering and user interaction. The small sample makes these descriptive measurements, not a service-level guarantee."
+    },
+    {
+      "type": "paragraph",
+      "text": "The expected cases are known targets, not exhaustive relevance judgments. Other returned cases may be relevant, and a verified anchor can quote an argument or another judgment rather than express the current court's holding. These results therefore do not measure legal-answer accuracy, exhaustive recall or user benefit. The split is a frozen developer check; no independent legal-reader relevance study has been completed."
+    }
+  ],
+  "19 Verification and limitations": [
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Layer",
+          "Evidence and remaining limit"
+        ],
+        [
+          "Source integrity",
+          "All 55 source hashes and 1,254 page mappings checked; no extraction failures"
+        ],
+        [
+          "Segmentation",
+          "Exact passage slices and boundaries checked; OCR and semantic segmentation remain heuristic"
+        ],
+        [
+          "ML implementation",
+          "25 completed training-related unit checks and saved-model verification; no fresh consumer role gold set"
+        ],
+        [
+          "Ingestion implementation",
+          "10 unit checks, including Unicode, quotes, blank pages, headnotes, failed sources and idempotence"
+        ],
+        [
+          "Application",
+          "API fixtures cover filters, persistence, corrections, source routes and safe export; browser evidence is separate"
+        ],
+        [
+          "Retrieval",
+          "Frozen developer-curated known-target checks; independent relevance and user studies remain pending"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The reference collection is intentionally small and does not represent all Indian courts, consumer sectors or time periods. Its three statute files have different version status, and state-specific rules are incomplete. A source link and a correct quotation cannot establish current applicability or later judicial treatment."
+    },
+    {
+      "type": "paragraph",
+      "text": "The model can confuse the petitioner's argument, a respondent's submission, a lower-court finding and the present court's own reasoning. Rare labels have limited benchmark support. Extracted passages may contain more than one rhetorical function, while the classifier supplies one label. Corrections improve the local research workspace but do not, by themselves, create expert-approved training data."
+    },
+    {
+      "type": "paragraph",
+      "text": "The website is intended to run on loopback for a local research task. It is not a deployed multi-user service and has no public-account, access-control or comprehensive document-upload system. Public deployment would require additional security and operational work. The current measurements do not establish accessibility compliance, a reduction in legal research time, or success for real dispute claimants."
+    }
+  ],
+  "20 Reproduction and future work": [
+    {
+      "type": "paragraph",
+      "text": "The project separates immutable raw sources, processed text, trained artifacts, saved evaluation reports and the research database. The current-model registry points to role_v2. Its full hash, code hashes, training-source revision and selected settings are retained in saved reports. Reproduction should begin by verifying these artifacts rather than fitting another classifier or overwriting the preserved baseline."
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Task",
+          "Command from the project root"
+        ],
+        [
+          "Verify the saved model",
+          ".venv/bin/python scripts/verify_training_run.py"
+        ],
+        [
+          "Rebuild extraction intentionally",
+          ".venv/bin/python scripts/build_corpus.py"
+        ],
+        [
+          "Build index and role cache",
+          ".venv/bin/python scripts/build_index.py"
+        ],
+        [
+          "Start the local website",
+          ".venv/bin/python scripts/run_server.py"
+        ],
+        [
+          "Run software checks",
+          ".venv/bin/python -m unittest discover -s tests -v"
+        ],
+        [
+          "Validate retrieval sources",
+          ".venv/bin/python scripts/evaluate_retrieval.py --validate-only --verify-anchors"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "After a first index build, the normal demonstration starts the local server at http://127.0.0.1:8000. The browser can search, inspect, compare and export without a generative API. A changed corpus must use a new database when necessary to preserve existing research edits. Existing evaluation outputs should be kept; a new run needs a new report path and a recorded reason."
+    },
+    {
+      "type": "paragraph",
+      "text": "The next research priority is a genuinely independent consumer-domain evaluation. Whole judgments should be reserved, screened for overlap with BUILD, and annotated by qualified reviewers for passage roles and relevance. A task-based usability study could measure source-citation errors, completion time and where readers misunderstand predictions. The protocol should be fixed before its results guide further changes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Further engineering could add reviewed statute amendments and state rules, larger sector-specific collections, vocabulary expansion or semantic retrieval, multilingual material and improved OCR. These extensions should retain original evidence and version status. The completed contribution remains a local, reproducible document-intelligence workflow with source-linked evidence and reviewable ML organisation."
+    }
+  ],
+  "References": [
+    {
+      "type": "paragraph",
+      "text": "[1] Kalamkar P and colleagues. Corpus for Automatic Structuring of Legal Documents. LREC 2022, pages 4420-4429."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://aclanthology.org/2022.lrec-1.470/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] OpenNyAI BUILD author release. Rhetorical role dataset, role definitions and original licence statement."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://legal-nlp-ekstep.github.io/Competitions/Rhetorical-Role/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Malik V and colleagues. Semantic Segmentation of Legal Documents via Rhetorical Roles. NLLP 2022."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://aclanthology.org/2022.nllp-1.13/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] SQLite. FTS5 full-text search extension and BM25 documentation."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://sqlite.org/fts5.html"
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Dattam Labs. Indian Supreme Court Judgments. AWS Open Data registry, provider licence CC BY 4.0."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://registry.opendata.aws/indian-supreme-court-judgments/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] OpenNyAI. InRhetoricalRoles dataset publisher repository. Saved revision fc6664bae469e6c47acf253704622d593dc7465e."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://huggingface.co/datasets/opennyaiorg/InRhetoricalRoles"
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] FastAPI. Official framework documentation."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://fastapi.tiangolo.com/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] India Code. Consumer Protection Act 2019 official record. Local PDF printed as on 1 September 2026."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://www.indiacode.nic.in/indiacode/handle/123456789/15256"
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Government of Maharashtra Housing Department. Real Estate Regulation and Development Act 2016 original Gazette reference."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://housing.maharashtra.gov.in/en/document/the-real-estate-regulation-and-development-act-2016/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Government of Haryana. Consumer Protection Act 1986 historical reference copy."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://haryanafood.gov.in/document/the-consumer-protection-act-1986/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Scikit-learn. TfidfVectorizer reference."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html"
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Scikit-learn. LinearSVC reference."
+    },
+    {
+      "type": "paragraph",
+      "text": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html"
+    }
+  ]
+}

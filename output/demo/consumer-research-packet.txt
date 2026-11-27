@@ -1,0 +1,66 @@
+Delayed possession — source comparison (demo)
+Bharat Legal AI research packet | generated 2026-11-26T16:54:19.414850+00:00
+
+Selected source evidence and research notes. Role predictions remain reviewable; this packet does
+not determine legal entitlement. Quotation whitespace is reflowed; source links retain the original
+PDF layout.
+
+Research notes
+Demonstration workspace. Compare Pioneer Urban (2019) and Ireo Grace (2021).
+Check contract terms, chronology, requested relief, and the final order separately. Quoted sources
+illustrate differences between cases; applicability and later treatment require review.
+Questions for review: Which passage records an argument? Which records the present court’s ruling?
+
+[1] Pioneer Urban Land and Infrastructure Ltd. v. Govindan Raghavan
+2019-04-02 | PDF page 7 | FAC (model prediction) | judgment
+
+“11.5. (ii) In the event of further delay by the Developer in handing over of the possession of the
+Unit even after 12 months from the end of grace period, then in such case, the intending Allottee
+shall have an additional option to terminate this Agreement by giving termination notice of 90
+days to the Developer and refund of the actual installment paid by him against the Unit after
+adjusting the taxes paid / interest / penalty on delayed payments. … (iv) Developer shall, within
+ninety (90) days from the date of receipt of termination notice of said Unit, refund to the
+intending Allottee, all the monies received excluding the service tax collected on various
+remittances, till the date of the refund, from the Intending Allottee under this Agreement. In case
+the Developer fails to refund 7
+Source PDF: https://api.sci.gov.in/supremecourt/2018/46308/46308_2018_Judgement_02-Apr-2019.pdf#page=7
+Version: Selected judgment snapshot; later treatment and current-law applicability require review.
+Passage: doc_f340103d3de2d4e6a71a:p0007:s000002; offsets 8725-9836.
+
+[2] Ireo Grace Realtech Pvt. Ltd. v. Abhishek Khanna
+2021-01-11 | PDF page 7 | FAC (model prediction) | judgment
+
+Subject to Clause 13.3, in the event of delay by the Company in offering the possession of the
+said Apartment beyond a period of 12 months from the end of the Grace Period (such 12 month
+period hereinafter referred to as the ―Extended Delay Period‖), then the Allottee shall become
+entitled to opt for termination of the Allotment/Agreement and refund of the actual paid up
+installment(s) paid by it against the said Apartment after adjusting the interest on delayed
+payments along with Delay Compensation 7
+Source PDF: https://api.sci.gov.in/supremecourt/2019/23235/23235_2019_38_1501_25365_Judgement_11-Jan-2021.pdf
+#page=7
+Version: Selected judgment snapshot; later treatment and current-law applicability require review.
+Passage: doc_75b60d8ae2ceb421c4ac:p0007:s000004; offsets 17733-18318.
+
+Bharat Legal AI | Source-linked research packet
+
+Page 1
+
+[3] Pioneer Urban Land and Infrastructure Ltd. v. Govindan Raghavan
+2019-04-02 | PDF page 22 | RPC (model prediction) | judgment
+
+Respondent – Flat Purchaser was entitled to be granted the relief prayed for i.e. refund of the
+entire amount deposited by him with Interest. 10. The Civil Appeals are accordingly dismissed,
+and the Final Judgment and Order dated 23.10.2018 passed by the National Consumer Disputes
+Redressal Commission is affirmed. The appellant is granted a period of three months from today
+to refund the amount to the respondent. All pending Applications, if any, are accordingly
+disposed of. .....................................J. (UDAY UMESH LALIT) .…...............………………J. (INDU
+MALHOTRA) New Delhi, April 2, 2019. 22
+Source PDF: https://api.sci.gov.in/supremecourt/2018/46308/46308_2018_Judgement_02-Apr-2019.pdf#page=22
+Version: Selected judgment snapshot; later treatment and current-law applicability require review.
+Passage: doc_f340103d3de2d4e6a71a:p0022:s000001; offsets 30995-31882.
+
+Bharat Legal AI | Source-linked research packet
+
+Page 2
+
+

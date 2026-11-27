@@ -1,0 +1,74 @@
+{
+  "recorded_at_utc": "2026-11-27T16:08:19.494348+00:00",
+  "status": "software_checks_passed_public_deployment_pending",
+  "scope": "Software regression and deployment preparation; not legal-answer accuracy or a public HTTPS acceptance test.",
+  "automated": {
+    "python": 98,
+    "gateway": 20,
+    "frontend": 7,
+    "total": 125,
+    "gateway_live_mongo_python_checks": true,
+    "gateway_skipped": 0
+  },
+  "production_build": "passed",
+  "frozen_model_verification": "passed_without_fitting_or_recomputing_test_predictions",
+  "check_log_sha256": {
+    ".cache/split-host-python-final.log": "e2efabfdad5a099f2948be96417a81f48393fc4f52e17f85670bd469e4a1ec49",
+    ".cache/split-host-gateway-checks.log": "2bf57268f35a26713203a00ed08994f1c023be636599c4e9c597047be4f7a134",
+    ".cache/split-host-frontend-checks.log": "e2e9c29e4c49273a5a52a72d5162c013cfad494876294e97db68787783b0e504",
+    ".cache/split-host-frontend-build.log": "d001d93ce45684d423d9fbd425b4e74038256e69779b5bbff0f60d28933326df",
+    ".cache/split-host-model-integrity.log": "377fc97f88bd39b60557beb37107f181a28bed0f56e34f72a817af6890e6f6d2"
+  },
+  "tested_source_sha256": {
+    "bharat_legal_ai/answers.py": "67c0ebd74cc7028295b651e504e29c9b1c2b122e5571fb885f2a429d222701aa",
+    "bharat_legal_ai/app.py": "bdc78936d380f1e403d9550788e6a84875c91ffaa260efa49484d58d976e80e7",
+    "bharat_legal_ai/grounded_protocol.py": "4a102271408b3f742455a0b442f60eb19da402f68874a1d2009766c6546dd1e8",
+    "bharat_legal_ai/streaming.py": "554169cb4d49247904031d2b3194c674401013729e93639aa320ecf59b39c9f3",
+    "Website/backend/src/access.mjs": "429ffa4553a1a2cdf9b4e472b88af5e2bcb968b3a0c7f8d799dc3e121389c530",
+    "Website/backend/src/app.mjs": "02cc04b8741aa329035e562c2a69c92a230d5f79f4c96aa0ace830bba8babfe7",
+    "Website/backend/src/index.mjs": "93b30c4e020086aa292ca6ffe110c4b2003dac951b3b03d8f8b517228ee5a9f3",
+    "Website/frontend/src/api.js": "610773b7e50fa7657ae8f33476526f8d7cd02679eaf477c7885691517d2b5149",
+    "Website/frontend/src/main.jsx": "de6379e317cdb2f90b6480ac549d77f8971dff7ebac4adba9ec1b9eb777296e7",
+    "Website/frontend/src/ScenarioAnswer.jsx": "723a219acd101fcef76529abab7c025559dcde0ecd91407d01d18f41fbeeb011",
+    "Website/frontend/src/packetStore.js": "62f2e0fcdce066fe31a7ea6aa2bce27e2888a5d98afee06d52c62ee871505057",
+    "Website/frontend/vercel.json": "c434f17ca3178b15b499a8c1380faeccf8b71b3e475c53a531abccefa370d36a"
+  },
+  "browser": {
+    "location": "local React frontend on port3000",
+    "observed": [
+      "session-aware frontend loaded after reload",
+      "55-source library visible",
+      "three existing saved passages retained"
+    ],
+    "public_https_login_tested": false
+  },
+  "vps": {
+    "inspected": true,
+    "os": "Ubuntu26.04.1LTS",
+    "exposed_cpu_cores": 2,
+    "ram_gib_approx": 7.7,
+    "initial_available_ram_gib_approx": 7.2,
+    "initial_disk_free_gb_approx": 94,
+    "sudo_without_password": false,
+    "private_qwen4b_trial_reports": [
+      "reports/generative/kettle_v3_4b_vps.json",
+      "reports/generative/kettle_v4_4b_vps.json",
+      "reports/generative/kettle_v5_4b_vps.json"
+    ],
+    "useful_legal_answer_quality_passed": false,
+    "benchmark_process_stopped": true,
+    "weights_retained": true,
+    "system_packages_installed_by_agent": false,
+    "dependency_script_uploaded_and_hash_verified": true,
+    "dns_or_firewall_changed": false,
+    "public_deployment_complete": false
+  },
+  "remaining": [
+    "Chosen same-site frontend/API domain and DNS/account configuration",
+    "User-run administrator dependency step",
+    "Private demo access setup",
+    "Integrated VPS resource/persistence checks",
+    "Public HTTPS login/PDF/CORS/streaming browser tests",
+    "Useful source-grounded legal comparisons and broader quality evaluation"
+  ]
+}

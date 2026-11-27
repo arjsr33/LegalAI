@@ -1,0 +1,60 @@
+{
+  "slides": 12,
+  "final_path": "output/presentation/deliverables/Bharat_Legal_AI_v1.pptx",
+  "pptx_sha256": "64b3933bce4b2655dd88c1e6f4a175139b98823db18617b1c0211e9d84aae26d",
+  "sources": [
+    {
+      "path": "reports/role_v2/summary.json",
+      "sha256": "8cbebcc47292eeba4847b32ac8399bf8428d1716fd973d2e0c051d179ff95d08"
+    },
+    {
+      "path": "reports/ingestion/validation.json",
+      "sha256": "e9a3e12b577ddf1771fc31ca102c11561c89d0cd96965f8159dc8eebe9b63342"
+    },
+    {
+      "path": "data/evaluation/retrieval_queries.json",
+      "sha256": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf"
+    },
+    {
+      "path": "reports/retrieval/development_v1.json",
+      "sha256": "9a5c0a898ca3fb44ba27ffe4a14e32c39179c8665c21b06cd11a5e2f802deee2"
+    },
+    {
+      "path": "reports/retrieval/evaluation_v1.json",
+      "sha256": "b3230a516fc05fd73e873e39b542598aaca44530a79ce43dbc1ea2d53c0f9925"
+    },
+    {
+      "path": "web/package.json",
+      "sha256": "159f8b862b4579a38057e9472e86fbf27da2ee7d244a62e1a498a7cc94a63de2"
+    },
+    {
+      "path": "server/package.json",
+      "sha256": "200665cdb3759db473fc9e8d2dc4499523d716f7091cc19a6031661b6d829a08"
+    },
+    {
+      "path": "server/src/app.mjs",
+      "sha256": "38578843837317bd30ae7a0a398e397676da28e959776b63086ddfb1c6c2b3c1"
+    },
+    {
+      "path": "server/src/workspace.mjs",
+      "sha256": "1d58c34538987ceb796ca8f36cc144a2f750b39962e4735c7e82717c807b2abd"
+    },
+    {
+      "path": "server/src/launch.mjs",
+      "sha256": "0e7383267a826e98177ad128755384b266ad1dec39ee6e9c79fec187ca2a6f71"
+    }
+  ],
+  "native_charts": [
+    3,
+    7,
+    8
+  ],
+  "native_tables": [
+    11
+  ],
+  "editable_architecture": [
+    4
+  ],
+  "screen_capture_status": "Unavailable: browser capture failed; editable workflows replace screenshots.",
+  "verification_limit": "Artifact Tool rendering and package checks do not establish an inspection in Microsoft PowerPoint."
+}

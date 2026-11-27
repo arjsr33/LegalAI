@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-26T02:20:10.058205+00:00",
+  "query_set": "/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/data/evaluation/retrieval_queries.json",
+  "query_set_sha256": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf",
+  "query_set_frozen_at_utc": "2026-11-26T02:10:39.950739+00:00",
+  "origin": "Developer-curated functional retrieval checks; not independent expert gold relevance judgments or a user study.",
+  "split_requested": "evaluation",
+  "base_url": "http://127.0.0.1:8000",
+  "evaluator_sha256": "9ac931b661a7e356a5e1785e91dd97ec219ddcd60149fe373696de01c954b95b",
+  "local_implementation_sha256": {
+    "bharat_legal_ai/search.py": "22ad886d32634d0d522799f13b5300d82ccfd73f2dca9e48e5cd54d9c00d8939",
+    "bharat_legal_ai/database.py": "8913a00c40e2017b0cebba2e9060c1a33f7bca58219e95e5389b86e27405ceb3",
+    "bharat_legal_ai/app.py": "fa2bac29efd3273b78aca23c8da7ded1aae80dd226e5289eea275ec2bdb72c27",
+    "data/processed/corpus/manifest.json": "e4fb2e49d778e36f289f039a0f8e59e94a422e7f0c49c2891f3f9daec3b244ad",
+    "models/current_model.json": "e6e9828c2cd3d1c14ab1b4f9d619059898c51a2feebf9144efa03e3e1f101556"
+  },
+  "protocol": {
+    "query_count": 30,
+    "development_count": 15,
+    "evaluation_count": 15,
+    "category_counts": {
+      "housing": 10,
+      "goods_warranty": 10,
+      "insurance": 10
+    },
+    "split_rule": "Five development and five evaluation queries per category; alternating query IDs, distinct target cases within each category.",
+    "freeze_rule": "Queries, splits and targets were fixed from local source PDFs before inspecting API search results. Tune only with the development split; do not rewrite evaluation targets/queries after seeing ranks.",
+    "metrics": [
+      "known_target_case_Hit@5",
+      "known_target_case_MRR@5"
+    ],
+    "metric_limits": "Expected cases are known source-checked targets, not exhaustive relevance pools. An unlisted result can also be relevant. These metrics must not be called exhaustive recall or legal-answer accuracy.",
+    "human_review": "Independent relevance review pending. Source anchors verify that the target discusses the issue; they are not advice or a present-law applicability judgment.",
+    "separation_from_ml": "No classifier training or BUILD test evaluation is performed by these checks.",
+    "k": 5,
+    "page_size": 50,
+    "max_pages": 100,
+    "ranking_unit": "Distinct case PDFs, preserving passage order; paginate until five cases or exhaustion.",
+    "latency_scope": "Complete sequential HTTP search including pagination/JSON parsing; excludes source validation, model training, UI rendering and user interaction.",
+    "error_policy": "All selected queries stay in denominator. API/schema/pagination errors score zero and are reported separately.",
+    "p95_method": "Nearest-rank percentile; small query-set latency is descriptive.",
+    "runtime_note": "No classifier training, BUILD test evaluation or independent user study is performed."
+  },
+  "summary_by_split": {
+    "evaluation": {
+      "overall": {
+        "queries": 15,
+        "errors": 0,
+        "known_target_case_hit_at_5": 0.9333333333333333,
+        "known_target_case_mrr_at_5": 0.8222222222222223,
+        "latency_median_seconds": 0.19237930397503078,
+        "latency_p95_seconds": 0.5020972259808332,
+        "latency_max_seconds": 0.5020972259808332,
+        "http_requests": 17
+      },
+      "by_category": {
+        "housing": {
+          "queries": 5,
+          "errors": 0,
+          "known_target_case_hit_at_5": 0.8,
+          "known_target_case_mrr_at_5": 0.8,
+          "latency_median_seconds": 0.34485493501415476,
+          "latency_p95_seconds": 0.5020972259808332,
+          "latency_max_seconds": 0.5020972259808332,
+          "http_requests": 5
+        },
+        "goods_warranty": {
+          "queries": 5,
+          "errors": 0,
+          "known_target_case_hit_at_5": 1.0,
+          "known_target_case_mrr_at_5": 0.7666666666666667,
+          "latency_median_seconds": 0.19237930397503078,
+          "latency_p95_seconds": 0.2765915910131298,
+          "latency_max_seconds": 0.2765915910131298,
+          "http_requests": 7
+        },
+        "insurance": {
+          "queries": 5,
+          "errors": 0,
+          "known_target_case_hit_at_5": 1.0,
+          "known_target_case_mrr_at_5": 0.9,
+          "latency_median_seconds": 0.10409734898712486,
+          "latency_p95_seconds": 0.12211141095031053,
+          "latency_max_seconds": 0.12211141095031053,
+          "http_requests": 5
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "H02",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "A buyer waited seven years for possession and then sought a refund instead of the house.",
+      "expected_files": [
+        "2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf",
+          "document_id": "doc_f1a2d0e67061d6faf34e",
+          "passage_id": "doc_f1a2d0e67061d6faf34e:p0005:s000001",
+          "page_number": 5,
+          "raw_passage_rank": 1,
+          "excerpt": "5\n\nAgreement is dated 2 July 2007.           In terms of the agreement, the\n\ndate for handing over possession was 31 December 2008, with a\n\ngrace period of six months. Even in 2011, when the buyer filed\n\na consumer     complaint,     he        was ready and willing to accept\n\npossession.     It would be manifestly unre"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+          "document_id": "doc_f340103d3de2d4e6a71a",
+          "passage_id": "doc_f340103d3de2d4e6a71a:p0014:s000001",
+          "page_number": 14,
+          "raw_passage_rank": 3,
+          "excerpt": "possession of the flat to the Respondent – Flat Purchaser\n\n            within a reasonable period. The Occupancy Certificate was\n\n            obtained after a delay of more than 2 years on 28.08.2018\n\n            during the pendency of the proceedings before the\n\n            National Commission.\n\n              In Luckn"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+          "document_id": "doc_e0375cdc219a3ba31bed",
+          "passage_id": "doc_e0375cdc219a3ba31bed:p0008:s000001",
+          "page_number": 8,
+          "raw_passage_rank": 5,
+          "excerpt": "person cannot be made to wait indefinitely for possession\n            of the flat allotted to him, and is entitled to seek refund of\n            the amount paid by him, along with compensation.\n            6.2 The respondent flat purchaser has made out a clear\n            case of deficiency of service on the part of th"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2021-01-11_ireo_grace_realtech_pvt_ltd_v_abhishek_khanna.pdf",
+          "document_id": "doc_75b60d8ae2ceb421c4ac",
+          "passage_id": "doc_75b60d8ae2ceb421c4ac:p0033:s000002",
+          "page_number": 33,
+          "raw_passage_rank": 7,
+          "excerpt": "speaking through one of us (J. Indu Malhotra) held :-\n\n                 ―6.1 …. The inordinate delay in handing over possession of the flat clearly\n                 amounts to deficiency of service. In Fortune Infrastructure v. Trevor D'Lima\n                 [Fortune Infrastructure v. Trevor D'Lima, (2018) 5 SCC 442 : "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+          "document_id": "doc_1fa6095791523e1a455c",
+          "passage_id": "doc_1fa6095791523e1a455c:p0029:s000001",
+          "page_number": 29,
+          "raw_passage_rank": 8,
+          "excerpt": "and consequently sought an extension of the period for handing over possession\n\nby one year. Alternatively, the developer offered to refund the money deposited\n\nwith interest at 9 per cent per annum. Construction of 258 independent floors was\n\ncompleted while about 1,500 units were nearing completion. In two sets of Ci"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 8,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 620,
+      "latency_seconds": 0.34704830299597234
+    },
+    {
+      "id": "H04",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Apartment possession was promised within 42 months but the buyer sought refund with interest after delay.",
+      "expected_files": [
+        "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2021-01-11_ireo_grace_realtech_pvt_ltd_v_abhishek_khanna.pdf",
+          "document_id": "doc_75b60d8ae2ceb421c4ac",
+          "passage_id": "doc_75b60d8ae2ceb421c4ac:p0015:s000001",
+          "page_number": 15,
+          "raw_passage_rank": 1,
+          "excerpt": "(iv)   Whether on account of the inordinate delay in handing over\n\n             possession, the Apartment Buyers were entitled to terminate the\n\n             agreement, and claim refund of the amounts deposited with interest.\n\n16.          The counsel for the Appellant – Developer inter alia submitted that :\n\n      (a)"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+          "document_id": "doc_f340103d3de2d4e6a71a",
+          "passage_id": "doc_f340103d3de2d4e6a71a:p0011:s000001",
+          "page_number": 11,
+          "raw_passage_rank": 4,
+          "excerpt": "5.   Mr.     Sushil   Kaushik,    learned   Counsel   represented    the\n\n     Respondent – Flat Purchaser.\n\n     5.1.     It was submitted that the filing of the Consumer\n\n            Complaint may be treated as his Termination Notice under\n\n            Clause 11.5 (ii) of the Agreement. Under the Agreement,\n\n        "
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+          "document_id": "doc_448612550d17d7bd5fd6",
+          "passage_id": "doc_448612550d17d7bd5fd6:p0005:s000002",
+          "page_number": 5,
+          "raw_passage_rank": 11,
+          "excerpt": "16. That as per the clause 11.4 of the Buyer’s Agreement,\n             it was agreed by the O.P. that in case of any delay, the O.P.\n             shall pay to the buyers/allotees/purchasers, a\n             compensation at the rate of Rs.5/- per sq. ft. per month for\n             the period of the delay. It could be see"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2019-05-10_dlf_homes_panchkula_pvt_ltd_v_d_s_dhanda.pdf",
+          "document_id": "doc_eb0431ce7da4bbe453fa",
+          "passage_id": "doc_eb0431ce7da4bbe453fa:p0002:s000003",
+          "page_number": 2,
+          "raw_passage_rank": 12,
+          "excerpt": "3. To pay compensation, by way of interest @ 12%\n                 p.a., on the deposited amount, to the\n                 complainant, from 10.02.2014(promised date in\n                 view of the extension sought vide letter dated\n                 05.06.2013 i.e. 12 months after the stipulated\n                 date as "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+          "document_id": "doc_b37a1bd8ddbf2c5ece17",
+          "passage_id": "doc_b37a1bd8ddbf2c5ece17:p0043:s000001",
+          "page_number": 43,
+          "raw_passage_rank": 13,
+          "excerpt": "52. We are cognizant of the prevailing market conditions as a\n        result of Covid-19 Pandemic, which have greatly impacted the\n        construction industry. In these circumstances, it is necessary to\n        balance the competing interest of both parties. We think it would\n        be in the interests of justice an"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 13,
+      "ranking_complete": true,
+      "known_target_rank": null,
+      "hit_at_5": 0,
+      "reciprocal_rank_at_5": 0.0,
+      "total_matching_passages": 891,
+      "latency_seconds": 0.28696654504165053
+    },
+    {
+      "id": "H06",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Flat owners paid excess water charges because the builder did not obtain an occupancy certificate.",
+      "expected_files": [
+        "2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf",
+          "document_id": "doc_55310871198ce407f7e2",
+          "passage_id": "doc_55310871198ce407f7e2:p0008:s000001",
+          "page_number": 8,
+          "raw_passage_rank": 1,
+          "excerpt": "PART B\n\n        have had to make excess payment. Thus, the appellant is a consumer\n\n        under the Consumer Protection Act 1986.\n\n\n9       Opposing these submissions, Mr Atul Babasaheb Dakh, appearing on\n\nbehalf of the respondent submitted that:\n\n\n(i)     When the construction of the project was completed in 1997, t"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+          "document_id": "doc_f340103d3de2d4e6a71a",
+          "passage_id": "doc_f340103d3de2d4e6a71a:p0004:s000001",
+          "page_number": 4,
+          "raw_passage_rank": 5,
+          "excerpt": "• Refund of the wrongfully charged taxes including\n\n          Service Tax, and other charges along with Interest\n\n          @18% p.a.; and\n\n       • Litigation Costs of Rs. 1,00,000/-.\n\n3.4.    On 06.02.2017, the National Commission passed an ex-\n\n       parte Interim Order restraining the Appellant – Builder\n\n       f"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2018-10-23_supertech_ltd_v_rajni_goyal.pdf",
+          "document_id": "doc_bccfd16558489bfa3026",
+          "passage_id": "doc_bccfd16558489bfa3026:p0007:s000001",
+          "page_number": 7,
+          "raw_passage_rank": 12,
+          "excerpt": "Possession of the flat was offered to the Respondent –\n\nPurchaser in December 2015 after obtaining the Completion\n\nCertificate for the building.\n\n    Even though the Agreement provided for delivery of\n\npossession by 31.10.2013, the delay occurred because of\n\nvarious legal impediments in timely completion of the project"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+          "document_id": "doc_e0375cdc219a3ba31bed",
+          "passage_id": "doc_e0375cdc219a3ba31bed:p0007:s000002",
+          "page_number": 7,
+          "raw_passage_rank": 13,
+          "excerpt": "“6.1 In the present case, admittedly the appellant builder\n             obtained the occupancy certificate almost 2 years after the\n             date stipulated in the apartment buyer’s agreement. As a\n             consequence, there was a failure to hand over possession\n             of the flat to the respondent flat "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+          "document_id": "doc_1fa6095791523e1a455c",
+          "passage_id": "doc_1fa6095791523e1a455c:p0026:s000002",
+          "page_number": 26,
+          "raw_passage_rank": 20,
+          "excerpt": "Raghavan19, there was a delay of almost two years in obtaining an occupancy\n\ncertificate after the date stipulated in the ABA. As a consequence, there was a\n\nfailure to provide possession of the flat to the purchaser within a reasonable\n\nperiod. This Court dwelt on the terms of the ABA under which the builder was\n\nenti"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 20,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 855,
+      "latency_seconds": 0.24877045396715403
+    },
+    {
+      "id": "H08",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Find cases on consumer complaints filed before the 2019 Act and later changes in pecuniary jurisdiction.",
+      "expected_files": [
+        "2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+          "document_id": "doc_349e8207ac550d08c211",
+          "passage_id": "doc_349e8207ac550d08c211:p0020:s000001",
+          "page_number": 20,
+          "raw_passage_rank": 1,
+          "excerpt": "PART B\n\n                    hand, the consistent view under Section 6 (e) is that it does\n\n                    not apply to a mere change of forum.\n\nB.    The sum and substance of the submissions which were urged by Mr\n\nKrishnan Venugopal, learned Senior Counsel is that where a law provides for a\n\nchange in forum, this"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2024-09-06_dharmendra_sharma_v_agra_development_authority.pdf",
+          "document_id": "doc_b54aeb32beaf0d2875cb",
+          "passage_id": "doc_b54aeb32beaf0d2875cb:p0014:s000001",
+          "page_number": 14,
+          "raw_passage_rank": 2,
+          "excerpt": "complaint should have been filed before the State\n       Consumer Disputes Redressal Commission and not\n       the NCDRC, which has jurisdiction over matters\n       exceeding Rs. 1 crore as per Section 21(a)(i) of the\n       Consumer Protection Act, 1986. This Court finds\n       no merit in ADA’s argument. The NCDRC, i"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+          "document_id": "doc_448612550d17d7bd5fd6",
+          "passage_id": "doc_448612550d17d7bd5fd6:p0031:s000001",
+          "page_number": 31,
+          "raw_passage_rank": 20,
+          "excerpt": "CIVIL APPEAL NO. 3581-3590 OF 2020\n@ CIVIL APPEAL DIARY NO.9796/2019\nM/s Imperia Structures Ltd. vs. Anil Patni\n                                                                              31\n\n\n             PROVIDED that any person whose complaint in respect\n             of matters covered under sections 12, 14, 18 an"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2021-01-11_ireo_grace_realtech_pvt_ltd_v_abhishek_khanna.pdf",
+          "document_id": "doc_75b60d8ae2ceb421c4ac",
+          "passage_id": "doc_75b60d8ae2ceb421c4ac:p0040:s000002",
+          "page_number": 40,
+          "raw_passage_rank": 21,
+          "excerpt": "Provided that any person whose complaint in respect of matters covered\n             under sections 12, 14, 18 and section 19 is pending before the Consumer\n             Disputes Redressal Forum or the Consumer Disputes Redressal\n             Commission or the National Consumer Redressal Commission, established\n        "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2019-05-10_dlf_homes_panchkula_pvt_ltd_v_d_s_dhanda.pdf",
+          "document_id": "doc_eb0431ce7da4bbe453fa",
+          "passage_id": "doc_eb0431ce7da4bbe453fa:p0013:s000001",
+          "page_number": 13,
+          "raw_passage_rank": 30,
+          "excerpt": "iii) Such maintenance work shall be completed by the Appellant\n\n      within two months of the offer of possession but the payment of\n\n      interest at the rate of 9 per cent per annum will be for a period of\n\n      two months from the date of offer of possession in all situations.\n\n\n      v) Since the Complainants ha"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 30,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 1004,
+      "latency_seconds": 0.5020972259808332
+    },
+    {
+      "id": "H10",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Can buyers claim delay compensation after taking possession and executing conveyance deeds?",
+      "expected_files": [
+        "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+          "document_id": "doc_1fa6095791523e1a455c",
+          "passage_id": "doc_1fa6095791523e1a455c:p0013:s000002",
+          "page_number": 13,
+          "raw_passage_rank": 1,
+          "excerpt": "(ii)       The execution of conveyances or settlement deeds would not operate\n\n                 to preclude the flat buyers from claiming compensation. The emails of\n\n                 the developer clearly indicate that the flat buyers were not permitted to\n\n                 execute conveyances or to receive possession"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf",
+          "document_id": "doc_b15bcb36cb7c4090b42d",
+          "passage_id": "doc_b15bcb36cb7c4090b42d:p0002:s000004",
+          "page_number": 2,
+          "raw_passage_rank": 12,
+          "excerpt": "The adjustment of such\n             compensation shall be done only at the time of\n             execution of conveyance deed of the Dwelling Unit.”\n\n                                                 (emphasis supplied)"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+          "document_id": "doc_e0375cdc219a3ba31bed",
+          "passage_id": "doc_e0375cdc219a3ba31bed:p0003:s000002",
+          "page_number": 3,
+          "raw_passage_rank": 15,
+          "excerpt": "after referring to Clause 10 (relating to the project completion period), Clause 11\n\n(relating to the possession and conveyance of the apartment), as well as Clause\n\n13 (relating to delay in possession). The Commission found that the agreement\n\n\n4\n        The Commission in impugned order has recorded the statement of t"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+          "document_id": "doc_b37a1bd8ddbf2c5ece17",
+          "passage_id": "doc_b37a1bd8ddbf2c5ece17:p0040:s000001",
+          "page_number": 40,
+          "raw_passage_rank": 17,
+          "excerpt": "execution of the respective ABAs until the date of the offer of\n        possession after the receipt of the occupation certificate.”\n\n14.3.   The case of DLF Homes Developers Ltd. (supra), dealt with by a\n\n3-Judge Bench of this Court, had also been of delay in delivery of\n\npossession and therein, this Court held that c"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+          "document_id": "doc_448612550d17d7bd5fd6",
+          "passage_id": "doc_448612550d17d7bd5fd6:p0007:s000002",
+          "page_number": 7,
+          "raw_passage_rank": 19,
+          "excerpt": "(iv)     The Promoter shall offer to execute and register a\n                      conveyance deed in favour of the allotees or the\n                      association of the allottees, as the case may be, of\n                      the apartment, plot or building as the case may be,\n                      or on the common a"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 19,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 745,
+      "latency_seconds": 0.34485493501415476
+    },
+    {
+      "id": "G02",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "A defective tipper truck was used for many kilometres; should compensation be reduced for its use?",
+      "expected_files": [
+        "1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2009-08-07_madan_kumar_singh_d_thr_lrs_versus_distt_magistrate_sultanpur_ors.pdf",
+          "document_id": "doc_81b2c46e83abae2cd910",
+          "passage_id": "doc_81b2c46e83abae2cd910:p0011:s000003",
+          "page_number": 11,
+          "raw_passage_rank": 1,
+          "excerpt": "E       25. Apart from the above, it may also be seen that the\n  ·purchase of the truck by the appellant would also be covered\n   under explanation to Section 2(1 )(d) of the Act. The appellant\n   had mentioned categorically that he had bought the said truck        •\n   to be used exclusively by him for the purpose of "
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "document_id": "doc_f59bf7f7864ba441debe",
+          "passage_id": "doc_f59bf7f7864ba441debe:p0041:s000002",
+          "page_number": 41,
+          "raw_passage_rank": 2,
+          "excerpt": "seeds sold to the farmers and others and provisions have been          A\n· made for imposition of substantive punishment on a person\n  found guilty of violating the provisions relating the quality of the\n  seeds, the legislature has not put in place any adjudicatory\n  mechanism for compensating the farmers/growers of s"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf",
+          "document_id": "doc_ad09f4689c37f6e36938",
+          "passage_id": "doc_ad09f4689c37f6e36938:p0001:s000001",
+          "page_number": 1,
+          "raw_passage_rank": 3,
+          "excerpt": "A               TATA ENGINEERING AND LOCOMOTIVE\n                        CO. LTD. AND ANR.\n                                         v.\n                         GAJANAN Y. MANDREKAR\n\n                                   MAY 5, 1997\nB\n                [K. RAMASWAMY AND D.P. WADHWA, JJ.]\n\n          Consumer Protection Act, 19"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+          "document_id": "doc_4d085e0a25623d0f2e0f",
+          "passage_id": "doc_4d085e0a25623d0f2e0f:p0010:s000002",
+          "page_number": 10,
+          "raw_passage_rank": 12,
+          "excerpt": "19. Before proceeding further, it is essential to recapitulate the facts. Vaz\napproached the dealer to purchase a car; he was informed about the availability.\nThereafter, he appears to have been told to have the car registered (after payment of\nthe consideration), which he did. The vehicle delivery note and invoice (is"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+          "document_id": "doc_5ce7c0e7bdaca7a7c5f0",
+          "passage_id": "doc_5ce7c0e7bdaca7a7c5f0:p0013:s000004",
+          "page_number": 13,
+          "raw_passage_rank": 13,
+          "excerpt": "•'hi.mself\",        'exclusively           for the purpose of earning his livelihood' and .~by\n       ,_,,,. ,......... ,,-''•,I.,,~,.., .. _- ,. .. - .. ,tr'·'<> d-•r.-. -,·•• ,_,.,,.,,. ..,~c-'1 ··I••'\n         ·means of self-employment' m:ike the intention of Parliament abundaritly\n                       .--        "
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 13,
+      "ranking_complete": true,
+      "known_target_rank": 3,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 0.3333333333333333,
+      "total_matching_passages": 397,
+      "latency_seconds": 0.19237930397503078
+    },
+    {
+      "id": "G04",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Defective paddy seeds caused crop loss and compensation was reduced because the farmer did not avoid the loss.",
+      "expected_files": [
+        "2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "document_id": "doc_f59bf7f7864ba441debe",
+          "passage_id": "doc_f59bf7f7864ba441debe:p0041:s000002",
+          "page_number": 41,
+          "raw_passage_rank": 1,
+          "excerpt": "seeds sold to the farmers and others and provisions have been          A\n· made for imposition of substantive punishment on a person\n  found guilty of violating the provisions relating the quality of the\n  seeds, the legislature has not put in place any adjudicatory\n  mechanism for compensating the farmers/growers of s"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf",
+          "document_id": "doc_5f8d69fe831d7c4fef8d",
+          "passage_id": "doc_5f8d69fe831d7c4fef8d:p0005:s000002",
+          "page_number": 5,
+          "raw_passage_rank": 14,
+          "excerpt": "\"7. The germination of the paddy seeds in the nursery takes place\nD            within a period of 8-10 days after its sowing. Therefore, the\n             complainant would be able to know whether it was a proper\n             germination or not within a period of 10-12 days. When the\n             complainant had come to"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2005-02-18_haryana_seeds_development_corpn_ltd_versus_sadhu_and_anr.pdf",
+          "document_id": "doc_80940dc86bbf843be40d",
+          "passage_id": "doc_80940dc86bbf843be40d:p0005:s000001",
+          "page_number": 5,
+          "raw_passage_rank": 37,
+          "excerpt": "• .!-\n\n\n\n\n              HARYANA SEEDS DEVELOPMENT CORPN. LTD. v. SADHU [THAKKER, J ]           185\n--            The National Commission, however, dismissed revisions observing that A\n        the Consumer Forum had jurisdiction in the matter and the farmers did not\n        grow crop for commercial purposes. It also obs"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf",
+          "document_id": "doc_6f69ba295303f27c0f1c",
+          "passage_id": "doc_6f69ba295303f27c0f1c:p0012:s000003",
+          "page_number": 12,
+          "raw_passage_rank": 61,
+          "excerpt": "The damages awarded against the appellant may have gone\n      beyond the actual loss suffered by the respondent and may not represent\n      the actual loss suffered by him in monetary terms. But the provision of\n      Section 14 of the 1986 Act permits awarding punitive damages. Such\nG     damages, in our view, can be "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "document_id": "doc_acb13d5a7828c594df97",
+          "passage_id": "doc_acb13d5a7828c594df97:p0003:s000004",
+          "page_number": 3,
+          "raw_passage_rank": 76,
+          "excerpt": "Respondent No. I complainant had purchased a Maruti Car on 27.11.1996\nfrom the appellant through its authorized dealer, respondent No.2 herein, on\npayment of Rs.1,97,460.3 7 as sale price. After delivery of the car, the complainant\nnoticed that the clutch of the car was not functioning properly as it developed        G"
+        }
+      ],
+      "requests": 2,
+      "passages_examined": 76,
+      "ranking_complete": true,
+      "known_target_rank": 2,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 0.5,
+      "total_matching_passages": 436,
+      "latency_seconds": 0.2765915910131298
+    },
+    {
+      "id": "G06",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Find cases on replacing only the defective clutch assembly rather than replacing the entire car under warranty.",
+      "expected_files": [
+        "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "document_id": "doc_acb13d5a7828c594df97",
+          "passage_id": "doc_acb13d5a7828c594df97:p0001:s000002",
+          "page_number": 1,
+          "raw_passage_rank": 1,
+          "excerpt": "Respondent No. I had purchased a Maruti Car from Appellant through its\n    authorired dealer. He found defect in the car (clutch of the car was not functioning   E\n    properly) within warranty period. Appellant and its authorised dealer failed to\n    get the defect removed.\n\n          Consequently, Respondent No.I fil"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+          "document_id": "doc_977946514b90949101d5",
+          "passage_id": "doc_977946514b90949101d5:p0010:s000002",
+          "page_number": 10,
+          "raw_passage_rank": 3,
+          "excerpt": "8         13. In support of the aforesaid submissions, reference was\n    made to the decision of this Court in Maruti Udyog Ltd. vs.\n    Susheel Kumar Gabgotra [(2006) 4 SCC 644], in which it was,\n    inter alia, held that if the manufacturing defect was established,\n    then replacement of the entire item or the repla"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+          "document_id": "doc_4d085e0a25623d0f2e0f",
+          "passage_id": "doc_4d085e0a25623d0f2e0f:p0014:s000002",
+          "page_number": 14,
+          "raw_passage_rank": 10,
+          "excerpt": "“5.       The complainant states that he had already informed the\n               respondent that he had obtained financial assistance from the\n               Syndicate Bank, Agacaim Branch, Agacaim, Goa to purchase the\n               said car and the entire amount of the said car has been fully paid to\n               V"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf",
+          "document_id": "doc_079170c79493ee46f5f8",
+          "passage_id": "doc_079170c79493ee46f5f8:p0001:s000002",
+          "page_number": 1,
+          "raw_passage_rank": 13,
+          "excerpt": "Consumer Protection Act, 1986-Defect in newly purchased car-At the\ntime of delivery-Complaint with District Consumer Forum-Commissioner\nappointed by Forum found large number of defects-Direction by District C\n Farum to repair the car ft\"ee ofcost and replacement ofengine-State Consumer\n Forum directed the repair ft\"ee "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "document_id": "doc_214107072fe33011c140",
+          "passage_id": "doc_214107072fe33011c140:p0008:s000002",
+          "page_number": 8,
+          "raw_passage_rank": 23,
+          "excerpt": ")                The provisions of the said Act are in addition to and not in derogation\n           of the provisions of any other law.\n                                                                                               c\n                  Section 14 of the Act provides for powers of the Forum to issue an\n  "
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 23,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 394,
+      "latency_seconds": 0.1879657690296881
+    },
+    {
+      "id": "G08",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Farmers complained about defective seeds despite an arbitration clause and other remedies under the Seeds Act.",
+      "expected_files": [
+        "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "document_id": "doc_f59bf7f7864ba441debe",
+          "passage_id": "doc_f59bf7f7864ba441debe:p0051:s000002",
+          "page_number": 51,
+          "raw_passage_rank": 1,
+          "excerpt": "appellant, if the growers had applied for arbitration then in terms   A\nof Section 8 of the Arbitration and Conciliation Act the dispute\narising out of the arbitration clause had to be referred to an\nappropriate arbitrator and the District Consumer Forums were\nnot entitled to entertain their complaint. This contention\n"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2005-02-18_haryana_seeds_development_corpn_ltd_versus_sadhu_and_anr.pdf",
+          "document_id": "doc_80940dc86bbf843be40d",
+          "passage_id": "doc_80940dc86bbf843be40d:p0005:s000001",
+          "page_number": 5,
+          "raw_passage_rank": 47,
+          "excerpt": "• .!-\n\n\n\n\n              HARYANA SEEDS DEVELOPMENT CORPN. LTD. v. SADHU [THAKKER, J ]           185\n--            The National Commission, however, dismissed revisions observing that A\n        the Consumer Forum had jurisdiction in the matter and the farmers did not\n        grow crop for commercial purposes. It also obs"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf",
+          "document_id": "doc_5f8d69fe831d7c4fef8d",
+          "passage_id": "doc_5f8d69fe831d7c4fef8d:p0001:s000002",
+          "page_number": 1,
+          "raw_passage_rank": 55,
+          "excerpt": "Consumer filed a complaint against seller for selling sub-standard\nC quality of seeds which has resulted in loss/damage to him-District Forum\n  directed the seller to refund price of the seeds and also damages-State\n  Commission modified the order directing the seller to refund the actual\n  price of the seeds with inte"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "document_id": "doc_acb13d5a7828c594df97",
+          "passage_id": "doc_acb13d5a7828c594df97:p0003:s000004",
+          "page_number": 3,
+          "raw_passage_rank": 74,
+          "excerpt": "Respondent No. I complainant had purchased a Maruti Car on 27.11.1996\nfrom the appellant through its authorized dealer, respondent No.2 herein, on\npayment of Rs.1,97,460.3 7 as sale price. After delivery of the car, the complainant\nnoticed that the clutch of the car was not functioning properly as it developed        G"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "document_id": "doc_214107072fe33011c140",
+          "passage_id": "doc_214107072fe33011c140:p0008:s000002",
+          "page_number": 8,
+          "raw_passage_rank": 79,
+          "excerpt": ")                The provisions of the said Act are in addition to and not in derogation\n           of the provisions of any other law.\n                                                                                               c\n                  Section 14 of the Act provides for powers of the Forum to issue an\n  "
+        }
+      ],
+      "requests": 2,
+      "passages_examined": 79,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 454,
+      "latency_seconds": 0.2335883830091916
+    },
+    {
+      "id": "G10",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Airbags did not deploy in a frontal collision; find cases discussing expert evidence and punitive damages.",
+      "expected_files": [
+        "2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf",
+          "document_id": "doc_6f69ba295303f27c0f1c",
+          "passage_id": "doc_6f69ba295303f27c0f1c:p0011:s000002",
+          "page_number": 11,
+          "raw_passage_rank": 1,
+          "excerpt": "and the respondent consumer. This issue was rejected by both the                A\nconsumer fora. No argument has been advanced before us on this point\nand we do not find any error in the reasoning of the National Commission\non this point.\n       9. There are findings of the two fora about the defect in the product\nsold"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+          "document_id": "doc_4d085e0a25623d0f2e0f",
+          "passage_id": "doc_4d085e0a25623d0f2e0f:p0016:s000002",
+          "page_number": 16,
+          "raw_passage_rank": 16,
+          "excerpt": "“15. What survives for consideration is the submission of the\n              learned Senior Counsel for the appellant that there was no claim\n              before the National Commission for the punitive damages nor had\n              the appellant an opportunity to meet such claim and that part of the\n              orde"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+          "document_id": "doc_977946514b90949101d5",
+          "passage_id": "doc_977946514b90949101d5:p0008:s000002",
+          "page_number": 8,
+          "raw_passage_rank": 22,
+          "excerpt": "to the evidence adduced by the parties and the materials on\n    record. Ms. Suri also questioned the finding that the refund of:\n    the cost of the vehicle would also not be justified, since the,\n    Petitioner had not taken the vehicle from the dealer despite their\nE   letter certifying that the vehicle had no defect"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2005-02-18_haryana_seeds_development_corpn_ltd_versus_sadhu_and_anr.pdf",
+          "document_id": "doc_80940dc86bbf843be40d",
+          "passage_id": "doc_80940dc86bbf843be40d:p0005:s000001",
+          "page_number": 5,
+          "raw_passage_rank": 25,
+          "excerpt": "• .!-\n\n\n\n\n              HARYANA SEEDS DEVELOPMENT CORPN. LTD. v. SADHU [THAKKER, J ]           185\n--            The National Commission, however, dismissed revisions observing that A\n        the Consumer Forum had jurisdiction in the matter and the farmers did not\n        grow crop for commercial purposes. It also obs"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "document_id": "doc_f59bf7f7864ba441debe",
+          "passage_id": "doc_f59bf7f7864ba441debe:p0011:s000001",
+          "page_number": 11,
+          "raw_passage_rank": 26,
+          "excerpt": "NATIONAL SEEDS CORPORATION LTD. v. M.            1075\n            MADHUSUDHAN REDDY\n\n same is required to be sent to an appropriate laboratory A\n for analysis or test for the purpose of finding out whether\n the goods suffer from any defect as alleged in the\n complaint or from any other defect. In some of these\n cases, "
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 26,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 382,
+      "latency_seconds": 0.11868359800428152
+    },
+    {
+      "id": "I02",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Vehicle theft was reported to police promptly but notice to the insurer was delayed.",
+      "expected_files": [
+        "2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2023-07-31_ashok_kumar_versus_new_india_assurance_co_ltd.pdf",
+          "document_id": "doc_512bd5e0a9d3c18940e6",
+          "passage_id": "doc_512bd5e0a9d3c18940e6:p0015:s000001",
+          "page_number": 15,
+          "raw_passage_rank": 1,
+          "excerpt": "1254   SUPREME COURT REPORTS                               [2023] 9 S.C.R.\n\n\n A     14. We find that the second part of Condition 1 deals with the\n       ‘theft or criminal act other than the accident’. It provides that\n       in case of theft or criminal act which may be the subject of a\n       claim under the policy,"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf",
+          "document_id": "doc_ebbfcc6800e0b517dcbb",
+          "passage_id": "doc_ebbfcc6800e0b517dcbb:p0003:s000001",
+          "page_number": 3,
+          "raw_passage_rank": 2,
+          "excerpt": "566            SUPREME COURT REPORTS                      [2020] 2 S.C.R.\n\n\nA           422 ; New India Assurance Co. Ltd. v. Trilochan Jane\n            (2012) CPJ 441 (NC) – referred to.\n            Arnold v. Britton [2015] UKSC 36 – referred to.\n             1.2 The second part of Condition No.1 deals with the ‘theft"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2022-02-11_jaina_construction_company_versus_the_oriental_insurance_company_limited_anr.pdf",
+          "document_id": "doc_4cdf3b56e817d21f9c27",
+          "passage_id": "doc_4cdf3b56e817d21f9c27:p0007:s000002",
+          "page_number": 7,
+          "raw_passage_rank": 4,
+          "excerpt": "that in case of theft or criminal act which may be the subject     A\n    of a claim under the policy, the insured shall give immediate\n    notice to the police and cooperate with the company in securing\n    the conviction of the offender. The object behind giving\n    immediate notice to the police appears to be that if"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2021-09-30_united_india_insurance_co_ltd_versus_sushil_kumar_godara.pdf",
+          "document_id": "doc_68beac2ceac5bb8ce8af",
+          "passage_id": "doc_68beac2ceac5bb8ce8af:p0003:s000002",
+          "page_number": 3,
+          "raw_passage_rank": 18,
+          "excerpt": "On 28-07-2011 the complainant went to Jodhpur for business purposes;          A\nand stayed in Geeta Guest House at night. Whilst there, his vehicle was\nparked outside the guest house premises. When the respondent awoke\nin the morning, he found that the Bolero car had been stolen. He lodged\na first information report (F"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2024-12-17_rajesh_kumar_v_national_insurance.pdf",
+          "document_id": "doc_c0005931785bff69b6cf",
+          "passage_id": "doc_c0005931785bff69b6cf:p0005:s000001",
+          "page_number": 5,
+          "raw_passage_rank": 22,
+          "excerpt": "intimation not being fatal and also that the claim of the\n\n     accident was promptly reported to the police, the Commission,\n\n     however proceeded to rely on Condition no. 4 of the policy to\n\n     reduce the insurance payable. As per Condition No.4, the\n\n     vehicle could not have been left unattended by an insured"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 22,
+      "ranking_complete": true,
+      "known_target_rank": 2,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 0.5,
+      "total_matching_passages": 999,
+      "latency_seconds": 0.10409734898712486
+    },
+    {
+      "id": "I04",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Find cases on consumer forum scrutiny of a surveyors loss assessment after factory waste paper was destroyed by fire.",
+      "expected_files": [
+        "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+          "document_id": "doc_a2e06582df2112c7fae4",
+          "passage_id": "doc_a2e06582df2112c7fae4:p0001:s000003",
+          "page_number": 1,
+          "raw_passage_rank": 1,
+          "excerpt": "23 and 2(1)(g) –\n      Surveyor’s Report – Assessment of loss – Correctness of – Accidental\n      fire in the factory of complainant – Waste paper destroyed by fire –\nC\n      Claim raised by complainant estimating the value of the paper\n      destroyed – However, the surveyor appointed by the Insurance\n      Company as"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf",
+          "document_id": "doc_0a72f8e6361fd682b109",
+          "passage_id": "doc_0a72f8e6361fd682b109:p0026:s000002",
+          "page_number": 26,
+          "raw_passage_rank": 7,
+          "excerpt": "CIVIL APPEAL NO(S).2821 OF 2012 – National Insurance                     A\nCo. Ltd. v. M/s Ankur and Another.\n      59. The judgment under appeal is dated 15th December, 2010\npassed by the National Commission.\n       60. Brief facts of the case are that the respondent is engaged in\nthe business of garments in wholesale"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2021-08-18_national_insurance_company_ltd_versus_m_s_hareshwar_enterprises_p_ltd_ors.pdf",
+          "document_id": "doc_93a987377d7cf184a5db",
+          "passage_id": "doc_93a987377d7cf184a5db:p0001:s000002",
+          "page_number": 1,
+          "raw_passage_rank": 8,
+          "excerpt": "– Plant and machinery\n                                                                          C\nin respondent no.1’s factory was charged in favor of respondent\nno.2 as security and stock in trade was hypothecated to respondent\nno.3 for discharge of loan obtained from them – The factory, plant\nand machinery were cover"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2020-01-28_oriental_insurance_company_limited_versus_m_s_j_k_cement_works.pdf",
+          "document_id": "doc_65fa5eeaa26cec250e00",
+          "passage_id": "doc_65fa5eeaa26cec250e00:p0001:s000002",
+          "page_number": 1,
+          "raw_passage_rank": 11,
+          "excerpt": "A            ORIENTAL INSURANCE COMPANY LIMITED\n                                      v.\n                        M/S. J.K. CEMENT WORKS\n                        (Civil Appeal No. 7402 of 2009)\nB                            JANUARY 28, 2020\n                [MOHAN M. SHANTANAGOUDAR AND\n                     R. SUBHASH REDDY"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2022-05-02_narsingh_ispat_ltd_versus_oriental_insurance_company_ltd_anr.pdf",
+          "document_id": "doc_282390fc8ea2d136f33d",
+          "passage_id": "doc_282390fc8ea2d136f33d:p0007:s000002",
+          "page_number": 7,
+          "raw_passage_rank": 17,
+          "excerpt": "that liability arises under the said policy. He submitted that the appellant   A\nfailed to discharge the burden. He would, therefore, submit that no\ninterference is called for with the finding of the Commission.\n       10. We have given a careful consideration to the submissions of\nthe rival parties. In its letter date"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 17,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 669,
+      "latency_seconds": 0.12211141095031053
+    },
+    {
+      "id": "I06",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "A renewed medical insurance policy introduced a coverage cap without informing the insured before accepting the premium.",
+      "expected_files": [
+        "2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf",
+          "document_id": "doc_d6eaea3c07262b502524",
+          "passage_id": "doc_d6eaea3c07262b502524:p0016:s000003",
+          "page_number": 16,
+          "raw_passage_rank": 1,
+          "excerpt": "In such a situation, there can be said to be no consensus ad\n      idem on the introduction of the cap on the coverage by the insurer, as\nF     the appellants were not informed that they had paid premium for a new\n      policy, but were led to believe that they had in fact renewed a pre-\n      existing policy on the sa"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf",
+          "document_id": "doc_51a588de43b003d99bdf",
+          "passage_id": "doc_51a588de43b003d99bdf:p0027:s000003",
+          "page_number": 27,
+          "raw_passage_rank": 21,
+          "excerpt": "The Company Agrees (Subject to the conditions\n             and exclusions contained herein or endorsed or otherwise\nG            expressed hereon) that if after payment of the premium the\n             property insured described in the said schedule or any part of\n             such property be destroyed or damaged by an"
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2021-11-15_the_oriental_insurance_co_ltd_versus_malana_power_company_ltd.pdf",
+          "document_id": "doc_de79a2e9c4ce008e0846",
+          "passage_id": "doc_de79a2e9c4ce008e0846:p0005:s000002",
+          "page_number": 5,
+          "raw_passage_rank": 22,
+          "excerpt": "conditions of the policy to reduce the insurance coverage to Rs.5.00         A\nCrores from Rs.10.00 Crores. It is specifically mentioned in the letter\ndated 11.11.2002 issued by the appellant that the sum insured had to be\nkept at Rs.5.00 Crores as no reinsurer was willing to accept the sum\ninsured beyond Rs.5.00 Crore"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2023-07-04_om_prakash_ahuja_v_reliance.pdf",
+          "document_id": "doc_6d16f436f270ed54f9a7",
+          "passage_id": "doc_6d16f436f270ed54f9a7:p0006:s000001",
+          "page_number": 6,
+          "raw_passage_rank": 23,
+          "excerpt": "Civil Appeal Nos. 2769-2770 of 2023\n\n\n\ncancer. Reliance was placed on order passed by this Court in Sulbha\n\nPrakash Motegaonkar v. LIC1. However, for the period subsequent\n\nto 6.7.2009, the claim was not accepted by the insurance company. On\n\na complaint filed by the appellant, a direction was issued by the District\n\nF"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2021-12-06_manmohan_nanda_v_united_india.pdf",
+          "document_id": "doc_6ab2ddc810036c05fd92",
+          "passage_id": "doc_6ab2ddc810036c05fd92:p0008:s000001",
+          "page_number": 8,
+          "raw_passage_rank": 26,
+          "excerpt": "8\n\n\nnature of coverage and excluded pre­existing conditions as defined in\n\ngeneral condition 10. That on boarding the flight to San Francisco\n\nfrom Delhi airport on 19th May, 2009, the appellant travelled in good\n\nhealth and was fit on the flight. It is only on arrival at San Francisco\n\nairport that the appellant felt "
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 26,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 986,
+      "latency_seconds": 0.09861224598716944
+    },
+    {
+      "id": "I08",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Does a business become excluded as a consumer when it purchases fire insurance for its assets?",
+      "expected_files": [
+        "2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf",
+          "document_id": "doc_0a72f8e6361fd682b109",
+          "passage_id": "doc_0a72f8e6361fd682b109:p0001:s000003",
+          "page_number": 1,
+          "raw_passage_rank": 1,
+          "excerpt": "Consumer Protection Act, 1986 – s.2(1)(d) – Respondent\n      (commercial enterprise) had taken fire insurance policy from the\n      appellant insurance company – Respondent sufferred damage due\nC\n      to fire – Appellant denied the claim of respondent – Respondent\n      filed complaint before the State Commission for "
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf",
+          "document_id": "doc_51a588de43b003d99bdf",
+          "passage_id": "doc_51a588de43b003d99bdf:p0012:s000003",
+          "page_number": 12,
+          "raw_passage_rank": 3,
+          "excerpt": "According to him, a contract of\ninsurance is to be strictly construed between the parties to the contract.\nHe submits that there was no insurable interest of the farmers and the\ntripartite agreement entered between the Bank, the farmers and the\ncold store was never disclosed to the insurance company. He further        "
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2021-08-18_national_insurance_company_ltd_versus_m_s_hareshwar_enterprises_p_ltd_ors.pdf",
+          "document_id": "doc_93a987377d7cf184a5db",
+          "passage_id": "doc_93a987377d7cf184a5db:p0007:s000003",
+          "page_number": 7,
+          "raw_passage_rank": 8,
+          "excerpt": "The respondent No.3 had\nalso advanced money to the respondent No.1 for procurement of stock           D\nin trade, which was accordingly hypothecated to them. In order to cover\nthe risk of fire, flood and earthquake to the factory building and also the\nplant and machinery, the respondent No.1 secured insurance policies\n"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2021-12-06_manmohan_nanda_v_united_india.pdf",
+          "document_id": "doc_6ab2ddc810036c05fd92",
+          "passage_id": "doc_6ab2ddc810036c05fd92:p0029:s000002",
+          "page_number": 29,
+          "raw_passage_rank": 11,
+          "excerpt": "“Contra     proferentem    rule.­Where     there    is\n          ambiguity in the policy the court will apply the\n          contra proferentem rule. Where a policy is\n          produced by the insurers, it is their business to\n          see that precision and clarity are attained and, if\n          they fail to do so, t"
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+          "document_id": "doc_a2e06582df2112c7fae4",
+          "passage_id": "doc_a2e06582df2112c7fae4:p0001:s000003",
+          "page_number": 1,
+          "raw_passage_rank": 28,
+          "excerpt": "23 and 2(1)(g) –\n      Surveyor’s Report – Assessment of loss – Correctness of – Accidental\n      fire in the factory of complainant – Waste paper destroyed by fire –\nC\n      Claim raised by complainant estimating the value of the paper\n      destroyed – However, the surveyor appointed by the Insurance\n      Company as"
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 28,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 996,
+      "latency_seconds": 0.10712199797853827
+    },
+    {
+      "id": "I10",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "A driver rescued an injured passenger after an accident, leaving the overturned car unattended before it caught fire.",
+      "expected_files": [
+        "2024-12-17_rajesh_kumar_v_national_insurance.pdf"
+      ],
+      "status": "ok",
+      "cases": [
+        {
+          "case_rank": 1,
+          "local_filename": "2024-12-17_rajesh_kumar_v_national_insurance.pdf",
+          "document_id": "doc_c0005931785bff69b6cf",
+          "passage_id": "doc_c0005931785bff69b6cf:p0003:s000001",
+          "page_number": 3,
+          "raw_passage_rank": 1,
+          "excerpt": "4.   At the time of the accident, the appellant had a co-passenger\n\n     along with him. While both the occupants of the car had\n\n     suffered some injuries, the appellant felt that the co-passenger\n\n     needed immediate attention. The appellant rushed the co-\n\n     passenger to a hospital, leaving the car capsized i"
+        },
+        {
+          "case_rank": 2,
+          "local_filename": "2023-07-31_ashok_kumar_versus_new_india_assurance_co_ltd.pdf",
+          "document_id": "doc_512bd5e0a9d3c18940e6",
+          "passage_id": "doc_512bd5e0a9d3c18940e6:p0010:s000002",
+          "page_number": 10,
+          "raw_passage_rank": 3,
+          "excerpt": "driver or employee of the insured. In the event of any accident or                     A\n        breakdown, the vehicle insured shall not be left unattended without\n        proper precautions being taken to prevent further damage or loss\n        and if the vehicle insured be driven before the necessary repairs\n        "
+        },
+        {
+          "case_rank": 3,
+          "local_filename": "2022-11-09_texco_marketing_v_tata_aig.pdf",
+          "document_id": "doc_051c596fe01acaabb18e",
+          "passage_id": "doc_051c596fe01acaabb18e:p0002:s000002",
+          "page_number": 2,
+          "raw_passage_rank": 10,
+          "excerpt": "not in dispute. The amount payable is only after due deduction of the goods\n\n   meant for the third party.\n\n4. The aforesaid decision was overturned by the National Consumer Disputes\n\n   Redressal Commission (hereinafter referred to as ‘the National Commission’),\n\n\n                                          2"
+        },
+        {
+          "case_rank": 4,
+          "local_filename": "2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf",
+          "document_id": "doc_4258ae29ee40b233ddfd",
+          "passage_id": "doc_4258ae29ee40b233ddfd:p0004:s000002",
+          "page_number": 4,
+          "raw_passage_rank": 12,
+          "excerpt": "\"We have examined the entire material on record and\nE         given our thoughtful consideration to the arguments\n          advanced before us. The State Commission, after a careful\n          examination of the facts of this case and after examining\n          the Licence Clerk of the Theog Licencing Authority came\n    "
+        },
+        {
+          "case_rank": 5,
+          "local_filename": "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+          "document_id": "doc_a2e06582df2112c7fae4",
+          "passage_id": "doc_a2e06582df2112c7fae4:p0006:s000004",
+          "page_number": 6,
+          "raw_passage_rank": 19,
+          "excerpt": "Admittedly, the respondent-Insurance Company appointed one\nShri Kapil Vaish, a Chartered Accountant, on 16.11.2007 itself (the day\nfollowing the date of fire accident), to conduct a spot inspection and\nfile a status report. When he visited the factory premises, the fire fighting\n                                        "
+        }
+      ],
+      "requests": 1,
+      "passages_examined": 19,
+      "ranking_complete": true,
+      "known_target_rank": 1,
+      "hit_at_5": 1,
+      "reciprocal_rank_at_5": 1.0,
+      "total_matching_passages": 373,
+      "latency_seconds": 0.0770882290089503
+    }
+  ]
+}

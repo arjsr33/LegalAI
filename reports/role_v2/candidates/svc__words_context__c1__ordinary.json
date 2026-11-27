@@ -1,0 +1,331 @@
+{
+  "id": "svc__words_context__c1__ordinary",
+  "created_at_utc": "2026-11-25T05:52:30.821960+00:00",
+  "configuration": {
+    "profile": "words_context",
+    "kind": "svc",
+    "C": 1.0,
+    "class_weight": null
+  },
+  "feature_fingerprint": "49e9dcd3f708f71ca4ab1b3be4223c259e20510654dfd81f7ac3398aa8fcfcb0",
+  "metrics": {
+    "accuracy": 0.6397923875432526,
+    "macro_f1": 0.47058267466425163,
+    "weighted_f1": 0.6215184935039667,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.5941358024691358,
+        "recall": 0.7809330628803245,
+        "f1-score": 0.6748466257668712,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.29411764705882354,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.19230769230769232,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.4666666666666667,
+        "recall": 0.18421052631578946,
+        "f1-score": 0.2641509433962264,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.5905044510385756,
+        "recall": 0.685025817555938,
+        "f1-score": 0.6342629482071713,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.7804878048780488,
+        "recall": 0.6274509803921569,
+        "f1-score": 0.6956521739130435,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.91875,
+        "recall": 0.765625,
+        "f1-score": 0.8352272727272727,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.7966903073286052,
+        "recall": 0.6620825147347741,
+        "f1-score": 0.723175965665236,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.37037037037037035,
+        "recall": 0.2112676056338028,
+        "f1-score": 0.26905829596412556,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.5217391304347826,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25263157894736843,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.5483870967741935,
+        "recall": 0.14655172413793102,
+        "f1-score": 0.23129251700680273,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.8444444444444444,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8351648351648352,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.5909090909090909,
+        "recall": 0.4482758620689655,
+        "f1-score": 0.5098039215686274,
+        "support": 29.0
+      },
+      "accuracy": 0.6397923875432526,
+      "macro avg": {
+        "precision": 0.5628617547979028,
+        "recall": 0.43438721998194085,
+        "f1-score": 0.47058267466425163,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.6358265626745424,
+        "recall": 0.6397923875432526,
+        "f1-score": 0.6215184935039667,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        770,
+        10,
+        5,
+        152,
+        1,
+        4,
+        16,
+        0,
+        17,
+        7,
+        1,
+        1,
+        2
+      ],
+      [
+        30,
+        10,
+        3,
+        16,
+        0,
+        0,
+        1,
+        0,
+        8,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        16,
+        6,
+        7,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        136,
+        5,
+        0,
+        398,
+        6,
+        1,
+        24,
+        0,
+        3,
+        0,
+        3,
+        2,
+        3
+      ],
+      [
+        13,
+        0,
+        0,
+        4,
+        32,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        20,
+        1,
+        0,
+        3,
+        0,
+        147,
+        17,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        96,
+        2,
+        0,
+        48,
+        1,
+        4,
+        337,
+        0,
+        11,
+        0,
+        7,
+        1,
+        2
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        87,
+        0,
+        0,
+        8,
+        0,
+        0,
+        15,
+        0,
+        30,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        48,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        0,
+        2,
+        12,
+        1,
+        4,
+        0
+      ],
+      [
+        56,
+        0,
+        0,
+        30,
+        1,
+        0,
+        8,
+        0,
+        4,
+        0,
+        17,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        4,
+        1,
+        76,
+        1
+      ],
+      [
+        10,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  "fit_seconds": 5.49426060100086,
+  "model_bytes": 11181817,
+  "process_peak_rss_mb": 460.6328125,
+  "model_path": "models/role_v2/candidates/svc__words_context__c1__ordinary.joblib",
+  "model_sha256": "d411af39e7c2de53cff54e448d9bce8e8f2734923cf324ed64458d3dcc96ec9b",
+  "warnings": [],
+  "converged": true,
+  "training_rows": 28010,
+  "validation_rows": 2890,
+  "test_used": false
+}

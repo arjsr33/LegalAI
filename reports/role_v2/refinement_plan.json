@@ -1,0 +1,7 @@
+{
+  "profiles": [
+    "words_context_structure",
+    "words_char_structure"
+  ],
+  "selection_basis": "Two strongest screening feature families by dev macro-F1"
+}

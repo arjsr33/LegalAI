@@ -1,0 +1,171 @@
+{
+  "checked_at_utc": "2026-11-27T09:56:29.218590+00:00",
+  "scope": "Public repository metadata only; no gated data or model content downloaded",
+  "datasets": [
+    {
+      "dataset": "L-NLProc/NyayaAnumana-Classification-Data",
+      "api_url": "https://huggingface.co/api/datasets/L-NLProc/NyayaAnumana-Classification-Data?blobs=true",
+      "revision": "3c63270628ea55931c39f988878deeec5373445a",
+      "gated": "auto",
+      "publisher_license_metadata": "apache-2.0",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 31,
+          "sha256": null
+        },
+        {
+          "path": "dev/binary/binary_dev.zip",
+          "bytes": 525659262,
+          "sha256": "9f335da77ffb2aa41631ada0db7f1d52acc876fb688c19f753666bda37a84390"
+        },
+        {
+          "path": "dev/ternary/ternary_dev.zip",
+          "bytes": 667554271,
+          "sha256": "a8a272a9f8ede6f9ecdb047c359db59e8adb4fe4ebdf16d7df8cc415d9447aa5"
+        },
+        {
+          "path": "test/2020_2024_single.zip",
+          "bytes": 263636668,
+          "sha256": "0542b90bdedf8f636207c8a983591602f3130e174fec91ea831e4a483278d770"
+        },
+        {
+          "path": "test/binary/binary_test.zip",
+          "bytes": 1049775086,
+          "sha256": "a0b87cb352d6e0d0066724c0cd7016a4065224d43b70dd79da70b947bc6c0ae8"
+        },
+        {
+          "path": "test/ternary/ternary_test.zip",
+          "bytes": 1342062421,
+          "sha256": "d251e93eeae611b2e60e24a4f896398958fa42a2b4eca2581ddf8ffd0e654454"
+        },
+        {
+          "path": "train/binary_multi_train.zip",
+          "bytes": 6544196663,
+          "sha256": "0ab3d8a9a606bdad750e06e0c09cb1563952e48f2c8153575b4ceb7e1a08d38e"
+        },
+        {
+          "path": "train/ternary_multi_train.zip",
+          "bytes": 4674849320,
+          "sha256": "84745450cedde58004e2abbe41eafe34f8483c59838268e96332b32ff8f12d23"
+        }
+      ]
+    },
+    {
+      "dataset": "L-NLProc/NyayaAnumana-Explanation-Data",
+      "api_url": "https://huggingface.co/api/datasets/L-NLProc/NyayaAnumana-Explanation-Data?blobs=true",
+      "revision": "8940d4b572a9e86c741851d03c922e3f4ed23970",
+      "gated": "auto",
+      "publisher_license_metadata": "apache-2.0",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2577,
+          "sha256": null
+        },
+        {
+          "path": "ILDC Expert Explanation data/Input_ILDC_54rows.csv",
+          "bytes": 223139,
+          "sha256": null
+        },
+        {
+          "path": "PredEx Explanation Test Data/PREDEX_TEST_3044.csv",
+          "bytes": 88178114,
+          "sha256": "c0d2732b2184e65d7dfb9c97756795f61ab491cfb2b756777831c0f60937bd8e"
+        },
+        {
+          "path": "README.md",
+          "bytes": 31,
+          "sha256": null
+        }
+      ]
+    },
+    {
+      "dataset": "opennyaiorg/InJudgements_dataset",
+      "api_url": "https://huggingface.co/api/datasets/opennyaiorg/InJudgements_dataset?blobs=true",
+      "revision": "0fed351b1eb042ae6eee252b3983cba75da7e8b5",
+      "gated": "auto",
+      "publisher_license_metadata": "apache-2.0",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2307,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 17279,
+          "sha256": null
+        },
+        {
+          "path": "data/train-00000-of-00002-add4caaf8fbc6a8c.parquet",
+          "bytes": 150016037,
+          "sha256": "69c82f2d58261644e89471585b705836c13f57cf2ec0ae38db8265d0ad48230d"
+        },
+        {
+          "path": "data/train-00001-of-00002-09ac6bd45d6b3658.parquet",
+          "bytes": 143254243,
+          "sha256": "3583c02a9335b5f78394952f3fd33ed1a6f1fd82243a7813b308ee9869c1f42c"
+        }
+      ]
+    },
+    {
+      "dataset": "opennyaiorg/aalap_instruction_dataset",
+      "api_url": "https://huggingface.co/api/datasets/opennyaiorg/aalap_instruction_dataset?blobs=true",
+      "revision": "44f926923f1e5c6ca0ab45bff950764083d84e9a",
+      "gated": "auto",
+      "publisher_license_metadata": "other",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2307,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 22802,
+          "sha256": null
+        },
+        {
+          "path": "data/test-00000-of-00001-c4653fdde527ae78.parquet",
+          "bytes": 4122642,
+          "sha256": "e78347cca8e2253ef6c1e1f52ab215c8ff79e82a72bf94f7485afee7d2ec4c0c"
+        },
+        {
+          "path": "data/train-00000-of-00001-5242b1cfcb40f3dc.parquet",
+          "bytes": 92929056,
+          "sha256": "4cf96b9fe8abff9d55a46d8d5b0a3f4e79631e85fa0fd3738e2e8308be640b09"
+        }
+      ]
+    },
+    {
+      "dataset": "vaquill/open-india-law",
+      "api_url": "https://huggingface.co/api/datasets/vaquill/open-india-law?blobs=true",
+      "revision": "58ea6d8b6859f8039ee68dff5af636f787b02463",
+      "gated": "auto",
+      "publisher_license_metadata": "cc-by-4.0",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 28203,
+          "sha256": null
+        },
+        {
+          "path": "in_central_legislation.parquet",
+          "bytes": 26515484,
+          "sha256": "2a3aab1a2d7a8d3f2e87035870ff6f2f429d34d60b98dd6ab389502df0d4cb73"
+        },
+        {
+          "path": "in_supreme-court_judgments.parquet",
+          "bytes": 3761559020,
+          "sha256": "7b983854af62791d37085f28ac40fa3d0b0362a5fb4da8111e8c2f13415f4b5a"
+        }
+      ]
+    }
+  ]
+}

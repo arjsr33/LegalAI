@@ -1,0 +1,7 @@
+[Unit]
+Description=Bharat Legal AI persistent VPS application
+Wants=bharat-legal-mongo.service bharat-legal-qwen.service bharat-legal-python.service bharat-legal-express.service
+After=bharat-legal-mongo.service bharat-legal-qwen.service bharat-legal-python.service bharat-legal-express.service
+
+[Install]
+WantedBy=default.target

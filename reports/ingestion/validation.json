@@ -1,0 +1,674 @@
+{
+  "checks": {
+    "all_page_and_passage_offsets_valid": true,
+    "all_source_records_represented": true,
+    "source_sha256_verified": true,
+    "unique_identifiers": true
+  },
+  "counts": {
+    "characters": 2765717,
+    "documents": 55,
+    "documents_by_category": {
+      "goods_warranty": 14,
+      "housing": 18,
+      "insurance": 20,
+      "statute": 3
+    },
+    "extraction_status": {
+      "extracted": 55
+    },
+    "judgments": 52,
+    "pages": 1254,
+    "passages": 3360,
+    "passages_by_region": {
+      "judgment": 2601,
+      "report_material": 352,
+      "statute": 407
+    },
+    "statutes": 3
+  },
+  "document_diagnostics": [
+    {
+      "document_id": "doc_04c323ecfb5bbca86b00",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2009-07-15_maruti_suzuki_india_ltd_versus_rajiv_kumar_loomba_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_079170c79493ee46f5f8",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_214107072fe33011c140",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_314d1b7a35e048d683df",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2019-04-01_dr_d_j_de_souza_versus_managing_director_cpc_diagnostics_pvt_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_4d085e0a25623d0f2e0f",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_5ce7c0e7bdaca7a7c5f0",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_5f8d69fe831d7c4fef8d",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_6f69ba295303f27c0f1c",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_80940dc86bbf843be40d",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2005-02-18_haryana_seeds_development_corpn_ltd_versus_sadhu_and_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_81b2c46e83abae2cd910",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2009-08-07_madan_kumar_singh_d_thr_lrs_versus_distt_magistrate_sultanpur_ors.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_977946514b90949101d5",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_acb13d5a7828c594df97",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_ad09f4689c37f6e36938",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_f59bf7f7864ba441debe",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/goods_warranty/2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json"
+    },
+    {
+      "document_id": "doc_1fa6095791523e1a455c",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_349e8207ac550d08c211",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_448612550d17d7bd5fd6",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_5455a12275bad0642138",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2018-03-12_fortune_infrastructure_v_trevor_d_lima.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_55310871198ce407f7e2",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_75b60d8ae2ceb421c4ac",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2021-01-11_ireo_grace_realtech_pvt_ltd_v_abhishek_khanna.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_77a0828b26aa812f5e4e",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2023-02-09_debashis_sinha_v_r_n_r_enterprise.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_97fae3c84faa171aaa83",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2021-11-11_newtech_promoters_and_developers_pvt_ltd_v_state_of_uttar_pradesh.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_b15bcb36cb7c4090b42d",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_b37a1bd8ddbf2c5ece17",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_b54aeb32beaf0d2875cb",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2024-09-06_dharmendra_sharma_v_agra_development_authority.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_bccfd16558489bfa3026",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2018-10-23_supertech_ltd_v_rajni_goyal.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_ca56e1dafcee2b04ffc0",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2021-07-22_laureate_buildwell_pvt_ltd_v_charanjeet_singh.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_d9be971191cef92dbf62",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2025-09-24_rajnesh_sharma_v_business_park_town_planners_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_e0375cdc219a3ba31bed",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_eb0431ce7da4bbe453fa",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2019-05-10_dlf_homes_panchkula_pvt_ltd_v_d_s_dhanda.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_f1a2d0e67061d6faf34e",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_f340103d3de2d4e6a71a",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/housing/2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/housing/manifest.json"
+    },
+    {
+      "document_id": "doc_051c596fe01acaabb18e",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2022-11-09_texco_marketing_v_tata_aig.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_0a72f8e6361fd682b109",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_242c607a6729da63bff1",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2022-10-18_jsk_industries_pvt_ltd_versus_oriental_insurance_company_limited.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_282390fc8ea2d136f33d",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2022-05-02_narsingh_ispat_ltd_versus_oriental_insurance_company_ltd_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_4258ae29ee40b233ddfd",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_4cdf3b56e817d21f9c27",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2022-02-11_jaina_construction_company_versus_the_oriental_insurance_company_limited_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_512bd5e0a9d3c18940e6",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2023-07-31_ashok_kumar_versus_new_india_assurance_co_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_51a588de43b003d99bdf",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_65fa5eeaa26cec250e00",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2020-01-28_oriental_insurance_company_limited_versus_m_s_j_k_cement_works.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_68beac2ceac5bb8ce8af",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-09-30_united_india_insurance_co_ltd_versus_sushil_kumar_godara.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_6ab2ddc810036c05fd92",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-12-06_manmohan_nanda_v_united_india.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_6d16f436f270ed54f9a7",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2023-07-04_om_prakash_ahuja_v_reliance.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_7b139964620fd692ce93",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2023-11-24_new_india_assurance_co_ltd_ors_versus_m_s_mudit_roadways.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_93a987377d7cf184a5db",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-08-18_national_insurance_company_ltd_versus_m_s_hareshwar_enterprises_p_ltd_ors.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_a2e06582df2112c7fae4",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_c0005931785bff69b6cf",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2024-12-17_rajesh_kumar_v_national_insurance.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_cb4e0c1b18c314a87cb2",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2023-08-08_m_s_isnar_aqua_farms_versus_united_india_insurance_co_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_d6eaea3c07262b502524",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_de79a2e9c4ce008e0846",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2021-11-15_the_oriental_insurance_co_ltd_versus_malana_power_company_ltd.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_ebbfcc6800e0b517dcbb",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/consumer_cases/insurance/2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json"
+    },
+    {
+      "document_id": "doc_07b12658d5927324b472",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/statutes/manifest.json"
+    },
+    {
+      "document_id": "doc_312d8c92bb8a3be7b915",
+      "empty_pages": [
+        38,
+        39
+      ],
+      "error": null,
+      "local_pdf": "data/raw/statutes/real_estate_regulation_development_act_2016_original_gazette.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/statutes/manifest.json"
+    },
+    {
+      "document_id": "doc_acade8c9920682c2ee96",
+      "empty_pages": [],
+      "error": null,
+      "local_pdf": "data/raw/statutes/consumer_protection_act_1986_historical.pdf",
+      "poppler_warning": "",
+      "source_manifest": "data/raw/statutes/manifest.json"
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Offsets reference extracted Unicode text, not PDF glyph coordinates.",
+    "Paragraph/sentence segmentation is heuristic and is not a gold rhetorical-role annotation.",
+    "Historical OCR, running headers and footnotes are retained; no OCR correction is invented.",
+    "Digital signature stamps and watermarks can interrupt extracted reading order; inspect the original PDF."
+  ],
+  "quality_flags": {
+    "doc_04c323ecfb5bbca86b00": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_051c596fe01acaabb18e": [
+      "digital_signature_text_retained"
+    ],
+    "doc_079170c79493ee46f5f8": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_0a72f8e6361fd682b109": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_1fa6095791523e1a455c": [
+      "digital_signature_text_retained"
+    ],
+    "doc_214107072fe33011c140": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_242c607a6729da63bff1": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_282390fc8ea2d136f33d": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_312d8c92bb8a3be7b915": [
+      "empty_pages",
+      "historical_statute_reference"
+    ],
+    "doc_314d1b7a35e048d683df": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_349e8207ac550d08c211": [
+      "digital_signature_text_retained"
+    ],
+    "doc_4258ae29ee40b233ddfd": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_448612550d17d7bd5fd6": [
+      "digital_signature_text_retained"
+    ],
+    "doc_4cdf3b56e817d21f9c27": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_512bd5e0a9d3c18940e6": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_51a588de43b003d99bdf": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_5455a12275bad0642138": [
+      "appended_record_of_proceedings",
+      "digital_signature_text_retained"
+    ],
+    "doc_55310871198ce407f7e2": [
+      "digital_signature_text_retained"
+    ],
+    "doc_5ce7c0e7bdaca7a7c5f0": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_5f8d69fe831d7c4fef8d": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_65fa5eeaa26cec250e00": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_68beac2ceac5bb8ce8af": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_6ab2ddc810036c05fd92": [
+      "digital_signature_text_retained"
+    ],
+    "doc_6d16f436f270ed54f9a7": [
+      "digital_signature_text_retained"
+    ],
+    "doc_6f69ba295303f27c0f1c": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_77a0828b26aa812f5e4e": [
+      "digital_signature_text_retained"
+    ],
+    "doc_7b139964620fd692ce93": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_80940dc86bbf843be40d": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_81b2c46e83abae2cd910": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_93a987377d7cf184a5db": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_977946514b90949101d5": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_97fae3c84faa171aaa83": [
+      "digital_signature_text_retained"
+    ],
+    "doc_a2e06582df2112c7fae4": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_acade8c9920682c2ee96": [
+      "historical_statute_reference"
+    ],
+    "doc_acb13d5a7828c594df97": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_ad09f4689c37f6e36938": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_b15bcb36cb7c4090b42d": [
+      "digital_signature_text_retained"
+    ],
+    "doc_b37a1bd8ddbf2c5ece17": [
+      "digital_signature_text_retained"
+    ],
+    "doc_b54aeb32beaf0d2875cb": [
+      "digital_signature_text_retained"
+    ],
+    "doc_bccfd16558489bfa3026": [
+      "digital_signature_text_retained"
+    ],
+    "doc_c0005931785bff69b6cf": [
+      "digital_signature_text_retained"
+    ],
+    "doc_ca56e1dafcee2b04ffc0": [
+      "digital_signature_text_retained"
+    ],
+    "doc_cb4e0c1b18c314a87cb2": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_d6eaea3c07262b502524": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_d9be971191cef92dbf62": [
+      "digital_signature_text_retained"
+    ],
+    "doc_de79a2e9c4ce008e0846": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_e0375cdc219a3ba31bed": [
+      "digital_signature_text_retained"
+    ],
+    "doc_eb0431ce7da4bbe453fa": [
+      "digital_signature_text_retained"
+    ],
+    "doc_ebbfcc6800e0b517dcbb": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ],
+    "doc_f1a2d0e67061d6faf34e": [
+      "appended_record_of_proceedings",
+      "digital_signature_text_retained"
+    ],
+    "doc_f340103d3de2d4e6a71a": [
+      "digital_signature_text_retained"
+    ],
+    "doc_f59bf7f7864ba441debe": [
+      "historical_ocr_may_contain_errors",
+      "running_headers_and_footnotes_retained"
+    ]
+  },
+  "schema_version": 1,
+  "status": "complete"
+}

@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/arjsr33/LegalAI",
+  "remote_configured": true,
+  "visibility": "public",
+  "branch": "main",
+  "publication_complete": false,
+  "native_git_dry_run": {
+    "attempted": true,
+    "published": false,
+    "result": "Direct terminal has no credentials, but the existing VS Code broker authenticated the subsequent dry-run successfully."
+  },
+  "connected_github_write": {
+    "operation": "create_blob for selected model",
+    "result": "403 Resource not accessible by integration",
+    "published_blob": false
+  },
+  "private_data_excluded": [
+    ".local/report_details.json",
+    "personal academic report exports",
+    "gated BUILD annotation files",
+    "MongoDB website workspace",
+    "SQLite research workspace",
+    "runtimes and caches"
+  ],
+  "next_step": "Commit the validated source tree and push with the existing VS Code Git authentication broker. No new app permission or token is needed.",
+  "vscode_git_authentication": {
+    "method": "standard VS Code Git askpass broker",
+    "dry_run_passed": true,
+    "credentials_read_or_saved_by_agent": false,
+    "remote_mutated_by_probe": false
+  }
+}

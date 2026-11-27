@@ -1,0 +1,485 @@
+{
+  "checked_at_utc": "2026-11-26T16:51:12.727259+00:00",
+  "scope": "Final local Express/Mongo/Python integration checks; no training or BUILD test recomputation.",
+  "python_tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "returncode": 0,
+    "passed": true,
+    "tests_run": 45,
+    "seconds": 11.75247925001895,
+    "output": "/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_changed_index_cannot_destroy_research_edits (test_app.ResearchAppTests.test_changed_index_cannot_destroy_research_edits) ... ok\ntest_compare_and_safe_source_pdf_route (test_app.ResearchAppTests.test_compare_and_safe_source_pdf_route) ... ok\ntest_export_preserves_citations_and_escapes_notes (test_app.ResearchAppTests.test_export_preserves_citations_and_escapes_notes) ... ok\ntest_filters_and_page_source_offsets (test_app.ResearchAppTests.test_filters_and_page_source_offsets) ... ok\ntest_human_override_preserves_prediction_and_can_be_cleared (test_app.ResearchAppTests.test_human_override_preserves_prediction_and_can_be_cleared) ... ok\ntest_model_checksum_is_checked_before_deserialization (test_app.ResearchAppTests.test_model_checksum_is_checked_before_deserialization) ... ok\ntest_report_material_and_statutes_cannot_become_court_reasoning (test_app.ResearchAppTests.test_report_material_and_statutes_cannot_become_court_reasoning) ... ok\ntest_stateless_export_resolves_quotes_and_ignores_legacy_reviews (test_app.ResearchAppTests.test_stateless_export_resolves_quotes_and_ignores_legacy_reviews) ... ok\ntest_stats_and_real_zero_result_search (test_app.ResearchAppTests.test_stats_and_real_zero_result_search) ... ok\ntest_workspace_persists_and_pinning_is_idempotent (test_app.ResearchAppTests.test_workspace_persists_and_pinning_is_idempotent) ... ok\ntest_changed_model_is_rejected_before_test_read (test_experiment_safety.ExperimentSafetyTests.test_changed_model_is_rejected_before_test_read) ... ok\ntest_changed_plan_is_rejected_before_test_read (test_experiment_safety.ExperimentSafetyTests.test_changed_plan_is_rejected_before_test_read) ... ok\ntest_changed_source_provenance_is_rejected_before_test_read (test_experiment_safety.ExperimentSafetyTests.test_changed_source_provenance_is_rejected_before_test_read) ... ok\ntest_each_changed_code_component_is_rejected_before_test_read (test_experiment_safety.ExperimentSafetyTests.test_each_changed_code_component_is_rejected_before_test_read) ... ok\ntest_existing_exploratory_report_cannot_be_overwritten (test_experiment_safety.ExperimentSafetyTests.test_existing_exploratory_report_cannot_be_overwritten) ... ok\ntest_unchanged_fixture_reaches_only_mocked_test_boundary (test_experiment_safety.ExperimentSafetyTests.test_unchanged_fixture_reaches_only_mocked_test_boundary) ... ok\ntest_hash_mismatch_is_reported_without_dropping_document (test_ingestion.IngestionBuildTests.test_hash_mismatch_is_reported_without_dropping_document) ... ok\ntest_manifest_cannot_escape_its_folder_and_unlisted_pdf_is_not_ignored (test_ingestion.IngestionBuildTests.test_manifest_cannot_escape_its_folder_and_unlisted_pdf_is_not_ignored) ... ok\ntest_real_pdf_build_is_idempotent_and_preserves_provenance (test_ingestion.IngestionBuildTests.test_real_pdf_build_is_idempotent_and_preserves_provenance) ... ok\ntest_heading_on_second_page_and_appended_court_record (test_ingestion.IngestionOffsetTests.test_heading_on_second_page_and_appended_court_record) ... ok\ntest_long_paragraph_sentence_cuts_preserve_all_nonwhitespace (test_ingestion.IngestionOffsetTests.test_long_paragraph_sentence_cuts_preserve_all_nonwhitespace) ... ok\ntest_observed_ocr_delivery_phrase_and_cautious_author_fallback (test_ingestion.IngestionOffsetTests.test_observed_ocr_delivery_phrase_and_cautious_author_fallback) ... ok\ntest_scr_headnotes_are_not_judgment_reasoning (test_ingestion.IngestionOffsetTests.test_scr_headnotes_are_not_judgment_reasoning) ... ok\ntest_statute_region_ignores_judgment_word_and_has_exact_offsets (test_ingestion.IngestionOffsetTests.test_statute_region_ignores_judgment_word_and_has_exact_offsets) ... ok\ntest_uncertain_scr_boundary_is_unclassified (test_ingestion.IngestionOffsetTests.test_uncertain_scr_boundary_is_unclassified) ... ok\ntest_unicode_newlines_quotes_and_empty_page_offsets (test_ingestion.IngestionOffsetTests.test_unicode_newlines_quotes_and_empty_page_offsets) ... ok\ntest_conflicting_duplicate_interval_is_one_context_position (test_role_features.RoleFeatureTests.test_conflicting_duplicate_interval_is_one_context_position) ... ok\ntest_conflicting_text_and_partial_overlap_are_rejected (test_role_features.RoleFeatureTests.test_conflicting_text_and_partial_overlap_are_rejected) ... ok\ntest_context_character_limits (test_role_features.RoleFeatureTests.test_context_character_limits) ... ok\ntest_document_and_annotation_boundaries (test_role_features.RoleFeatureTests.test_document_and_annotation_boundaries) ... ok\ntest_every_profile_sparse_finite_and_roundtrips (test_role_features.RoleFeatureTests.test_every_profile_sparse_finite_and_roundtrips) ... ok\ntest_labels_never_affect_records_or_features (test_role_features.RoleFeatureTests.test_labels_never_affect_records_or_features) ... ok\ntest_original_order_and_sorted_context (test_role_features.RoleFeatureTests.test_original_order_and_sorted_context) ... ok\ntest_singleton_and_empty_training_context (test_role_features.RoleFeatureTests.test_singleton_and_empty_training_context) ... ok\ntest_saved_model_accepts_unlabelled_spans_in_original_order (test_role_model.RoleModelTests.test_saved_model_accepts_unlabelled_spans_in_original_order) ... ok\ntest_duplicate_prediction_matches_single_interval_sequence (test_role_sequence.SequenceDecodeTests.test_duplicate_prediction_matches_single_interval_sequence) ... ok\ntest_inference_never_reads_gold_label_attributes (test_role_sequence.SequenceDecodeTests.test_inference_never_reads_gold_label_attributes) ... ok\ntest_invalid_scores_parameters_and_positions_rejected (test_role_sequence.SequenceDecodeTests.test_invalid_scores_parameters_and_positions_rejected) ... ok\ntest_sequences_do_not_link_documents_or_annotation_versions (test_role_sequence.SequenceDecodeTests.test_sequences_do_not_link_documents_or_annotation_versions) ... ok\ntest_singleton_uses_both_boundaries_and_empty_input_is_supported (test_role_sequence.SequenceDecodeTests.test_singleton_uses_both_boundaries_and_empty_input_is_supported) ... ok\ntest_viterbi_matches_exhaustive_search_with_temperature (test_role_sequence.SequenceDecodeTests.test_viterbi_matches_exhaustive_search_with_temperature) ... ok\ntest_zero_weight_is_exact_argmax_with_ties_and_duplicate_broadcast (test_role_sequence.SequenceDecodeTests.test_zero_weight_is_exact_argmax_with_ties_and_duplicate_broadcast) ... ok\ntest_conflicting_training_duplicates_rejected (test_role_sequence.TransitionFitTests.test_conflicting_training_duplicates_rejected) ... ok\ntest_smoothed_counts_normalized_and_duplicate_positions_count_once (test_role_sequence.TransitionFitTests.test_smoothed_counts_normalized_and_duplicate_positions_count_once) ... ok\ntest_training_provenance_and_invalid_inputs_rejected (test_role_sequence.TransitionFitTests.test_training_provenance_and_invalid_inputs_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 45 tests in 1.067s\n\nOK\n"
+  },
+  "model_verification": {
+    "command": "verify_training_run.main() with only save redirected into this report",
+    "passed": true,
+    "seconds": 2.6806111600017175,
+    "checks": {
+      "status": "passed",
+      "trained_new_models": false,
+      "test_predictions_recomputed": false,
+      "baseline_originals_and_snapshots_preserved": true,
+      "frozen_code_plan_raw_data_and_model_hashes_verified": true,
+      "saved_model_reproduces_selected_dev_scores": true,
+      "unlabelled_document_span_api_matches_record_api": true,
+      "completed_classifier_fits": 19,
+      "grouped_cv_folds": 3,
+      "grouped_cv_convergence_warnings": [],
+      "model_load_seconds": 0.49321116297505796,
+      "representative_document_spans": 96,
+      "warm_document_inference_seconds_median_of_five": 0.029662476968951523,
+      "warm_document_inference_seconds_all_five": [
+        0.029662476968951523,
+        0.029934504942502826,
+        0.029282373026944697,
+        0.029361567983869463,
+        0.035596492991317064
+      ],
+      "process_peak_rss_mb": 185.328125,
+      "latency_scope": "Provided spans and whole-document text on this laptop, after model load; excludes PDF parsing, segmentation, retrieval, web serving and network time.",
+      "validation_metrics": {
+        "accuracy": 0.77439446366782,
+        "macro_f1": 0.5646063427532122,
+        "weighted_f1": 0.7579474267025281,
+        "classification_report": {
+          "ANALYSIS": {
+            "precision": 0.7529095792300806,
+            "recall": 0.8529411764705882,
+            "f1-score": 0.7998097955301949,
+            "support": 986.0
+          },
+          "ARG_PETITIONER": {
+            "precision": 0.32432432432432434,
+            "recall": 0.17142857142857143,
+            "f1-score": 0.22429906542056074,
+            "support": 70.0
+          },
+          "ARG_RESPONDENT": {
+            "precision": 0.5263157894736842,
+            "recall": 0.2631578947368421,
+            "f1-score": 0.3508771929824561,
+            "support": 38.0
+          },
+          "FAC": {
+            "precision": 0.7821939586645469,
+            "recall": 0.846815834767642,
+            "f1-score": 0.8132231404958677,
+            "support": 581.0
+          },
+          "ISSUE": {
+            "precision": 0.782608695652174,
+            "recall": 0.7058823529411765,
+            "f1-score": 0.7422680412371134,
+            "support": 51.0
+          },
+          "NONE": {
+            "precision": 0.9217877094972067,
+            "recall": 0.859375,
+            "f1-score": 0.889487870619946,
+            "support": 192.0
+          },
+          "PREAMBLE": {
+            "precision": 0.8996282527881041,
+            "recall": 0.9508840864440079,
+            "f1-score": 0.9245463228271251,
+            "support": 509.0
+          },
+          "PRE_NOT_RELIED": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 12.0
+          },
+          "PRE_RELIED": {
+            "precision": 0.4810126582278481,
+            "recall": 0.2676056338028169,
+            "f1-score": 0.3438914027149321,
+            "support": 142.0
+          },
+          "RATIO": {
+            "precision": 0.4358974358974359,
+            "recall": 0.4722222222222222,
+            "f1-score": 0.4533333333333333,
+            "support": 72.0
+          },
+          "RLC": {
+            "precision": 0.62,
+            "recall": 0.2672413793103448,
+            "f1-score": 0.37349397590361444,
+            "support": 116.0
+          },
+          "RPC": {
+            "precision": 0.8876404494382022,
+            "recall": 0.8586956521739131,
+            "f1-score": 0.8729281767955801,
+            "support": 92.0
+          },
+          "STA": {
+            "precision": 0.5517241379310345,
+            "recall": 0.5517241379310345,
+            "f1-score": 0.5517241379310345,
+            "support": 29.0
+          },
+          "accuracy": 0.77439446366782,
+          "macro avg": {
+            "precision": 0.6127725377788186,
+            "recall": 0.543690303248397,
+            "f1-score": 0.5646063427532122,
+            "support": 2890.0
+          },
+          "weighted avg": {
+            "precision": 0.7555725385397295,
+            "recall": 0.77439446366782,
+            "f1-score": 0.7579474267025281,
+            "support": 2890.0
+          }
+        },
+        "confusion_matrix_labels": [
+          "ANALYSIS",
+          "ARG_PETITIONER",
+          "ARG_RESPONDENT",
+          "FAC",
+          "ISSUE",
+          "NONE",
+          "PREAMBLE",
+          "PRE_NOT_RELIED",
+          "PRE_RELIED",
+          "RATIO",
+          "RLC",
+          "RPC",
+          "STA"
+        ],
+        "confusion_matrix": [
+          [
+            841,
+            6,
+            4,
+            44,
+            2,
+            8,
+            9,
+            0,
+            27,
+            31,
+            5,
+            1,
+            8
+          ],
+          [
+            34,
+            12,
+            3,
+            11,
+            1,
+            1,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            19,
+            6,
+            10,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            47,
+            10,
+            1,
+            492,
+            7,
+            2,
+            12,
+            0,
+            0,
+            0,
+            8,
+            0,
+            2
+          ],
+          [
+            10,
+            0,
+            0,
+            5,
+            36,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            0,
+            7,
+            0,
+            165,
+            10,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            21,
+            0,
+            0,
+            484,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            90,
+            1,
+            0,
+            1,
+            0,
+            0,
+            4,
+            0,
+            38,
+            1,
+            4,
+            0,
+            3
+          ],
+          [
+            33,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            34,
+            0,
+            5,
+            0
+          ],
+          [
+            21,
+            0,
+            0,
+            45,
+            0,
+            0,
+            19,
+            0,
+            0,
+            0,
+            31,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            10,
+            0,
+            79,
+            0
+          ],
+          [
+            10,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            16
+          ]
+        ]
+      }
+    },
+    "output": "Frozen artifacts, reproduced development scores and saved-model inference checks passed\n19 completed classifier fits; no test predictions recomputed\nWarm 96-passage document: median 0.0297s\n",
+    "original_ml_verification_report_preserved": true
+  },
+  "existing_ml_artifacts_unchanged": {
+    "reports/role_v2/artifact_checks.json": true,
+    "reports/role_v2/selection.json": true,
+    "reports/role_v2/exploratory_test_results.json": true,
+    "models/role_v2/role_classifier.joblib": true,
+    "models/baseline/role_classifier.joblib": true,
+    "reports/baseline/test_results.json": true
+  },
+  "ranking_lock": {
+    "protocol": "Ranking fixed after development checks and before reading evaluation results. Developer-curated known-target checks, not an independent legal relevance benchmark.",
+    "paths": {
+      "bharat_legal_ai/search.py": {
+        "expected": "22ad886d32634d0d522799f13b5300d82ccfd73f2dca9e48e5cd54d9c00d8939",
+        "actual": "22ad886d32634d0d522799f13b5300d82ccfd73f2dca9e48e5cd54d9c00d8939",
+        "matches": true
+      },
+      "data/evaluation/retrieval_queries.json": {
+        "expected": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf",
+        "actual": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf",
+        "matches": true
+      },
+      "data/processed/corpus/manifest.json": {
+        "expected": "e4fb2e49d778e36f289f039a0f8e59e94a422e7f0c49c2891f3f9daec3b244ad",
+        "actual": "e4fb2e49d778e36f289f039a0f8e59e94a422e7f0c49c2891f3f9daec3b244ad",
+        "matches": true
+      }
+    }
+  },
+  "evidence_index": {
+    "documents": 55,
+    "pages": 1254,
+    "passages": 3360,
+    "predictions": 2601,
+    "nonjudgment_predictions": 0,
+    "integrity_check": "ok",
+    "foreign_key_violations": []
+  },
+  "live_gateway": {
+    "url": "http://127.0.0.1:3000",
+    "health": {
+      "application": "Bharat Legal AI",
+      "status": "ready",
+      "local_only": true,
+      "persistence": "MongoDB",
+      "gateway": "Express",
+      "evidence_service": "ready"
+    },
+    "helmet_csp": "default-src 'self';base-uri 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' 'unsafe-inline';connect-src 'self';frame-src 'self'",
+    "nosniff": "nosniff",
+    "stats": {
+      "documents": 55,
+      "judgments": 52,
+      "statutes": 3,
+      "passages": 3360,
+      "predictions": 2601,
+      "corrections": 0,
+      "categories": {
+        "goods_warranty": 14,
+        "housing": 18,
+        "insurance": 20,
+        "statute": 3
+      },
+      "model": {
+        "name": "role_v2",
+        "available": true,
+        "dev_macro_f1": 0.5646063427532122,
+        "dev_accuracy": 0.77439446366782,
+        "sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "configuration": {
+          "profile": "words_context_structure",
+          "kind": "svc",
+          "C": 1,
+          "class_weight": "balanced"
+        },
+        "evaluation_scope": "BUILD supplied annotated spans; consumer-domain PDF segmentation and legal-answer correctness are not established by these metrics."
+      },
+      "corpus_warnings": [],
+      "indexed_at": "2026-11-26T02:14:45.508677+00:00",
+      "pins": 0,
+      "persistence": "MongoDB",
+      "gateway": "Express"
+    }
+  },
+  "clean_start": {
+    "command": "npm start",
+    "returncode": 0,
+    "passed": true,
+    "output": "\n> bharat-consumer-research@1.0.0 start\n> node scripts/start.mjs\n\nReusing the local MongoDB service on 27018.\nReusing the immutable Python evidence service on 8000.\nReusing the local Express/Mongo website gateway on 3000.\nResearch website: http://127.0.0.1:3000\nAll required services were already running; no existing process will be stopped by this command.\n",
+    "existing_healthy_services_reused": true
+  },
+  "node_tests": {
+    "command": "MONGO_TEST_URI=mongodb://127.0.0.1:27018 PYTHON_TEST_URL=http://127.0.0.1:8000 npm test --workspace server",
+    "tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "tap_duration_seconds": 1.413510301,
+    "observed_result": "Executed successfully immediately before report generation, including real isolated Mongo and Python export-bridge integration; temporary test databases dropped."
+  },
+  "environment": {
+    "python": "3.14.4",
+    "python_packages": {
+      "fastapi": "0.165.0",
+      "uvicorn": "0.54.0",
+      "httpx": "0.28.1",
+      "reportlab": "5.1.2",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    },
+    "node": "v22.9.0",
+    "packages": {
+      "express": "5.3.0",
+      "helmet": "8.3.0",
+      "mongodb": "6.22.0",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "vite": "6.4.6",
+      "tailwindcss": "4.3.5"
+    }
+  },
+  "storage": {
+    "project_directory": "/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal",
+    "mongo_directory": "/home/arjun/.local/share/bharat-legal-ai/mongodb",
+    "mongo_allocated_kib": 205444,
+    "mongo_cache_gib": 0.25,
+    "home_free_bytes": 1553047552,
+    "project_free_bytes": 58449641472,
+    "note": "MongoDB WiredTiger could not open files on the project NTFS mount; the small website database uses the dedicated ext4 user-data directory. Datasets, models and rebuildable SQLite FTS index stay on the project drive."
+  },
+  "passed": true
+}

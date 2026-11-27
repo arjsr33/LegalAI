@@ -1,0 +1,331 @@
+{
+  "id": "logistic__words_context_structure__c1__ordinary",
+  "created_at_utc": "2026-11-25T05:57:38.900435+00:00",
+  "configuration": {
+    "profile": "words_context_structure",
+    "kind": "logistic",
+    "C": 1.0,
+    "class_weight": null
+  },
+  "feature_fingerprint": "dc5c3d888431e4f3574ed77b269ecacc669457d052e83e878c73676f948002e6",
+  "metrics": {
+    "accuracy": 0.7467128027681661,
+    "macro_f1": 0.49572372738305154,
+    "weighted_f1": 0.713106946775265,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.6817843866171004,
+        "recall": 0.9300202839756593,
+        "f1-score": 0.7867867867867868,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.4666666666666667,
+        "recall": 0.1,
+        "f1-score": 0.16470588235294117,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.8,
+        "recall": 0.10526315789473684,
+        "f1-score": 0.18604651162790697,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.7133858267716535,
+        "recall": 0.7796901893287436,
+        "f1-score": 0.7450657894736842,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.8148148148148148,
+        "recall": 0.43137254901960786,
+        "f1-score": 0.5641025641025641,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.9404761904761905,
+        "recall": 0.8229166666666666,
+        "f1-score": 0.8777777777777778,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8860510805500982,
+        "f1-score": 0.9010989010989011,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.6129032258064516,
+        "recall": 0.13380281690140844,
+        "f1-score": 0.21965317919075145,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.5,
+        "recall": 0.3888888888888889,
+        "f1-score": 0.4375,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.6666666666666666,
+        "recall": 0.10344827586206896,
+        "f1-score": 0.1791044776119403,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.8941176470588236,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8587570621468926,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.8461538461538461,
+        "recall": 0.3793103448275862,
+        "f1-score": 0.5238095238095238,
+        "support": 29.0
+      },
+      "accuracy": 0.7467128027681661,
+      "macro avg": {
+        "precision": 0.6810489182845293,
+        "recall": 0.45283470849516966,
+        "f1-score": 0.49572372738305154,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.7424416716787192,
+        "recall": 0.7467128027681661,
+        "f1-score": 0.713106946775265,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        917,
+        1,
+        1,
+        35,
+        0,
+        4,
+        1,
+        0,
+        5,
+        18,
+        2,
+        2,
+        0
+      ],
+      [
+        51,
+        7,
+        0,
+        8,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        2,
+        4,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        99,
+        3,
+        0,
+        453,
+        5,
+        1,
+        14,
+        0,
+        1,
+        0,
+        3,
+        0,
+        2
+      ],
+      [
+        20,
+        0,
+        0,
+        9,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        0,
+        11,
+        0,
+        158,
+        9,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        54,
+        0,
+        0,
+        451,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        114,
+        0,
+        0,
+        5,
+        0,
+        1,
+        1,
+        0,
+        19,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        41,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        28,
+        0,
+        2,
+        0
+      ],
+      [
+        32,
+        0,
+        0,
+        57,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        9,
+        0,
+        76,
+        0
+      ],
+      [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11
+      ]
+    ]
+  },
+  "fit_seconds": 34.348175716993865,
+  "model_bytes": 7024744,
+  "process_peak_rss_mb": 551.5703125,
+  "model_path": "models/role_v2/candidates/logistic__words_context_structure__c1__ordinary.joblib",
+  "model_sha256": "b02b34aa93fcfd338d5d81170643fc081eb4d63e57a61290c0febf1896d79c3e",
+  "warnings": [],
+  "converged": true,
+  "training_rows": 28010,
+  "validation_rows": 2890,
+  "test_used": false
+}

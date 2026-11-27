@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-11-25T06:04:44.160628+00:00",
+  "reporting_environment": {
+    "python": "3.14.4",
+    "executable": "/usr/bin/python3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.7+dfsg1",
+    "backend": "Agg",
+    "command": "python3 scripts/create_training_report.py",
+    "script_sha256": "0bd462f6bea687a054d0207fa961e360344218242c3610101c19a473b86e8eee"
+  },
+  "training_environment": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "experiment_counts": {
+    "classifier_fit_events": 19,
+    "full_training_candidate_fit_events": 13,
+    "unique_candidate_reports": 13,
+    "cross_validation_fit_events": 6,
+    "decoder_comparisons": 10,
+    "nonzero_decoder_comparisons": 9,
+    "exploratory_test_events": 1
+  },
+  "selected_model": {
+    "promoted": true,
+    "selected_candidate": "svc__words_context_structure__c1__balanced",
+    "configuration": {
+      "profile": "words_context_structure",
+      "kind": "svc",
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "decoder": {
+      "transition_weight": 0.15,
+      "temperature": 0.5
+    },
+    "model_bytes": 11186273,
+    "model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012"
+  },
+  "metrics": {
+    "development": {
+      "v1": {
+        "macro_f1": 0.43854539019574346,
+        "weighted_f1": 0.5607028528018362,
+        "accuracy": 0.5768166089965397
+      },
+      "v2": {
+        "macro_f1": 0.5646063427532122,
+        "weighted_f1": 0.7579474267025281,
+        "accuracy": 0.77439446366782
+      },
+      "macro_f1_gain": 0.12606095255746874
+    },
+    "grouped_cv": {
+      "mean_fold_macro_f1": {
+        "baseline": 0.414366621442537,
+        "selected": 0.5498418682038025
+      },
+      "out_of_fold": {
+        "baseline": {
+          "macro_f1": 0.414685077326414,
+          "weighted_f1": 0.5467921041045442,
+          "accuracy": 0.5635487325955016
+        },
+        "selected": {
+          "macro_f1": 0.5501458122419476,
+          "weighted_f1": 0.707880635746454,
+          "accuracy": 0.7200999642984648
+        }
+      },
+      "interpretation": "Internal robustness check; not an independent fresh final test",
+      "fold_macro_f1_gains": [
+        0.140622560936301,
+        0.13023637300965757,
+        0.13556680633783796
+      ]
+    },
+    "reused_test_exploratory": {
+      "v1": {
+        "macro_f1": 0.498193827842447,
+        "weighted_f1": 0.6148617797477461,
+        "accuracy": 0.6255411255411255
+      },
+      "v2": {
+        "macro_f1": 0.6501800872185972,
+        "weighted_f1": 0.7980493878517579,
+        "accuracy": 0.8025493025493026
+      },
+      "macro_f1_gain": 0.15198625937615023,
+      "judgments": 50,
+      "spans": 4158,
+      "inference_seconds": 1.1712893529911526,
+      "interpretation": "The 50-judgment test was already inspected after v1; this is not a new independent final evaluation."
+    }
+  },
+  "per_role_reused_test": [
+    {
+      "role": "ANALYSIS",
+      "support": 1256,
+      "v1_f1": 0.6321416638823922,
+      "v2_f1": 0.8132660418168709,
+      "f1_gain": 0.18112437793447866,
+      "v1_precision": 0.5446171560161197,
+      "v2_precision": 0.7430830039525692,
+      "v1_recall": 0.7531847133757962,
+      "v2_recall": 0.8980891719745223
+    },
+    {
+      "role": "ARG_PETITIONER",
+      "support": 253,
+      "v1_f1": 0.42162162162162165,
+      "v2_f1": 0.5437352245862884,
+      "f1_gain": 0.12211360296466678,
+      "v1_precision": 0.6666666666666666,
+      "v2_precision": 0.6764705882352942,
+      "v1_recall": 0.308300395256917,
+      "v2_recall": 0.45454545454545453
+    },
+    {
+      "role": "ARG_RESPONDENT",
+      "support": 82,
+      "v1_f1": 0.3582089552238806,
+      "v2_f1": 0.4195804195804196,
+      "f1_gain": 0.06137146435653901,
+      "v1_precision": 0.46153846153846156,
+      "v2_precision": 0.4918032786885246,
+      "v1_recall": 0.2926829268292683,
+      "v2_recall": 0.36585365853658536
+    },
+    {
+      "role": "FAC",
+      "support": 933,
+      "v1_f1": 0.617989417989418,
+      "v2_f1": 0.8541780447842708,
+      "f1_gain": 0.23618862679485286,
+      "v1_precision": 0.6102403343782654,
+      "v2_precision": 0.8708240534521158,
+      "v1_recall": 0.6259378349410504,
+      "v2_recall": 0.8381564844587353
+    },
+    {
+      "role": "ISSUE",
+      "support": 43,
+      "v1_f1": 0.6493506493506493,
+      "v2_f1": 0.7894736842105263,
+      "f1_gain": 0.14012303485987698,
+      "v1_precision": 0.7352941176470589,
+      "v2_precision": 0.9090909090909091,
+      "v1_recall": 0.5813953488372093,
+      "v2_recall": 0.6976744186046512
+    },
+    {
+      "role": "NONE",
+      "support": 250,
+      "v1_f1": 0.7765726681127982,
+      "v2_f1": 0.8368200836820083,
+      "f1_gain": 0.060247415569210094,
+      "v1_precision": 0.8483412322274881,
+      "v2_precision": 0.8771929824561403,
+      "v1_recall": 0.716,
+      "v2_recall": 0.8
+    },
+    {
+      "role": "PREAMBLE",
+      "support": 723,
+      "v1_f1": 0.7331887201735358,
+      "v2_f1": 0.9340813464235624,
+      "f1_gain": 0.20089262625002668,
+      "v1_precision": 0.7681818181818182,
+      "v2_precision": 0.9473684210526315,
+      "v1_recall": 0.7012448132780082,
+      "v2_recall": 0.921161825726141
+    },
+    {
+      "role": "PRE_NOT_RELIED",
+      "support": 1,
+      "v1_f1": 0.0,
+      "v2_f1": 0.0,
+      "f1_gain": 0.0,
+      "v1_precision": 0.0,
+      "v2_precision": 0.0,
+      "v1_recall": 0.0,
+      "v2_recall": 0.0
+    },
+    {
+      "role": "PRE_RELIED",
+      "support": 141,
+      "v1_f1": 0.4015444015444015,
+      "v2_f1": 0.45652173913043476,
+      "f1_gain": 0.05497733758603324,
+      "v1_precision": 0.4406779661016949,
+      "v2_precision": 0.4666666666666667,
+      "v1_recall": 0.36879432624113473,
+      "v2_recall": 0.44680851063829785
+    },
+    {
+      "role": "RATIO",
+      "support": 131,
+      "v1_f1": 0.14012738853503184,
+      "v2_f1": 0.5811965811965812,
+      "f1_gain": 0.4410691926615494,
+      "v1_precision": 0.4230769230769231,
+      "v2_precision": 0.6601941747572816,
+      "v1_recall": 0.08396946564885496,
+      "v2_recall": 0.5190839694656488
+    },
+    {
+      "role": "RLC",
+      "support": 87,
+      "v1_f1": 0.4122137404580153,
+      "v2_f1": 0.654320987654321,
+      "f1_gain": 0.24210724719630572,
+      "v1_precision": 0.6136363636363636,
+      "v2_precision": 0.7066666666666667,
+      "v1_recall": 0.3103448275862069,
+      "v2_recall": 0.6091954022988506
+    },
+    {
+      "role": "RPC",
+      "support": 197,
+      "v1_f1": 0.7768595041322314,
+      "v2_f1": 0.8548812664907651,
+      "f1_gain": 0.07802176235853375,
+      "v1_precision": 0.8493975903614458,
+      "v2_precision": 0.8901098901098901,
+      "v1_recall": 0.7157360406091371,
+      "v2_recall": 0.8223350253807107
+    },
+    {
+      "role": "STA",
+      "support": 61,
+      "v1_f1": 0.5567010309278351,
+      "v2_f1": 0.7142857142857143,
+      "f1_gain": 0.15758468335787923,
+      "v1_precision": 0.75,
+      "v2_precision": 0.7843137254901961,
+      "v1_recall": 0.4426229508196721,
+      "v2_recall": 0.6557377049180327
+    }
+  ],
+  "timing": {
+    "logged_round_start_utc": "2026-11-25T05:51:52.575454+00:00",
+    "logged_round_finish_utc": "2026-11-25T05:59:48.821805+00:00",
+    "logged_wall_seconds": 476.246351,
+    "candidate_classifier_fit_seconds_sum": 152.894551699952,
+    "cv_stage_seconds_sum": 50.61158880300354,
+    "note": "Logged wall time includes orchestration. CV timings also include feature extraction and decoding; candidate fit timings do not."
+  },
+  "limitations": [
+    "The 50-judgment test was already inspected after v1; this is not a new independent final evaluation.",
+    "Internal robustness check; not an independent fresh final test",
+    "PRE_NOT_RELIED has only one test example; its per-role score is unstable.",
+    "Classification uses dataset-supplied spans; automatic PDF segmentation requires separate evaluation.",
+    "These scores measure passage-role classification, not legal-answer accuracy."
+  ],
+  "source_report_sha256": {
+    "reports/role_v2/selection.json": "18fbef9aee943ced4d625adf55cb66089faf91df2f458de8c698e69c87215a91",
+    "reports/role_v2/grouped_cv.json": "61bd73ac47314c1ce9c1610096ba7d6c309260220655cf629282a30683131300",
+    "reports/role_v2/decoder_selection.json": "9e5d9dd0006e0867e5cdfffec15d904d06acf13cf9c3f3e7d6eec7bd4838ae83",
+    "reports/role_v2/exploratory_test_results.json": "0a2eec48171ffdbd9dbc5d682539e9cb890f0a0bf56b0dff80036edcfeb065a4",
+    "experiments/baseline_v1/reports/baseline/validation_results.json": "75b8fc896a8165250f056e2d306834e61f1ceee30307ec4a87fef5f629ee35fb",
+    "experiments/baseline_v1/reports/baseline/test_results.json": "bc9954325086bf420393e1ceb85a93ca8d2352333fb22a8a3f81a2bb4a4937c4",
+    "experiments/role_v2/events.jsonl": "fc72a0a054ff95040bd695a823e085045f9cc3a45b9de43611e1db6aa5eed333",
+    "experiments/role_v2_plan.json": "f24e4b7f482dcc39b6d6b0daf4d128174a1b9db13705c216cec5a116b5d9db0d",
+    "reports/role_v2/candidates/logistic__words_context_structure__c1__ordinary.json": "c16b369264795cd6cbd2c7cbe0d6514a404d5e3c5021dd8bb522caafe7bc06ab",
+    "reports/role_v2/candidates/svc__words__c1__ordinary.json": "7859426a63a5b443bf4b6413b6bc29ab605ff5399465db7da1ac6408e652c28b",
+    "reports/role_v2/candidates/svc__words_char_context_structure__c1__ordinary.json": "7889beca6830e0e4df8e7954b166712550e84a6d51d95d96416f4107b7e3b75c",
+    "reports/role_v2/candidates/svc__words_char_structure__c0.25__ordinary.json": "ee2a2cd5da0b0d932afc05b9080198f26f96539974712e72ec3defdc9164869f",
+    "reports/role_v2/candidates/svc__words_char_structure__c1__balanced.json": "8d202470718fdd389a9361d59abfb8467ad6bb8c7d1461662909ff4e5ae28cf9",
+    "reports/role_v2/candidates/svc__words_char_structure__c1__ordinary.json": "e415e74f09f75dc9b29dba5f327c06abcac1eec2ea8665fae9be6a538e49e57c",
+    "reports/role_v2/candidates/svc__words_char_structure__c4__ordinary.json": "244d904424b9148af4e52f86c28302294beac8a2372796b5acd1b188afa0219f",
+    "reports/role_v2/candidates/svc__words_context__c1__ordinary.json": "bb444e3359b66b5266fe6f5fc98dafc7bb207fd99ede4b10b1bf90364d7a6f8e",
+    "reports/role_v2/candidates/svc__words_context_structure__c0.25__ordinary.json": "b38f525b986452a53fe6b8d103207807cb3cfe5ba36288b361f0090f3ba317e7",
+    "reports/role_v2/candidates/svc__words_context_structure__c1__balanced.json": "35c96a24af30e99d8822a04f437107303f922cd20688633fe5b5291fce981184",
+    "reports/role_v2/candidates/svc__words_context_structure__c1__ordinary.json": "f7ee4a0c5801c39fb689a2a6a33e1a9d81ec38d0381acb75cba97ebd9f44cba1",
+    "reports/role_v2/candidates/svc__words_context_structure__c4__ordinary.json": "c4e69fb6720d484461f48e6371c8d56e5267722572bb1d9a53825df36a0bdd39",
+    "reports/role_v2/candidates/svc__words_structure__c1__ordinary.json": "0b7b521cbf2e806bce82ab117b02a8a89b3e3f87c3fa2d2fabed795876bfe362"
+  },
+  "outputs": [
+    "reports/role_v2/experiment_table.csv",
+    "reports/role_v2/summary.json",
+    "reports/role_v2/figures/metrics_comparison.png",
+    "reports/role_v2/figures/metrics_comparison.svg",
+    "reports/role_v2/figures/per_role_test_f1.png",
+    "reports/role_v2/figures/per_role_test_f1.svg"
+  ]
+}

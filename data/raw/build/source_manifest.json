@@ -1,0 +1,140 @@
+{
+  "dataset": "opennyaiorg/InRhetoricalRoles",
+  "revision": "fc6664bae469e6c47acf253704622d593dc7465e",
+  "source_url": "https://huggingface.co/datasets/opennyaiorg/InRhetoricalRoles",
+  "original_dataset_terms_url": "https://legal-nlp-ekstep.github.io/Competitions/Rhetorical-Role/",
+  "original_dataset_license": "CC-BY-SA-4.0",
+  "hf_metadata_license": "Apache-2.0",
+  "license_note": "Metadata differs from original authors' explicit dataset terms; retain both and clarify before redistribution.",
+  "checked_at_utc": "2026-11-24T19:52:39.358376+00:00",
+  "status": "downloaded_with_quality_warnings",
+  "splits": {
+    "train": {
+      "file": "train.json",
+      "bytes": 19593714,
+      "sha256": "9c873b3cbada7c5aed736e21045b22d98727194d16bb3bf90727d438b7241fe6",
+      "judgments": 247,
+      "labelled_spans": 28986,
+      "label_counts": {
+        "ANALYSIS": 10695,
+        "ARG_PETITIONER": 1315,
+        "ARG_RESPONDENT": 698,
+        "FAC": 5744,
+        "ISSUE": 367,
+        "NONE": 1423,
+        "PREAMBLE": 4167,
+        "PRE_NOT_RELIED": 158,
+        "PRE_RELIED": 1431,
+        "RATIO": 674,
+        "RLC": 752,
+        "RPC": 1081,
+        "STA": 481
+      },
+      "duplicate_judgment_texts_within_split": 3,
+      "duplicate_judgment_index_groups": [
+        [
+          93,
+          224
+        ],
+        [
+          124,
+          207
+        ],
+        [
+          186,
+          232
+        ]
+      ],
+      "annotation_text_mismatches": [],
+      "publisher_checksum_verification": {
+        "algorithm": "sha256",
+        "expected": "9c873b3cbada7c5aed736e21045b22d98727194d16bb3bf90727d438b7241fe6",
+        "matches": true
+      }
+    },
+    "dev": {
+      "file": "dev.json",
+      "bytes": 1904536,
+      "sha256": "389625d27b5f3bae39f79ebb250b81b855953f4a4e02786123890437fb1f1ec5",
+      "judgments": 30,
+      "labelled_spans": 2890,
+      "label_counts": {
+        "ANALYSIS": 986,
+        "ARG_PETITIONER": 70,
+        "ARG_RESPONDENT": 38,
+        "FAC": 581,
+        "ISSUE": 51,
+        "NONE": 192,
+        "PREAMBLE": 509,
+        "PRE_NOT_RELIED": 12,
+        "PRE_RELIED": 142,
+        "RATIO": 72,
+        "RLC": 116,
+        "RPC": 92,
+        "STA": 29
+      },
+      "duplicate_judgment_texts_within_split": 0,
+      "duplicate_judgment_index_groups": [],
+      "annotation_text_mismatches": [
+        {
+          "judgment_index": 4,
+          "annotation_index": 1,
+          "span_index": 10,
+          "start": 8338,
+          "end": 8936,
+          "labels": [
+            "NONE"
+          ],
+          "source_slice_characters": 598,
+          "annotation_characters": 573,
+          "annotation_is_source_slice_prefix": true
+        }
+      ],
+      "publisher_checksum_verification": {
+        "algorithm": "git_blob_sha1",
+        "expected": "c17038a10aee6a3c53047b484efb2ae1ffb35f4a",
+        "matches": true
+      }
+    },
+    "test": {
+      "file": "test.json",
+      "bytes": 2820551,
+      "sha256": "4bfc827e78378edc3df1567bb967ca834b9e6212b117b0b1047f391a97a673e3",
+      "judgments": 50,
+      "labelled_spans": 4158,
+      "label_counts": {
+        "ANALYSIS": 1256,
+        "ARG_PETITIONER": 253,
+        "ARG_RESPONDENT": 82,
+        "FAC": 933,
+        "ISSUE": 43,
+        "NONE": 250,
+        "PREAMBLE": 723,
+        "PRE_NOT_RELIED": 1,
+        "PRE_RELIED": 141,
+        "RATIO": 131,
+        "RLC": 87,
+        "RPC": 197,
+        "STA": 61
+      },
+      "duplicate_judgment_texts_within_split": 0,
+      "duplicate_judgment_index_groups": [],
+      "annotation_text_mismatches": [],
+      "publisher_checksum_verification": {
+        "algorithm": "git_blob_sha1",
+        "expected": "172bdbca001fa6854cf67b663145cfff3807eaed",
+        "matches": true
+      }
+    }
+  },
+  "publisher_file_metadata_url": "https://huggingface.co/api/datasets/opennyaiorg/InRhetoricalRoles/tree/fc6664bae469e6c47acf253704622d593dc7465e",
+  "cross_split_duplicate_text_counts": {
+    "train_dev": 0,
+    "train_test": 0,
+    "dev_test": 0
+  },
+  "quality_warnings": [
+    "Source annotations contain text/offset inconsistencies; inspect the recorded spans before preprocessing. Raw files remain unchanged.",
+    "Repeated judgment texts exist within a split; annotation versions may differ. Choose and record a deduplication policy before training."
+  ]
+}

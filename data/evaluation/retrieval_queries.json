@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "name": "consumer_retrieval_known_targets_v1",
+  "frozen_at_utc": "2026-11-26T02:10:39.950739+00:00",
+  "status": "frozen_before_search_results_inspection",
+  "origin": "Developer-curated functional retrieval checks; not independent expert gold relevance judgments or a user study.",
+  "protocol": {
+    "query_count": 30,
+    "development_count": 15,
+    "evaluation_count": 15,
+    "category_counts": {
+      "housing": 10,
+      "goods_warranty": 10,
+      "insurance": 10
+    },
+    "split_rule": "Five development and five evaluation queries per category; alternating query IDs, distinct target cases within each category.",
+    "freeze_rule": "Queries, splits and targets were fixed from local source PDFs before inspecting API search results. Tune only with the development split; do not rewrite evaluation targets/queries after seeing ranks.",
+    "metrics": [
+      "known_target_case_Hit@5",
+      "known_target_case_MRR@5"
+    ],
+    "metric_limits": "Expected cases are known source-checked targets, not exhaustive relevance pools. An unlisted result can also be relevant. These metrics must not be called exhaustive recall or legal-answer accuracy.",
+    "human_review": "Independent relevance review pending. Source anchors verify that the target discusses the issue; they are not advice or a present-law applicability judgment.",
+    "separation_from_ml": "No classifier training or BUILD test evaluation is performed by these checks."
+  },
+  "source_manifest_sha256": {
+    "data/raw/consumer_cases/housing/manifest.json": "a045c3cf593fff2d3c8d3b219a64633c92a05a8c0584d09b248c59eee8f6c0f0",
+    "data/raw/consumer_cases/goods_warranty/source_manifest.json": "8731b11de45e76251d6dc38de3fd964abc18446e24a2ffb1908a0d6cc57e71ba",
+    "data/raw/consumer_cases/insurance/source_manifest.json": "361b42fdd90ec555fb76833f1ca5efac8d224989a837b1177c74f8facb655c89"
+  },
+  "queries": [
+    {
+      "id": "H01",
+      "split": "development",
+      "category": "housing",
+      "query": "Find cases about one-sided apartment buyer agreements charging the buyer higher interest than the builder for delay.",
+      "expected_files": [
+        "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Pioneer Urban Land and Infrastructure Ltd. v. Govindan Raghavan",
+          "local_filename": "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2018/46308/46308_2018_Judgement_02-Apr-2019.pdf",
+          "source_sha256": "f340103d3de2d4e6a71a67c7a606bdf66ade63d9ca02d617e99968d1146ad287",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "Clauses relied upon by the Builder were wholly one-sided, unfair and unreasonable, and could not be relied upon. The Law Commission of India in its 199th Report, addressed the issue of ‘Unfair",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 378,
+              "normalized_page_end": 570,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses asymmetric apartment agreement terms and delayed-possession refund.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H02",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "A buyer waited seven years for possession and then sought a refund instead of the house.",
+      "expected_files": [
+        "2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Kolkata West International City Pvt. Ltd. v. Devasis Rudra",
+          "local_filename": "2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2017/1592/1592_2017_Judgement_25-Mar-2019.pdf",
+          "source_sha256": "f1a2d0e67061d6faf34e4f6d2a2692d81350f6fd45b1acfe440657ccafc248f7",
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "A buyer can be expected to wait for possession for a reasonable period. A period of seven years is beyond what is reasonable. Hence, it would have been manifestly unfair to non-suit",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 679,
+              "normalized_page_end": 860,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses prolonged possession delay and a refund request even where possession was initially sought.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H03",
+      "split": "development",
+      "category": "housing",
+      "query": "Can a homebuyer use the consumer commission remedy for a project registered under RERA?",
+      "expected_files": [
+        "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Imperia Structures Ltd. v. Anil Patni",
+          "local_filename": "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf",
+          "source_sha256": "448612550d17d7bd5fd6fe891daa04b378a1bc2f698b7a6580e3eba97eb9e327",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "It is significant that Section 100 is enacted with an intent to secure the remedies under 2019 Act dealing with protection of the interests of Consumers, even after the RERA Act was",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 655,
+              "normalized_page_end": 836,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Considers consumer-remedy proceedings alongside the RERA framework.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H04",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Apartment possession was promised within 42 months but the buyer sought refund with interest after delay.",
+      "expected_files": [
+        "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor",
+          "local_filename": "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/26982/26982_2019_2_1501_34781_Judgement_07-Apr-2022.pdf",
+          "source_sha256": "e0375cdc219a3ba31bed4f694d7ed4aa28d3f05a91ed689432b988b96f614474",
+          "evidence": [
+            {
+              "pdf_page": 2,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "possession was to be given within 42 months from the date of approval of the building plan or the date of receipt of the approval of the Ministry of Environment and Forests,",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1147,
+              "normalized_page_end": 1320,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Contains a 42-month possession commitment and a refund/interest dispute.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H05",
+      "split": "development",
+      "category": "housing",
+      "query": "Find decisions on a subsequent flat purchaser seeking refund after the builder missed the delivery commitment.",
+      "expected_files": [
+        "2021-07-22_laureate_buildwell_pvt_ltd_v_charanjeet_singh.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Laureate Buildwell Pvt. Ltd. v. Charanjeet Singh",
+          "local_filename": "2021-07-22_laureate_buildwell_pvt_ltd_v_charanjeet_singh.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2021-07-22_laureate_buildwell_pvt_ltd_v_charanjeet_singh.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/27595/27595_2019_33_1501_28766_Judgement_22-Jul-2021.pdf",
+          "source_sha256": "ca56e1dafcee2b04ffc00947082e504d06215cb4069c896633018fe1c350a701",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "a subsequent purchaser who steps into the shoes of an original allottee of a housing project in which the builder has not honoured its commitment to deliver the flat within a stipulated",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 626,
+              "normalized_page_end": 811,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses the position of a subsequent purchaser in a delayed housing project.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H06",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Flat owners paid excess water charges because the builder did not obtain an occupancy certificate.",
+      "expected_files": [
+        "2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Samruddhi Co-operative Housing Society Ltd. v. Mumbai Mahalaxmi Construction Pvt. Ltd.",
+          "local_filename": "2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/11334/11334_2019_34_1501_32532_Judgement_11-Jan-2022.pdf",
+          "source_sha256": "55310871198ce407f7e291c59863b54e92fd4ce16e61e2ebda250cdda395a47e",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "non- issuance of occupancy certificate is a continuing cause of action. Even otherwise, the cause of action was stated to have arisen on 7 April 2014, when the 3 “SCDRC” 4 CC",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1469,
+              "normalized_page_end": 1643,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses non-issuance of an occupancy certificate and excess charges claimed by a housing society.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H07",
+      "split": "development",
+      "category": "housing",
+      "query": "The allotment letter said the builder would endeavour to complete the housing project within two and a half years.",
+      "expected_files": [
+        "2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "NBCC India Ltd. v. Shri Ram Trivedi",
+          "local_filename": "2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/38326/38326_2019_36_27_26738_Judgement_08-Mar-2021.pdf",
+          "source_sha256": "b15bcb36cb7c4090b42d1a88c30e1fb1e6e88b22efed74821a2fb4c5914394ef",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "there was no unconditional commitment for delivery by a specific date; (iv) Clause 20 stipulated compensation at the rate of Rs 2 per sq ft of the super area; and (v) The",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 311,
+              "normalized_page_end": 481,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Contains the endeavour wording and dispute over the delivery commitment.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H08",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Find cases on consumer complaints filed before the 2019 Act and later changes in pecuniary jurisdiction.",
+      "expected_files": [
+        "2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Neena Aneja v. Jai Prakash Associates Ltd.",
+          "local_filename": "2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2020/24527/24527_2020_36_1501_26993_Judgement_16-Mar-2021.pdf",
+          "source_sha256": "349e8207ac550d08c21104d8f652be094cbf7c5542052843ef8870443bc777b9",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "whether a complaint which was filed and registered under the Act of 1986, before the new Act of 2019 came into force, has to be entertained under the provisions of the erstwhile",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1142,
+              "normalized_page_end": 1319,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Addresses treatment of a complaint filed under the earlier consumer legislation.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H09",
+      "split": "development",
+      "category": "housing",
+      "query": "A flat buyer was awarded compound interest at fourteen percent and the developer challenged that compensation.",
+      "expected_files": [
+        "2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Suneja Towers Private Ltd. v. Anita Merchant",
+          "local_filename": "2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+          "source_sha256": "b37a1bd8ddbf2c5ece1774f83a50c61abd34bd190d715d18eeece8764b56f5fb",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "compound interest at the rate of 14% from the date of deposit’. The National Commission rejected all the contentions urged on behalf of the appellant against the order so passed by the",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 868,
+              "normalized_page_end": 1052,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Records the challenged compound-interest award in a delayed-flat dispute.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "H10",
+      "split": "evaluation",
+      "category": "housing",
+      "query": "Can buyers claim delay compensation after taking possession and executing conveyance deeds?",
+      "expected_files": [
+        "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Wg. Cdr. Arifur Rahman Khan and Aleya Sultana v. DLF Southern Homes Pvt. Ltd.",
+          "local_filename": "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+          "relative_path": "data/raw/consumer_cases/housing/2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/27240/27240_2019_33_1501_23551_Judgement_24-Aug-2020.pdf",
+          "source_sha256": "1fa6095791523e1a455c4915fa970b79d23dc199daf99c6cdfa4798d148a7bc6",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "flat purchasers who obtained possession or executed Deeds of Conveyance have lost their right to make a claim for compensation for the delayed handing over of the flats. 37 However, the cases",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 507,
+              "normalized_page_end": 698,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses compensation claims following possession/conveyance and distinguishes settlement deeds.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G01",
+      "split": "development",
+      "category": "goods_warranty",
+      "query": "A person buys machinery to earn a livelihood through self employment; when is the purchase commercial use?",
+      "expected_files": [
+        "1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "LAXMI ENGINEERING WORKS versus P.S.G. INDUSTRIAL INSTITUTE",
+          "local_filename": "1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "5ce7c0e7bdaca7a7c5f048153bdd7400132c1e813959b07fd0ef5302b68fb498",
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "earning his livelihood, by means of self-employment is within the definition of the expression \"consumer\". So far as the present case is concerned, we must hold (in agreement with the National Commission),",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 433,
+              "normalized_page_end": 638,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses the self-employment/livelihood distinction in the consumer definition.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G02",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "A defective tipper truck was used for many kilometres; should compensation be reduced for its use?",
+      "expected_files": [
+        "1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "TATA ENGINEERING AND LOCOMOTIVE CO. LTD. AND ANR. versus GAJANAN Y. MANDREKAR",
+          "local_filename": "1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "ad09f4689c37f6e369382d2fb044f2e09dcec7cb5adb46afbfd61d899005e680",
+          "evidence": [
+            {
+              "pdf_page": 2,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "after deduction towards the use of the vehicle. In view of the facts and H",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 2602,
+              "normalized_page_end": 2676,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Addresses compensation and deduction for continued use of a defective commercial vehicle.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G03",
+      "split": "development",
+      "category": "goods_warranty",
+      "query": "A new car had defects at delivery and the buyer wanted repairs by a mechanic of their own choice.",
+      "expected_files": [
+        "2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "JOSE PHILIP MAMPILLIL versus M/S. PREMIER AUTOMOBILES LTD. AND ANR.",
+          "local_filename": "2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "079170c79493ee46f5f8102eddf1d2a773e47bdb5a51c411b3340eb932389384",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "The Appellant will get the car repaired from any reputed garage or mechanic, at Kottayam, of his choice. A notice will be given by Registered post with acknowledgement due to the 1st",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1787,
+              "normalized_page_end": 1969,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Contains a repair remedy involving a garage/mechanic chosen by the buyer.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G04",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Defective paddy seeds caused crop loss and compensation was reduced because the farmer did not avoid the loss.",
+      "expected_files": [
+        "2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "H.N. SHANKARA SHASTRY versus THE ASSTT. DIRECTOR OF AGRICULTURE, KARNATAKA",
+          "local_filename": "2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2004-05-06_h_n_shankara_shastry_versus_the_asstt_director_of_agriculture_karnataka.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "5f8d69fe831d7c4fef8d9a0ecdde52c7b6e344db3d27567fca5d81dae6475739",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "The approach of the State Commission was merely theoretical and not reasonable there being no supporting facts or pleadings in that regard. It may be pointed out that the C respondent did",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 644,
+              "normalized_page_end": 831,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Examines the reduction of compensation for defective seeds on mitigation grounds.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G05",
+      "split": "development",
+      "category": "goods_warranty",
+      "query": "The supplier kept repairing an EPABX telephone system after the warranty expired and a refund was claimed.",
+      "expected_files": [
+        "2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+          "local_filename": "2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "all the complaints had been attended to. The appellants could not maintain a separate F service centre at Yizag as the proposal became highly uneconomical and disproportionate to the installations in the",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1816,
+              "normalized_page_end": 2019,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Concerns recurring EPABX defects, supplier servicing and warranty-related arguments.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G06",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Find cases on replacing only the defective clutch assembly rather than replacing the entire car under warranty.",
+      "expected_files": [
+        "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "local_filename": "2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "acb13d5a7828c594df9723154c821e1687f8b041d0844c4ec96c3e9de988c37f",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "Respondent no. I shall not be required to pay any charge for the G replacement. In addition. respondent no. I shall be entitled to receive a consolidated sum of Rs. 50,000/- (rupees",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1949,
+              "normalized_page_end": 2130,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Addresses a defective clutch assembly, replacement and associated compensation.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G07",
+      "split": "development",
+      "category": "goods_warranty",
+      "query": "A noisy diesel car needed inspection and certification by an independent technical expert before delivery.",
+      "expected_files": [
+        "2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "C.N. ANANTHARAM versus M/S. FIAT INDIA LTD. AND ORS. ETC. ETC.",
+          "local_filename": "2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "977946514b90949101d50d608a7d569521763f8f8eaa55d83563452155204ec6",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "independent technical expert who would have to certify that the vehicle was free from any defect when it is delivered. · 17. From the facts as disclosed, it appears that apart from",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1025,
+              "normalized_page_end": 1205,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Uses an independent technical expert in resolving alleged manufacturing defects.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G08",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Farmers complained about defective seeds despite an arbitration clause and other remedies under the Seeds Act.",
+      "expected_files": [
+        "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "M/S. NATIONAL SEEDS CORPORATION LTD. versus M. MADHUSUDHAN REDDY AND ANOTHER",
+          "local_filename": "2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "f59bf7f7864ba441debe54a85844ecb82b33c58af4315b512ec19229796ff5ad",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "growers had not availed the remedy of arbitration. An ancillary point which· may not detain us for long but needs consideration is whether a grower is excluded from the definition of 'consumer'",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 120,
+              "normalized_page_end": 313,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses growers, defective seeds and the relationship between consumer and arbitration remedies.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G09",
+      "split": "development",
+      "category": "goods_warranty",
+      "query": "A dealer supplied an older used car instead of a new model; is the manufacturer liable for the dealer?",
+      "expected_files": [
+        "2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Tata Motors Ltd. v. Antonio Paulo Vaz and Anr.",
+          "local_filename": "2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2020/13758/13758_2020_38_1503_26259_Judgement_18-Feb-2021.pdf",
+          "source_sha256": "4d085e0a25623d0f2e0f6881216e66bfd49b52181209a87dad586dc6f84caf70",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "relationship with the dealer, in the facts of this case, were on principal- to-principal basis.",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 2068,
+              "normalized_page_end": 2163,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Considers manufacturer/dealer responsibility after an older car was supplied.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "G10",
+      "split": "evaluation",
+      "category": "goods_warranty",
+      "query": "Airbags did not deploy in a frontal collision; find cases discussing expert evidence and punitive damages.",
+      "expected_files": [
+        "2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "HYUNDAI MOTOR INDIA LIMITED versus SHAILENDRA BHATNAGAR",
+          "local_filename": "2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf",
+          "relative_path": "data/raw/consumer_cases/goods_warranty/2022-04-20_hyundai_motor_india_limited_versus_shailendra_bhatnagar.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "6f69ba295303f27c0f1cdc552fad87553800e86fbe366c6e875522a46afd57a1",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "The failure to provide an airbag system which would meet the safety standards as perceived by a car-buyer of reasonable prudence, in our F view, should be subject to punitive damages which",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1825,
+              "normalized_page_end": 2013,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses failed airbag deployment, expected safety and damages.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I01",
+      "split": "development",
+      "category": "insurance",
+      "query": "The temporary vehicle registration expired before an accident and the insurer rejected the claim.",
+      "expected_files": [
+        "2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "NARINDER SINGH. versus NEW INDIA ASSURANCE COMPANY LTD. & ORS.",
+          "local_filename": "2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "4258ae29ee40b233ddfd12e0e489247a1c3c481843f49ae059ed3836c0b42cbc",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "using a vehicle on the public road without any registration is not only an offence punis.hable under Section 192 of the Motor Vehicles Act but also a fundamental breach of the F",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1382,
+              "normalized_page_end": 1559,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Concerns an accident claim where temporary registration had expired.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I02",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Vehicle theft was reported to police promptly but notice to the insurer was delayed.",
+      "expected_files": [
+        "2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "GURSHINDER SINGH versus SHRIRAM GENERAL INSURANCE CO. LTD. & ANR.",
+          "local_filename": "2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "ebbfcc6800e0b517dcbb5cbae7e5564ad9f140acf21f0d053c62dced0b81ab87",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "when an insured has lodged the FIR immediately after the theft of a vehicle occurred and when the police G after investigation have lodged a final report after the vehicle was not",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 2063,
+              "normalized_page_end": 2242,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses prompt FIR reporting and delayed intimation of a theft claim to the insurer.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I03",
+      "split": "development",
+      "category": "insurance",
+      "query": "A cold store fire damaged farmers goods pledged to a bank; how were warehouse receipts used for insurance valuation?",
+      "expected_files": [
+        "2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "CANARA BANK versus M/S UNITED INDIA INSURANCE CO. LTD. & ORS.",
+          "local_filename": "2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2020-02-06_canara_bank_versus_m_s_united_india_insurance_co_ltd_ors.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "51a588de43b003d99bdf81b75a38115a970529f24b19a870c504318b806b9b52",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "value of his goods to be assessed as per the rate mentioned on the warehouse receipts when the goods were stored in the Cold Store in terms of our direction given hereinabove",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 250,
+              "normalized_page_end": 424,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Addresses insured goods in a cold store, warehouse receipts and bank/farmer interests.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I04",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Find cases on consumer forum scrutiny of a surveyors loss assessment after factory waste paper was destroyed by fire.",
+      "expected_files": [
+        "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "KHATEMA FIBRES LTD. versus NEW INDIA ASSURANCE COMPANY LTD. & ANR",
+          "local_filename": "2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2021-09-28_khatema_fibres_ltd_versus_new_india_assurance_company_ltd_anr.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "a2e06582df2112c7fae41f4aade72ffa216d2b083b7189426ebdeb99712ca083",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "cannot subject the surveyor’s report to forensic examination of its anatomy, just as a civil court could do. Once it is found that there was no inadequacy in the quality, nature and",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 188,
+              "normalized_page_end": 369,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses the surveyor report and the scope of consumer-forum examination.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I05",
+      "split": "development",
+      "category": "insurance",
+      "query": "Travel medical insurance was repudiated for non disclosure although diabetes was disclosed in the proposal form.",
+      "expected_files": [
+        "2021-12-06_manmohan_nanda_v_united_india.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Manmohan Nanda v. United India Assurance Co. Ltd. and Anr.",
+          "local_filename": "2021-12-06_manmohan_nanda_v_united_india.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2021-12-06_manmohan_nanda_v_united_india.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2015/29525/29525_2015_43_1501_31837_Judgement_06-Dec-2021.pdf",
+          "source_sha256": "6ab2ddc810036c05fd927a068cf151831b8ec70777bf9d07555735df5e1df031",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "there was no suppression of any material fact by the appellant to the insurer. 67. Further on the disclosures made by the appellant with regard to his existing disease, namely diabetes mellitus­II,",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1007,
+              "normalized_page_end": 1204,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Concerns disclosure in a medical insurance proposal and repudiation based on alleged non-disclosure.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I06",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "A renewed medical insurance policy introduced a coverage cap without informing the insured before accepting the premium.",
+      "expected_files": [
+        "2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "JACOB PUNNEN & ANR. versus UNITED INDIA INSURANCE CO. LTD.",
+          "local_filename": "2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2021-12-09_jacob_punnen_anr_versus_united_india_insurance_co_ltd.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "d6eaea3c07262b5025247f6571e7b3effb7411b2c45cd1bb060dc5d7b667e077",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "It kept the Insured in the dark about the limitation at the time when the renewal notice was issued, and what is more, the premium was accepted. The Insurer had a duty",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1587,
+              "normalized_page_end": 1754,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses notice of changed limitations when renewing medical insurance.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I07",
+      "split": "development",
+      "category": "insurance",
+      "query": "An insurer inspected a basement shop but later relied on a basement exclusion to reject the fire claim.",
+      "expected_files": [
+        "2022-11-09_texco_marketing_v_tata_aig.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "M/s Texco Marketing Pvt. Ltd. v. TATA AIG General Insurance Company Ltd. and Ors.",
+          "local_filename": "2022-11-09_texco_marketing_v_tata_aig.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2022-11-09_texco_marketing_v_tata_aig.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2018/21218/21218_2018_5_1505_39573_Judgement_09-Nov-2022.pdf",
+          "source_sha256": "051c596fe01acaabb18e110a35a2da2e36580cb92386748cdaf2530788a7ab8c",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "exclusion clause is an unfair term, going against the very object of the contract, making it otherwise un-executable from its inception. 40.Therefore, we have no hesitation in setting aside the order passed",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 507,
+              "normalized_page_end": 713,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Concerns basement-shop insurance, an exclusion clause and notice/contract arguments.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I08",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "Does a business become excluded as a consumer when it purchases fire insurance for its assets?",
+      "expected_files": [
+        "2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "NATIONAL INSURANCE CO. LTD. versus HARSOLIA MOTORS AND OTHERS",
+          "local_filename": "2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2023-04-13_national_insurance_co_ltd_versus_harsolia_motors_and_others.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "0a72f8e6361fd682b109f354726c7cc36914227c1ab6e78c5fb2010feba7d461",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "commercial entity availing its services by the insurance company is a “consumer” in reference to the F transaction in terms of Section 2(1)(d) of the Act, 1986. 62. We have assigned detailed",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1783,
+              "normalized_page_end": 1973,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Discusses a commercial entity purchasing insurance and the consumer definition.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I09",
+      "split": "development",
+      "category": "insurance",
+      "query": "An insurer added reasons beyond its repudiation letter in a warehouse fire claim involving disputed survey numbers.",
+      "expected_files": [
+        "2023-11-24_new_india_assurance_co_ltd_ors_versus_m_s_mudit_roadways.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "NEW INDIA ASSURANCE CO. LTD. & ORS versus M/S. MUDIT ROADWAYS",
+          "local_filename": "2023-11-24_new_india_assurance_co_ltd_ors_versus_m_s_mudit_roadways.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2023-11-24_new_india_assurance_co_ltd_ors_versus_m_s_mudit_roadways.pdf",
+          "source_url": "https://scr.sci.gov.in/",
+          "source_sha256": "7b139964620fd692ce93553abeba43c28a3a023763d05913df9054b09dcfb0a4",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "urer cannot introduce additional reasoning beyond those detailed in their letter, to justify the repudiation. LOCATION OF FIRE IF COVERED UNDER THE POLICY 34. Let us now analyse whether the burnt site",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1463,
+              "normalized_page_end": 1663,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Contains a warehouse-fire coverage dispute and discussion of repudiation grounds.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    },
+    {
+      "id": "I10",
+      "split": "evaluation",
+      "category": "insurance",
+      "query": "A driver rescued an injured passenger after an accident, leaving the overturned car unattended before it caught fire.",
+      "expected_files": [
+        "2024-12-17_rajesh_kumar_v_national_insurance.pdf"
+      ],
+      "expected_documents": [
+        {
+          "title": "Rajesh Kumar v. National Insurance Co. Ltd.",
+          "local_filename": "2024-12-17_rajesh_kumar_v_national_insurance.pdf",
+          "relative_path": "data/raw/consumer_cases/insurance/2024-12-17_rajesh_kumar_v_national_insurance.pdf",
+          "source_url": "https://api.sci.gov.in/supremecourt/2019/43719/43719_2019_12_1501_57922_Judgement_17-Dec-2024.pdf",
+          "source_sha256": "c0005931785bff69b6cfc65bc2f059f24a93b325cbee1604a2a1075c334f8ad5",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "page_numbering": "one_based_physical_pdf_page",
+              "source_quote": "to a hospital immediately as his condition was precarious. It is not disputed that the co- passenger had also succumbed to the injury. It is also difficult to imagine that how he",
+              "normalization": "pdftotext -layout; join all whitespace runs with one space",
+              "normalized_page_start": 1077,
+              "normalized_page_end": 1255,
+              "verified_against_local_pdf": true,
+              "scope": "judgment body discussion or quoted material; not an assertion of the legal holding"
+            }
+          ]
+        }
+      ],
+      "reason": "Addresses reasonable precautions and unattended-vehicle arguments in the rescue circumstances.",
+      "review_status": "developer_source_checked; independent_human_relevance_review_pending"
+    }
+  ]
+}

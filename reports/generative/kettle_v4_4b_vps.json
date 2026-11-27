@@ -1,0 +1,2984 @@
+{
+  "measured_at_utc": "2026-11-27T15:59:26.627387+00:00",
+  "execution_location": "Hostinger KVM 2 VPS, CPU-only, private loopback endpoint",
+  "model_alias": "qwen3.5-4b-candidate",
+  "model_sha256": "25082a7dd3776cc3c741c6347d3bd04523f05796607b3fbc32fa3a25dfa1418c",
+  "source_manifest_sha256": "897f5c6cf2dd926a4f9dfdadb5f3fc868bbfd745d6810c7bbb0053571c0da3a3",
+  "request_sha256": "738d66500f059724767817680a0a095e6fde5836261edc0ca732c15210cacaf8",
+  "http_status": 200,
+  "seconds": 70.76683899702039,
+  "first_raw_json_content_seconds": 59.3610250930069,
+  "raw_json_content": "{\n  \"status\": \"insufficient_evidence\",\n  \"situation\": \"The user claims a pigeon water kettle failed at 5 months and was taken to the manufacturer at 6 months 10 days, outside a 6-month warranty.\",\n  \"observations\": [],\n  \"not_established\": \"The provided excerpts do not contain facts regarding a water kettle, a 6-month warranty period, or a failure occurring at 5 months. The available cases involve motor vehicles and cars with different warranty terms and defect timelines, making a direct comparison impossible without inventing facts.\",\"missing_facts\": [],\"next_steps\": []\n}",
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 3029,
+    "total_tokens": 3165,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "server_timings": {
+    "cache_n": 0,
+    "prompt_n": 3029,
+    "prompt_ms": 59174.426,
+    "prompt_per_token_ms": 19.535961043248598,
+    "prompt_per_second": 51.18765326088672,
+    "predicted_n": 136,
+    "predicted_ms": 11405.099,
+    "predicted_per_token_ms": 84.48221481481481,
+    "predicted_per_second": 11.836810886078236
+  },
+  "finish_reason": "stop",
+  "upstream_done_received": true,
+  "upstream_completed_normally": true,
+  "stream_lines": [
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":null}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"{\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\n\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"status\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"ins\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"ufficient\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"_e\"}}],\"created\":1795795155,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"vidence\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\",\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\n\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"sit\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"uation\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"The\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" user\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" claims\"}}],\"created\":1795795156,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" pigeon\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" water\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" kettle\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" failed\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" at\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"5\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" months\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" and\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" was\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" taken\"}}],\"created\":1795795157,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" to\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" the\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" manufacturer\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" at\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"6\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" months\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"1\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"0\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" days\"}}],\"created\":1795795158,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" outside\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"6\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"-month\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" warranty\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\".\\\",\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\n\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"observations\"}}],\"created\":1795795159,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" [],\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\n\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"not\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"_est\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"ablish\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"ed\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \\\"\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"The\"}}],\"created\":1795795160,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" provided\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" excerpts\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" do\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" not\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" contain\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" facts\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" regarding\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" water\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" kettle\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795161,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"6\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"-month\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" warranty\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" period\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" or\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" failure\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" occurring\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" at\"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" \"}}],\"created\":1795795162,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"5\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" months\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\".\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" The\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" available\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" cases\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" involve\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" motor\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" vehicles\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" and\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" cars\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" with\"}}],\"created\":1795795163,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" different\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" warranty\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" terms\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" and\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" defect\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" timelines\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" making\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" a\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" direct\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" comparison\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" impossible\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" without\"}}],\"created\":1795795164,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" invent\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"ing\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" facts\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\".\\\"\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\\\"\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"missing\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"_f\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"acts\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" []\"}}],\"created\":1795795165,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\",\\\"\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"next\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"_steps\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\\":\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\" []\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"\\n\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":null,\"index\":0,\"delta\":{\"content\":\"}\"}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"delta\":{}}],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\"}",
+    "data: {\"choices\":[],\"created\":1795795166,\"id\":\"chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK\",\"model\":\"qwen3.5-4b-candidate\",\"system_fingerprint\":\"b12810-ca123ba76\",\"object\":\"chat.completion.chunk\",\"usage\":{\"completion_tokens\":136,\"prompt_tokens\":3029,\"total_tokens\":3165,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"timings\":{\"cache_n\":0,\"prompt_n\":3029,\"prompt_ms\":59174.426,\"prompt_per_token_ms\":19.535961043248598,\"prompt_per_second\":51.18765326088672,\"predicted_n\":136,\"predicted_ms\":11405.099,\"predicted_per_token_ms\":84.48221481481481,\"predicted_per_second\":11.836810886078236}}",
+    "data: [DONE]"
+  ],
+  "chunks": [
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": null
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "{"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\n"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "status"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "ins"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "ufficient"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "_e"
+          }
+        }
+      ],
+      "created": 1795795155,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "vidence"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\","
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\n"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "sit"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "uation"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "The"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " user"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " claims"
+          }
+        }
+      ],
+      "created": 1795795156,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " pigeon"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " water"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " kettle"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " failed"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " at"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "5"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " months"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " and"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " was"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " taken"
+          }
+        }
+      ],
+      "created": 1795795157,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " to"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " the"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " manufacturer"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " at"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "6"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " months"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "1"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "0"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " days"
+          }
+        }
+      ],
+      "created": 1795795158,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ","
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " outside"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "6"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "-month"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " warranty"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ".\","
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\n"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "observations"
+          }
+        }
+      ],
+      "created": 1795795159,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " [],"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\n"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "not"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "_est"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "ablish"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "ed"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " \""
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "The"
+          }
+        }
+      ],
+      "created": 1795795160,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " provided"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " excerpts"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " do"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " not"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " contain"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " facts"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " regarding"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " water"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " kettle"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ","
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795161,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "6"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "-month"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " warranty"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " period"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ","
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " or"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " failure"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " occurring"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " at"
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " "
+          }
+        }
+      ],
+      "created": 1795795162,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "5"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " months"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "."
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " The"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " available"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " cases"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " involve"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " motor"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " vehicles"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " and"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " cars"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " with"
+          }
+        }
+      ],
+      "created": 1795795163,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " different"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " warranty"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " terms"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " and"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " defect"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " timelines"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ","
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " making"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " a"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " direct"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " comparison"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " impossible"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " without"
+          }
+        }
+      ],
+      "created": 1795795164,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " invent"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "ing"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " facts"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ".\""
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ",\""
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "missing"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "_f"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "acts"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " []"
+          }
+        }
+      ],
+      "created": 1795795165,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": ",\""
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "next"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "_steps"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\":"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": " []"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "\n"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": null,
+          "index": 0,
+          "delta": {
+            "content": "}"
+          }
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "delta": {}
+        }
+      ],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk"
+    },
+    {
+      "choices": [],
+      "created": 1795795166,
+      "id": "chatcmpl-kZxSLiXGM03vyEXDpKzQsfHRLoZpSDhK",
+      "model": "qwen3.5-4b-candidate",
+      "system_fingerprint": "b12810-ca123ba76",
+      "object": "chat.completion.chunk",
+      "usage": {
+        "completion_tokens": 136,
+        "prompt_tokens": 3029,
+        "total_tokens": 3165,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 3029,
+        "prompt_ms": 59174.426,
+        "prompt_per_token_ms": 19.535961043248598,
+        "prompt_per_second": 51.18765326088672,
+        "predicted_n": 136,
+        "predicted_ms": 11405.099,
+        "predicted_per_token_ms": 84.48221481481481,
+        "predicted_per_second": 11.836810886078236
+      }
+    }
+  ],
+  "error": null,
+  "process_status_after": "Name:\tllama-server\nUmask:\t0002\nState:\tS (sleeping)\nTgid:\t12358\nNgid:\t0\nPid:\t12358\nPPid:\t1\nTracerPid:\t0\nUid:\t1000\t1000\t1000\t1000\nGid:\t1000\t1000\t1000\t1000\nFDSize:\t64\nGroups:\t27 100 1000 \nNStgid:\t12358\nNSpid:\t12358\nNSpgid:\t12358\nNSsid:\t12358\nKthread:\t0\nVmPeak:\t 5919528 kB\nVmSize:\t 5919528 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t 5078512 kB\nVmRSS:\t 5078512 kB\nRssAnon:\t 2422444 kB\nRssFile:\t 2656068 kB\nRssShmem:\t       0 kB\nVmData:\t 2791572 kB\nVmStk:\t     132 kB\nVmExe:\t      12 kB\nVmLib:\t   23896 kB\nVmPTE:\t   10128 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t11\nSigQ:\t0/27253\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t0000000100004002\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\t3\nCpus_allowed_list:\t0-1\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t326\nnonvoluntary_ctxt_switches:\t4563\nx86_Thread_features:\t\nx86_Thread_features_locked:\t\n",
+  "context": {
+    "question": "I have a pigeon water kettle that is out of warranty, its 6 months. It got bad at 5 months but I took it to manufacturer at 6 months 10 days, Do i have a case, what is the precedence for it. Compare with data you have and tell me actually what may it be based on the existing laws, and help me compare other similar cases like this",
+    "category": "goods_warranty",
+    "protocol": "grounded_json_v4",
+    "sources": [
+      {
+        "passage_id": "doc_214107072fe33011c140:p0009:s000003",
+        "document_id": "doc_214107072fe33011c140",
+        "text": "it is too late for it\n    now to contend that in view of the fact that the period of contract or warranty\n    expired, it had no liability therefor.\n\n          By reason of its own conduct. the Appellant made representation to the\nE   Respondent that despite expiry of period of warranty, maintenance of the\n    system to the Respondent's satisfaction was its contractual obligation. The\n    contract in view of such representation on the part of the Respondent does\n    not come to an end. The contract, if looked in the light of the surrounding\n    circumstances evidently pointed to the intention of the parties and as gathered\n    from the contract itself that the representation of the Appellant should have\nF   been treated as warranty for an expended period. Even in a case where the\n    goods are accepted, it is well known, the buyer will have a remedy for\n    damages for the breach of it.\n\n          Section 12 of the Sale of Goods Act, reads as under:",
+        "page_number": 9,
+        "start": 26327,
+        "end": 27290,
+        "page_start": 1570,
+        "page_end": 2533,
+        "ordinal": 32,
+        "region": "judgment",
+        "role": "ANALYSIS",
+        "predicted_role": "ANALYSIS",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.40307050943374634,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 31171,
+          "court": "Supreme Court of India",
+          "date": "2006-02-24",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_214107072fe33011c140",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "page_count": 11,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+          "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+          "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+          "topic_tags": [
+            "equipment defects",
+            "extended warranty"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+        },
+        "semantic_similarity": 0.40307050943374634,
+        "context_excerpt": "it is too late for it\n    now to contend that in view of the fact that the period of contract or warranty\n    expired, it had no liability therefor.\n\n          By reason of its own conduct. the Appellant made representation to the\nE   Respondent that despite expiry of period of warranty, maintenance of the\n    system to the Respondent's satisfaction was its contractual obligation. The\n    contract in view of such representation on the part of the Respondent does\n    not come to an end. The contract, if looked in the light of the surrounding\n    circumstances evidently pointed to the intention of the parties and as gathered\n    from the contract itself that the representation of the Appellant should have\nF   been treated as warranty for an expended period. Even in a case where the\n    goods are accepted, it is well known, the buyer will have a remedy for\n    damages for the breach of it.\n\n          Section 12 of the Sale of Goods Act, reads as under:",
+        "purpose": "Semantically retrieved judgment passage; inspect its role and context",
+        "citation": "S1"
+      },
+      {
+        "passage_id": "doc_acb13d5a7828c594df97:p0006:s000002",
+        "document_id": "doc_acb13d5a7828c594df97",
+        "text": "\"On a sale of a motor vehicle by a manufacturer to dealer there may\n            be an implied warranty that it is reasonably fit for. or adapted to. the\n            uses for which it is made and sold: and such a warranty is not\nD           excluded by the silence of the contract of sale as to warranties.\"\n\n          The principles stated above can never be doubted. But what is relevant\n    in the case at hand is that the warranty conditions were ;pecially stated. This\n    is not a case of silence of a contrnct of sale as to warranty. Therefore. the\n    High Court was not justified in directing replacement of the vehicle.\nE\n          But on the peculiar fact of the case relief to the respondent no. I has\n    to be moulded. In almost a similar case certain directions were given in Jose\n    Phillip Mumpillil v. Premier Automobiles fol.. [2004] 2 SCC 278.\n\n          In line with what has been stated in the aforesaid case, we direct as\nF   follows:-",
+        "page_number": 6,
+        "start": 14643,
+        "end": 15601,
+        "page_start": 984,
+        "page_end": 1942,
+        "ordinal": 17,
+        "region": "judgment",
+        "role": "RATIO",
+        "predicted_role": "RATIO",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.4361875653266907,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 16743,
+          "court": "Supreme Court of India",
+          "date": "2006-03-29",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_3_603_609_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_acb13d5a7828c594df97",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "page_count": 7,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "acb13d5a7828c594df9723154c821e1687f8b041d0844c4ec96c3e9de988c37f",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_acb13d5a7828c594df97.txt",
+          "text_sha256": "eccbdfe3b8d597468c56b64dc3db34be31f241d1563ae7731559073c182dfe7e",
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "topic_tags": [
+            "vehicle defects",
+            "warranty repair versus replacement"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_acb13d5a7828c594df97/pdf"
+        },
+        "semantic_similarity": 0.4361875653266907,
+        "context_excerpt": "\"On a sale of a motor vehicle by a manufacturer to dealer there may\n            be an implied warranty that it is reasonably fit for. or adapted to. the\n            uses for which it is made and sold: and such a warranty is not\nD           excluded by the silence of the contract of sale as to warranties.\"\n\n          The principles stated above can never be doubted. But what is relevant\n    in the case at hand is that the warranty conditions were ;pecially stated. This\n    is not a case of silence of a contrnct of sale as to warranty. Therefore. the\n    High Court was not justified in directing replacement of the vehicle.\nE\n          But on the peculiar fact of the case relief to the respondent no. I has\n    to be moulded. In almost a similar case certain directions were given in Jose\n    Phillip Mumpillil v. Premier Automobiles fol.. [2004] 2 SCC 278.\n\n          In line with what has been stated in the aforesaid case, we direct as\nF   follows:-",
+        "purpose": "Semantically retrieved judgment passage; inspect its role and context",
+        "citation": "S2"
+      },
+      {
+        "passage_id": "doc_214107072fe33011c140:p0009:s000004",
+        "document_id": "doc_214107072fe33011c140",
+        "text": "G          \"Section 12 - Condition and warranty (I) A stipulation in a contract\n           of sale with reference to goods which are the subject thereof may be\n           a condition or a warranty.\n                                                                                               ... ,.\n                                                                                           /\n           (2) A condition is a stipulation essential to the main purpose of the\n           contract, the breach of which gives rise to a right to treat the contract\nH          as repudiated.",
+        "page_number": 9,
+        "start": 27292,
+        "end": 27876,
+        "page_start": 2535,
+        "page_end": 3119,
+        "ordinal": 33,
+        "region": "judgment",
+        "role": "ANALYSIS",
+        "predicted_role": "ANALYSIS",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.39849770069122314,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 31171,
+          "court": "Supreme Court of India",
+          "date": "2006-02-24",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_214107072fe33011c140",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "page_count": 11,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+          "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+          "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+          "topic_tags": [
+            "equipment defects",
+            "extended warranty"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+        },
+        "semantic_similarity": 0.39849770069122314,
+        "context_excerpt": "G          \"Section 12 - Condition and warranty (I) A stipulation in a contract\n           of sale with reference to goods which are the subject thereof may be\n           a condition or a warranty.\n                                                                                               ... ,.\n                                                                                           /\n           (2) A condition is a stipulation essential to the main purpose of the\n           contract, the breach of which gives rise to a right to treat the contract\nH          as repudiated.",
+        "purpose": "Additional retrieved passage from this case; compare its facts and reasoning",
+        "citation": "S3"
+      },
+      {
+        "passage_id": "doc_acb13d5a7828c594df97:p0005:s000002",
+        "document_id": "doc_acb13d5a7828c594df97",
+        "text": "ln support of the appeal, learned counsel for the appellant submitted        D\nthat both the Commission and the High Court erred in holding that there was\nan admission to replace the car and/or admission of any manufacturing defect.\nThe warranty condition clearly refers to the replacement of the defective part\nand not of the car. Observations nwde in the Corpus Juris Secundrum had\nbeen read out of context. It was stated that at the most the Commission and        E\nthe High Court could have asked for the replacement of the defective part or\nto pay the cost thereof.\n\n    Learned counsel for the respondent no. I supported the orders of the\nCommission and the High Court.\n                                                                                   F\n     The obligation under clause (3) of the Manual reads as under:\n\n        \"(3) Maruti's Warranty Obligation:",
+        "page_number": 5,
+        "start": 12156,
+        "end": 13027,
+        "page_start": 1125,
+        "page_end": 1996,
+        "ordinal": 14,
+        "region": "judgment",
+        "role": "ANALYSIS",
+        "predicted_role": "ANALYSIS",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.36670640110969543,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 16743,
+          "court": "Supreme Court of India",
+          "date": "2006-03-29",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_3_603_609_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_acb13d5a7828c594df97",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "page_count": 7,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "acb13d5a7828c594df9723154c821e1687f8b041d0844c4ec96c3e9de988c37f",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_acb13d5a7828c594df97.txt",
+          "text_sha256": "eccbdfe3b8d597468c56b64dc3db34be31f241d1563ae7731559073c182dfe7e",
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "topic_tags": [
+            "vehicle defects",
+            "warranty repair versus replacement"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_acb13d5a7828c594df97/pdf"
+        },
+        "semantic_similarity": 0.36670640110969543,
+        "context_excerpt": "ln support of the appeal, learned counsel for the appellant submitted        D\nthat both the Commission and the High Court erred in holding that there was\nan admission to replace the car and/or admission of any manufacturing defect.\nThe warranty condition clearly refers to the replacement of the defective part\nand not of the car. Observations nwde in the Corpus Juris Secundrum had\nbeen read out of context. It was stated that at the most the Commission and        E\nthe High Court could have asked for the replacement of the defective part or\nto pay the cost thereof.\n\n    Learned counsel for the respondent no. I supported the orders of the\nCommission and the High Court.\n                                                                                   F\n     The obligation under clause (3) of the Manual reads as under:\n\n        \"(3) Maruti's Warranty Obligation:",
+        "purpose": "Additional retrieved passage from this case; compare its facts and reasoning",
+        "citation": "S4"
+      },
+      {
+        "passage_id": "doc_214107072fe33011c140:p0011:s000001",
+        "document_id": "doc_214107072fe33011c140",
+        "text": "594                      SUPREME COURT REPORTS                   [2006] 2 S.C.R.\n\nA that the State Commission and National Commission cannot be said to have\n   acted without jurisdiction, we are of the opinion that no case has been made\n   out for interference with the impugned judgment. The appeal is accordingly\n   dismissed.\n\n            However, in the facts and circumstances. of the case, there shall be no\nB order as to costs.\n   S.K.S.                                                       Appeal dismissed.\n\n\n\n\n                                                                                      .",
+        "page_number": 11,
+        "start": 30562,
+        "end": 31170,
+        "page_start": 3,
+        "page_end": 611,
+        "ordinal": 37,
+        "region": "judgment",
+        "role": "RPC",
+        "predicted_role": "RPC",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.0,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 31171,
+          "court": "Supreme Court of India",
+          "date": "2006-02-24",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_214107072fe33011c140",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+          "page_count": 11,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+          "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+          "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+          "topic_tags": [
+            "equipment defects",
+            "extended warranty"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+        },
+        "context_excerpt": "594                      SUPREME COURT REPORTS                   [2006] 2 S.C.R.\n\nA that the State Commission and National Commission cannot be said to have\n   acted without jurisdiction, we are of the opinion that no case has been made\n   out for interference with the impugned judgment. The appeal is accordingly\n   dismissed.\n\n            However, in the facts and circumstances. of the case, there shall be no\nB order as to costs.\n   S.K.S.                                                       Appeal dismissed.\n\n\n\n\n                                                                                      .",
+        "purpose": "Predicted final-order passage; role prediction can be wrong",
+        "citation": "S5"
+      },
+      {
+        "passage_id": "doc_acb13d5a7828c594df97:p0006:s000003",
+        "document_id": "doc_acb13d5a7828c594df97",
+        "text": "(I)   On respondent no. I taking the vehicle in question to the authorized\n                 service centre of the appellant at Ja111111u within three weeks. the\n                 defrctive part that is clutches assembly shall be replaced.\n                 Respondent no. I shall not be required to pay any charge for the\nG                replacement.\n                 In addition. respondent no. I shall be entitled to receive a\n                 consolidated sum of Rs. 50,000/- (rupees fitly thousand only) from\n                 the appellant for cost of travel to Kamal which admittedly was\n                 wrongly advised by the appellant. for the inconvenience caused\nH",
+        "page_number": 6,
+        "start": 15614,
+        "end": 16287,
+        "page_start": 1955,
+        "page_end": 2628,
+        "ordinal": 18,
+        "region": "judgment",
+        "role": "RPC",
+        "predicted_role": "RPC",
+        "corrected_role": null,
+        "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+        "score": 0.0,
+        "document": {
+          "category": "goods_warranty",
+          "char_count": 16743,
+          "court": "Supreme Court of India",
+          "date": "2006-03-29",
+          "document_as_of": null,
+          "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_3_603_609_EN.pdf",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_acb13d5a7828c594df97",
+          "kind": "judgment",
+          "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+          "page_count": 7,
+          "quality_flags": [
+            "historical_ocr_may_contain_errors",
+            "running_headers_and_footnotes_retained"
+          ],
+          "sha256": "acb13d5a7828c594df9723154c821e1687f8b041d0844c4ec96c3e9de988c37f",
+          "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+          "source_url": "https://scr.sci.gov.in/",
+          "terms": {
+            "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+            "dataset_license": "CC-BY-4.0",
+            "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+            "source_type": "openly_licensed_dataset_pdf",
+            "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+          },
+          "text_path": "data/processed/corpus/text/doc_acb13d5a7828c594df97.txt",
+          "text_sha256": "eccbdfe3b8d597468c56b64dc3db34be31f241d1563ae7731559073c182dfe7e",
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "topic_tags": [
+            "vehicle defects",
+            "warranty repair versus replacement"
+          ],
+          "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+          "pdf_url": "/api/documents/doc_acb13d5a7828c594df97/pdf"
+        },
+        "context_excerpt": "(I)   On respondent no. I taking the vehicle in question to the authorized\n                 service centre of the appellant at Ja111111u within three weeks. the\n                 defrctive part that is clutches assembly shall be replaced.\n                 Respondent no. I shall not be required to pay any charge for the\nG                replacement.\n                 In addition. respondent no. I shall be entitled to receive a\n                 consolidated sum of Rs. 50,000/- (rupees fitly thousand only) from\n                 the appellant for cost of travel to Kamal which admittedly was\n                 wrongly advised by the appellant. for the inconvenience caused\nH",
+        "purpose": "Predicted final-order passage; role prediction can be wrong",
+        "citation": "S6"
+      },
+      {
+        "passage_id": "doc_07b12658d5927324b472:p0012:s000003",
+        "document_id": "doc_07b12658d5927324b472",
+        "text": "(e) represents that the seller or the supplier has a sponsorship or approval or affiliation\n        which such seller or supplier does not have;\n             (f) makes a false or misleading representation concerning the need for, or the usefulness\n        of, any goods or services;\n             (g) gives to the public any warranty or guarantee of the performance, efficacy or length of\n        life of a product or of any goods that is not based on an adequate or proper test thereof:\n             Provided that where a defence is raised to the effect that such warranty or guarantee is\n        based on adequate or proper test, the burden of proof of such defence shall lie on the person\n        raising such defence;\n            (h) makes to the public a representation in a form that purports to be—\n                (A) a warranty or guarantee of a product or of any goods or services; or\n                (B) a promise to replace, maintain or repair an article or any part thereof or to repeat\n            or continue a service until it has achieved a specified result, if such purported warranty or\n            guarantee or promise is materially misleading or if there is no reasonable prospect",
+        "page_number": 12,
+        "start": 33921,
+        "end": 35121,
+        "page_start": 2407,
+        "page_end": 3607,
+        "ordinal": 39,
+        "region": "statute",
+        "role": null,
+        "predicted_role": null,
+        "corrected_role": null,
+        "prediction_model_sha256": null,
+        "score": 0.4126988351345062,
+        "document": {
+          "category": "statute",
+          "char_count": 158746,
+          "court": null,
+          "date": "2019-08-09",
+          "document_as_of": "2026-09-01",
+          "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_07b12658d5927324b472",
+          "kind": "statute",
+          "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+          "page_count": 42,
+          "quality_flags": [],
+          "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+          "source_manifest": "data/raw/statutes/manifest.json",
+          "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "terms": {
+            "availability": "Public official reference PDF; no credentials or term acceptance used",
+            "document_specific_open_license": null,
+            "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+          },
+          "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+          "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+          "title": "The Consumer Protection Act, 2019",
+          "topic_tags": [],
+          "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+          "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+        },
+        "semantic_similarity": 0.4126988351345062,
+        "context_excerpt": "(e) represents that the seller or the supplier has a sponsorship or approval or affiliation\n        which such seller or supplier does not have;\n             (f) makes a false or misleading representation concerning the need for, or the usefulness\n        of, any goods or services;\n             (g) gives to the public any warranty or guarantee of the performance, efficacy or length of\n        life of a product or of any goods that is not based on an adequate or proper test thereof:\n             Provided that where a defence is raised to the effect that such warranty or guarantee is\n        based on adequate or proper test, the burden of proof of such defence shall lie on the person\n        raising such defence;\n            (h) makes to the public a representation in a form that purports to be—\n                (A) a warranty or guarantee of a product or of any goods or services; or\n                (B) a promise to replace, maintain or repair an article or any part thereof or to repeat\n            or continue a service until it has achi",
+        "purpose": "Dated statutory reference; current applicability not independently verified",
+        "citation": "S7"
+      },
+      {
+        "passage_id": "doc_07b12658d5927324b472:p0022:s000002",
+        "document_id": "doc_07b12658d5927324b472",
+        "text": "(2) Where the complaint relates to any goods, the District Commission shall,—\n         (a) refer a copy of the admitted complaint, within twenty-one days from the date of its admission\n    to the opposite party mentioned in the complaint directing him to give his version of the case within a\n    period of thirty days or such extended period not exceeding fifteen days as may be granted by it;\n        (b) if the opposite party on receipt of a complaint referred to him under clause (a) denies or\n    disputes the allegations contained in the complaint, or omits or fails to take any action to represent his\n    case within the time given by the District Commission, proceed to settle the consumer dispute in the\n    manner specified in clauses (c) to (g);\n        (c) if the complaint alleges a defect in the goods which cannot be determined without proper\n    analysis or test of the goods, obtain a sample of the goods from the complainant, seal it and\n    authenticate it in the manner as may be prescribed and refer the sample so sealed to the appropriate\n                                                                     e\n    laboratory along with a direction that such laboratory to make",
+        "page_number": 22,
+        "start": 73290,
+        "end": 74489,
+        "page_start": 513,
+        "page_end": 1712,
+        "ordinal": 83,
+        "region": "statute",
+        "role": null,
+        "predicted_role": null,
+        "corrected_role": null,
+        "prediction_model_sha256": null,
+        "score": 0.3986296057701111,
+        "document": {
+          "category": "statute",
+          "char_count": 158746,
+          "court": null,
+          "date": "2019-08-09",
+          "document_as_of": "2026-09-01",
+          "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_07b12658d5927324b472",
+          "kind": "statute",
+          "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+          "page_count": 42,
+          "quality_flags": [],
+          "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+          "source_manifest": "data/raw/statutes/manifest.json",
+          "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "terms": {
+            "availability": "Public official reference PDF; no credentials or term acceptance used",
+            "document_specific_open_license": null,
+            "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+          },
+          "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+          "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+          "title": "The Consumer Protection Act, 2019",
+          "topic_tags": [],
+          "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+          "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+        },
+        "semantic_similarity": 0.3986296057701111,
+        "context_excerpt": "(2) Where the complaint relates to any goods, the District Commission shall,—\n         (a) refer a copy of the admitted complaint, within twenty-one days from the date of its admission\n    to the opposite party mentioned in the complaint directing him to give his version of the case within a\n    period of thirty days or such extended period not exceeding fifteen days as may be granted by it;\n        (b) if the opposite party on receipt of a complaint referred to him under clause (a) denies or\n    disputes the allegations contained in the complaint, or omits or fails to take any action to represent his\n    case within the time given by the District Commission, proceed to settle the consumer dispute in the\n    manner specified in clauses (c) to (g);\n        (c) if the complaint alleges a defect in the goods which cannot be determined without proper\n    analysis or test of the goods, obtain a sample of the goods from the complainant, seal it and\n    authenticate it in the manner as may be prescribed and refer the sample so sealed to the ",
+        "purpose": "Dated statutory reference; current applicability not independently verified",
+        "citation": "S8"
+      },
+      {
+        "passage_id": "doc_07b12658d5927324b472:p0024:s000002",
+        "document_id": "doc_07b12658d5927324b472",
+        "text": "Findings of District Commission.—(1) Where the District Commission is satisfied that the\ngoods complained against suffer from any of the defects specified in the complaint or that any of the\nallegations contained in the complaint about the services or any unfair trade practices, or claims for\ncompensation under product liability are proved, it shall issue an order to the opposite party directing him\nto do one or more of the following, namely:—\n        (a) to remove the defect pointed out by the appropriate laboratory from the goods in question;\n        (b) to replace the goods with new goods of similar description which shall be free from any\n    defect;\n       (c) to return to the complainant the price, or, as the case may be, the charges paid by the\n    complainant along with such interest on such price or charges as may be decided;\n                                                                     e\n        (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or\n                                                               od\n    injury suffered by the consumer due to the negligence of the opposite party:",
+        "page_number": 24,
+        "start": 82198,
+        "end": 83365,
+        "page_start": 619,
+        "page_end": 1786,
+        "ordinal": 93,
+        "region": "statute",
+        "role": null,
+        "predicted_role": null,
+        "corrected_role": null,
+        "prediction_model_sha256": null,
+        "score": 0.0,
+        "document": {
+          "category": "statute",
+          "char_count": 158746,
+          "court": null,
+          "date": "2019-08-09",
+          "document_as_of": "2026-09-01",
+          "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_07b12658d5927324b472",
+          "kind": "statute",
+          "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+          "page_count": 42,
+          "quality_flags": [],
+          "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+          "source_manifest": "data/raw/statutes/manifest.json",
+          "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "terms": {
+            "availability": "Public official reference PDF; no credentials or term acceptance used",
+            "document_specific_open_license": null,
+            "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+          },
+          "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+          "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+          "title": "The Consumer Protection Act, 2019",
+          "topic_tags": [],
+          "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+          "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+        },
+        "section_number": "39",
+        "context_excerpt": "Findings of District Commission.—(1) Where the District Commission is satisfied that the\ngoods complained against suffer from any of the defects specified in the complaint or that any of the\nallegations contained in the complaint about the services or any unfair trade practices, or claims for\ncompensation under product liability are proved, it shall issue an order to the opposite party directing him\nto do one or more of the following, namely:—\n        (a) to remove the defect pointed out by the appropriate laboratory from the goods in question;\n        (b) to replace the goods with new goods of similar description which shall be free from any\n    defect;\n       (c) to return to the complainant the price, or, as the case may be, the charges paid by the\n    complainant along with such interest on such price or charges as may be decided;\n                                                                     e\n        (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or\n                             ",
+        "purpose": "General complaint limitation/remedies in the dated Act; not a contractual warranty extension",
+        "citation": "S9"
+      },
+      {
+        "passage_id": "doc_07b12658d5927324b472:p0030:s000006",
+        "document_id": "doc_07b12658d5927324b472",
+        "text": "Limitation period.—(1) The District Commission, the State Commission or the National\nCommission shall not admit a complaint unless it is filed within two years from the date on which the\ncause of action has arisen.\n    (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the\nperiod specified in sub-section (1), if the complainant satisfies the District Commission, the State\nCommission or the National Commission, as the case may be, that he had sufficient cause for not filing\nthe complaint within such period:\n    Provided that no such complaint shall be entertained unless the District Commission or the State\nCommission or the National Commission, as the case may be, records its reasons for condoning such\ndelay.\n    70. Administrative control.—(1) The National Commission shall have the authority to lay down\nsuch adequate standards in consultation with the Central Government from time to time, for better\n\n                                                    30",
+        "page_number": 30,
+        "start": 110771,
+        "end": 111784,
+        "page_start": 3715,
+        "page_end": 4728,
+        "ordinal": 127,
+        "region": "statute",
+        "role": null,
+        "predicted_role": null,
+        "corrected_role": null,
+        "prediction_model_sha256": null,
+        "score": 0.0,
+        "document": {
+          "category": "statute",
+          "char_count": 158746,
+          "court": null,
+          "date": "2019-08-09",
+          "document_as_of": "2026-09-01",
+          "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "extraction_status": "extracted",
+          "historical_reference": false,
+          "id": "doc_07b12658d5927324b472",
+          "kind": "statute",
+          "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+          "page_count": 42,
+          "quality_flags": [],
+          "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+          "source_manifest": "data/raw/statutes/manifest.json",
+          "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+          "terms": {
+            "availability": "Public official reference PDF; no credentials or term acceptance used",
+            "document_specific_open_license": null,
+            "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+          },
+          "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+          "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+          "title": "The Consumer Protection Act, 2019",
+          "topic_tags": [],
+          "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+          "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+        },
+        "section_number": "69",
+        "context_excerpt": "Limitation period.—(1) The District Commission, the State Commission or the National\nCommission shall not admit a complaint unless it is filed within two years from the date on which the\ncause of action has arisen.\n    (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the\nperiod specified in sub-section (1), if the complainant satisfies the District Commission, the State\nCommission or the National Commission, as the case may be, that he had sufficient cause for not filing\nthe complaint within such period:\n    Provided that no such complaint shall be entertained unless the District Commission or the State\nCommission or the National Commission, as the case may be, records its reasons for condoning such\ndelay.",
+        "purpose": "General complaint limitation/remedies in the dated Act; not a contractual warranty extension",
+        "citation": "S10"
+      }
+    ],
+    "request_sha256": "738d66500f059724767817680a0a095e6fde5836261edc0ca732c15210cacaf8"
+  },
+  "scope": "Developer functional and source-grounding trial. Not an independent legal accuracy benchmark. Structural/quote checks do not verify semantic or legal correctness.",
+  "rendered_answer": "The selected excerpts do not establish a supported answer to this scenario. Review the original sources, clarify the facts and obtain additional relevant material.",
+  "draft": {
+    "status": "insufficient_evidence",
+    "situation": "The user claims a pigeon water kettle failed at 5 months and was taken to the manufacturer at 6 months 10 days, outside a 6-month warranty.",
+    "observations": [],
+    "not_established": "The provided excerpts do not contain facts regarding a water kettle, a 6-month warranty period, or a failure occurring at 5 months. The available cases involve motor vehicles and cars with different warranty terms and defect timelines, making a direct comparison impossible without inventing facts.",
+    "missing_facts": [],
+    "next_steps": []
+  },
+  "structural_protocol_passed": true,
+  "citation_check": {
+    "identifiers_valid": false,
+    "invalid_identifiers": [],
+    "cited_identifiers": [],
+    "malformed_citations": [],
+    "evidence_issues": [],
+    "section_numbers_anchored": true,
+    "section_issues": [],
+    "uncited_legal_paragraphs": [],
+    "mechanical_checks_passed": false,
+    "requires_review": true,
+    "semantic_support_verified": false,
+    "legal_correctness_verified": false,
+    "scope": "Checks citation syntax/existence, section identifiers anchored in locally cited excerpts, and heuristic paragraph citation coverage only. Does not verify claim support, semantic entailment, correct legal interpretation, applicability, completeness or legal correctness."
+  },
+  "legal_correctness_verified": false
+}

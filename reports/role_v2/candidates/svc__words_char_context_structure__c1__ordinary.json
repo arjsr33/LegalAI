@@ -1,0 +1,331 @@
+{
+  "id": "svc__words_char_context_structure__c1__ordinary",
+  "created_at_utc": "2026-11-25T05:54:07.634688+00:00",
+  "configuration": {
+    "profile": "words_char_context_structure",
+    "kind": "svc",
+    "C": 1.0,
+    "class_weight": null
+  },
+  "feature_fingerprint": "edc8f0f6d4b6e96c7550ef0e168133a646a6fdc0f5cdba4498696798bb177a8b",
+  "metrics": {
+    "accuracy": 0.7484429065743945,
+    "macro_f1": 0.5369185533640957,
+    "weighted_f1": 0.7277263968138997,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.7015409570154095,
+        "recall": 0.8772819472616633,
+        "f1-score": 0.7796304641730509,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.2647058823529412,
+        "recall": 0.12857142857142856,
+        "f1-score": 0.17307692307692307,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.45,
+        "recall": 0.23684210526315788,
+        "f1-score": 0.3103448275862069,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.7330097087378641,
+        "recall": 0.7796901893287436,
+        "f1-score": 0.755629691409508,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.8048780487804879,
+        "recall": 0.6470588235294118,
+        "f1-score": 0.717391304347826,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.9523809523809523,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8888888888888888,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.903921568627451,
+        "recall": 0.9056974459724951,
+        "f1-score": 0.9048086359175662,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.4666666666666667,
+        "recall": 0.19718309859154928,
+        "f1-score": 0.27722772277227725,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.4666666666666667,
+        "recall": 0.3888888888888889,
+        "f1-score": 0.42424242424242425,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.6410256410256411,
+        "recall": 0.21551724137931033,
+        "f1-score": 0.3225806451612903,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.8876404494382022,
+        "recall": 0.8586956521739131,
+        "f1-score": 0.8729281767955801,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.7222222222222222,
+        "recall": 0.4482758620689655,
+        "f1-score": 0.5531914893617021,
+        "support": 29.0
+      },
+      "accuracy": 0.7484429065743945,
+      "macro avg": {
+        "precision": 0.6149737510703466,
+        "recall": 0.5013104627971432,
+        "f1-score": 0.5369185533640957,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.7315094964544356,
+        "recall": 0.7484429065743945,
+        "f1-score": 0.7277263968138997,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        865,
+        6,
+        5,
+        56,
+        1,
+        3,
+        4,
+        0,
+        20,
+        22,
+        0,
+        1,
+        3
+      ],
+      [
+        41,
+        9,
+        3,
+        10,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        19,
+        7,
+        9,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        94,
+        7,
+        1,
+        453,
+        6,
+        1,
+        11,
+        0,
+        0,
+        0,
+        7,
+        0,
+        1
+      ],
+      [
+        14,
+        0,
+        0,
+        3,
+        33,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        2,
+        0,
+        12,
+        0,
+        160,
+        8,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        4,
+        1,
+        2,
+        38,
+        0,
+        0,
+        461,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        100,
+        1,
+        0,
+        2,
+        0,
+        1,
+        4,
+        0,
+        28,
+        0,
+        4,
+        1,
+        1
+      ],
+      [
+        39,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        28,
+        0,
+        4,
+        0
+      ],
+      [
+        27,
+        1,
+        0,
+        41,
+        1,
+        0,
+        20,
+        0,
+        1,
+        0,
+        25,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        9,
+        0,
+        79,
+        0
+      ],
+      [
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  "fit_seconds": 13.424410796986194,
+  "model_bytes": 16556936,
+  "process_peak_rss_mb": 714.9375,
+  "model_path": "models/role_v2/candidates/svc__words_char_context_structure__c1__ordinary.joblib",
+  "model_sha256": "02624de88131c1b3af6a644cd368f51649896a7973b662e0f1b3ae968c23f8ff",
+  "warnings": [],
+  "converged": true,
+  "training_rows": 28010,
+  "validation_rows": 2890,
+  "test_used": false
+}

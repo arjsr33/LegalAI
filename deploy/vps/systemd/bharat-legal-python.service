@@ -1,0 +1,24 @@
+[Unit]
+Description=Bharat Legal AI private evidence and model gateway
+After=bharat-legal-qwen.service
+PartOf=bharat-legal.target
+
+[Service]
+Type=exec
+WorkingDirectory=%h/bharat-legal-ai
+EnvironmentFile=%h/.config/bharat-legal-ai/server.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/usr/bin/test -f %h/bharat-legal-ai/data/app/research.db
+ExecStartPre=/usr/bin/test -f %h/bharat-legal-ai/data/processed/semantic/index_manifest.json
+ExecStartPre=/usr/bin/python3 deploy/vps/wait_ready.py --http http://127.0.0.1:8081/health --timeout 180
+ExecStart=%h/bharat-legal-ai/.venv/bin/python scripts/run_server.py --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=200
+TimeoutStopSec=45
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=bharat-legal.target

@@ -1,0 +1,41 @@
+{
+  "tests_passed": 3,
+  "tests_failed": 0,
+  "test_command": "npm test --workspace web",
+  "test_file": "web/packetStore.test.js",
+  "coverage": [
+    "Draft survives subscriber removal/remount during in-flight save",
+    "Serialized writes and no false saved status from an older response",
+    "Failed latest save retains draft and retries"
+  ],
+  "changes": [
+    "Persistent app-scoped draft/save queue",
+    "Clear busy state on no-query search",
+    "Reset library/comparison errors for new fetches",
+    "Retain both argument and reasoning role groups with visible role labels",
+    "URL parameter updates retain rapid successive filter changes",
+    "Form submission collects completed date/category/role entries",
+    "Selected evidence opens before other page passages; source highlight scrolls only its own pane",
+    "Closed mobile navigation is hidden from keyboard/accessibility focus"
+  ],
+  "source_sha256": {
+    "web/src/packetStore.js": "62f2e0fcdce066fe31a7ea6aa2bce27e2888a5d98afee06d52c62ee871505057",
+    "web/packetStore.test.js": "3e19e01ace0458afcd3de2fc177c13b9acee95e55f3c7690635ff88f3754b0d8",
+    "web/src/main.jsx": "631989fa71be73f7be50a4dfb8de5527aa8171271673eac08abbf31a39c0cfbc",
+    "web/src/styles.css": "985bed0af13884cc0048d7fd8ebf10ac0af44f11d25510d5872ce2f82e43ef60"
+  },
+  "production_build": {
+    "passed": true,
+    "command": "npm run build",
+    "files": {
+      "web/dist/assets/index-BeGM64t8.css": {
+        "bytes": 40492,
+        "sha256": "15098ab1c2e8116fbf1ce458c2d85d01bab7ec610290a99d794b5aaa8e8f74eb"
+      },
+      "web/dist/assets/index-DbbSRqLr.js": {
+        "bytes": 311604,
+        "sha256": "ff4d097a52aed6f52d711a698d2364ebf23a662f6001c033b60c4d4cae5c79ff"
+      }
+    }
+  }
+}

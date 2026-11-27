@@ -1,0 +1,1274 @@
+{
+  "checked_at": "2026-11-27T04:22:52.407048+00:00",
+  "scope": "Developer functional examples plus actual user kettle scenario. No independent relevance gold labels or legal-answer accuracy benchmark. Fixed before inspecting neural scenario rankings. Existing keyword evaluation remains separate.",
+  "definition_sha256": "2c7f67f05c376d00cf7bfea6b57cb4eb4ebd5779ce12241f76b2f62f3e5a0dc0",
+  "semantic_model": {
+    "available": true,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model_sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+    "method": "semantic cosine, maximum source/query window",
+    "dimensions": 384,
+    "maximum_tokens": 256,
+    "window_stride": 192,
+    "corpus_fingerprint": "29b443ff176019efc381c44c41ff8b862fc76e6546ca2f4e679fb5de7ffd1f95",
+    "passages": 3008,
+    "windows": 3126,
+    "fine_tuned_on_this_corpus": false,
+    "scope": "Pretrained generic English encoder; not fine-tuned on this legal corpus. Similarity is not legal confidence."
+  },
+  "scenarios": [
+    {
+      "id": "housing-paraphrase",
+      "query": "I paid for a flat years ago. The handover keeps getting pushed back, and I want my money returned.",
+      "category": "housing",
+      "seconds": 5.643373556027655,
+      "total_ranked_candidates": 1304,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_97fae3c84faa171aaa83",
+          "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+          "page": 45,
+          "similarity": 0.39211657643318176
+        },
+        {
+          "id": "doc_b37a1bd8ddbf2c5ece17",
+          "title": "Suneja Towers Private Ltd. v. Anita Merchant",
+          "page": 10,
+          "similarity": 0.38422730565071106
+        },
+        {
+          "id": "doc_b15bcb36cb7c4090b42d",
+          "title": "NBCC India Ltd. v. Shri Ram Trivedi",
+          "page": 7,
+          "similarity": 0.38297581672668457
+        },
+        {
+          "id": "doc_f1a2d0e67061d6faf34e",
+          "title": "Kolkata West International City Pvt. Ltd. v. Devasis Rudra",
+          "page": 5,
+          "similarity": 0.37207815051078796
+        },
+        {
+          "id": "doc_eb0431ce7da4bbe453fa",
+          "title": "DLF Homes Panchkula Pvt. Ltd. v. D. S. Dhanda",
+          "page": 14,
+          "similarity": 0.36602115631103516
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_97fae3c84faa171aaa83:p0045:s000002",
+          "document_id": "doc_97fae3c84faa171aaa83",
+          "text": "respect to refund of amount on demand under Sections 18(1) and\n\n                                                                  45",
+          "page_number": 45,
+          "start": 64238,
+          "end": 64370,
+          "page_start": 1184,
+          "page_end": 1316,
+          "ordinal": 88,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.39211657643318176,
+          "document": {
+            "category": "housing",
+            "char_count": 132353,
+            "court": "Supreme Court of India",
+            "date": "2021-11-11",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_97fae3c84faa171aaa83",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2021-11-11_newtech_promoters_and_developers_pvt_ltd_v_state_of_uttar_pradesh.pdf",
+            "page_count": 93,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "97fae3c84faa171aaa83eb503f26f760a0e31a93d307d643854f4e298135b832",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_97fae3c84faa171aaa83.txt",
+            "text_sha256": "1e49c8f91a0ef06fb85d54bd970e12d14b8efdd4187c1e110a12660d9983e763",
+            "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+            "topic_tags": [
+              "rera",
+              "refund",
+              "authority_jurisdiction"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_97fae3c84faa171aaa83/pdf"
+          },
+          "semantic_similarity": 0.39211657643318176
+        },
+        {
+          "passage_id": "doc_b37a1bd8ddbf2c5ece17:p0010:s000001",
+          "document_id": "doc_b37a1bd8ddbf2c5ece17",
+          "text": "client. However, my clientess is still ready to make balance\n       amount if the possession of the above said three flats are handed\n       over to my clientess.\n          It is wrong and denied that your client ever intimated the stage\n       of construction of the flats. My client had applied in the year 1989\n       and after 16 years she is being told that her allotment has been\n       cancelled.\n          My client has been cheated by your client with dishonest\n       intention and has misappropriated her hard money whereby\n       causing huge loss, mental agony to my clientess.\n          The above said cheque is enclosed herewith and you are\n       requested to acknowledge its receipt.\n           I, therefore, through this rejoinder call upon you to advise your\n       client to immediately hand over the physical possession of the\n       above said flats failing which my clientess shall be constrained to\n       initiate legal proceedings both civil and criminal before competent\n       court of law/forum and in that event your client shall be liable for its\n       cost, risk and consequences.\u201d\n\n5.5.   After such exchange of communications, the respondent appears",
+          "page_number": 10,
+          "start": 18946,
+          "end": 20130,
+          "page_start": 7,
+          "page_end": 1191,
+          "ordinal": 23,
+          "region": "judgment",
+          "role": "FAC",
+          "predicted_role": "FAC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.38422730565071106,
+          "document": {
+            "category": "housing",
+            "char_count": 137222,
+            "court": "Supreme Court of India",
+            "date": "2023-04-18",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_b37a1bd8ddbf2c5ece17",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+            "page_count": 70,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "b37a1bd8ddbf2c5ece1774f83a50c61abd34bd190d715d18eeece8764b56f5fb",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_b37a1bd8ddbf2c5ece17.txt",
+            "text_sha256": "efe02baeab76a3171c7e8dc8e32f030c1d00b8df3be01fdae5584397724b31d6",
+            "title": "Suneja Towers Private Ltd. v. Anita Merchant",
+            "topic_tags": [
+              "delayed_possession",
+              "refund",
+              "interest"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_b37a1bd8ddbf2c5ece17/pdf"
+          },
+          "semantic_similarity": 0.38422730565071106
+        },
+        {
+          "passage_id": "doc_b37a1bd8ddbf2c5ece17:p0009:s000003",
+          "document_id": "doc_b37a1bd8ddbf2c5ece17",
+          "text": "\u201cI would like to bring to your notice that your client wrote letter\n       dated 26.11.2001 in respect of flat No.(1) C-601 to my clientess\n       whereby accepted receipt of Rs.4,43,501/- out of total amount of\n       Rs.7,08,458/-, (2) C-602, receipt of Rs.4,46,912/- out of total\n       amount of Rs.7,17,114.40 and (3) C-603, receipt of Rs.4,44,625/-\n       out of total amount of Rs.7,32,147.50 and demanded balance\n       amounts of Rs.2,64,957/-, Rs.2,70,202.40 and Rs.2,87,522.50\n       respectively. Photocopies of the aforesaid letters are enclosed for\n       your kind perusal. Thus more than 60% of the total due amount\n       has been paid by my clientess. Since there was no progress in the\n       construction of the above said flats on part of your client, my\n       clientess had no option but to stop the further payment. The\n       cancellation of allotment without show cause notice to my\n       clientess and even non intimation of cancellation order is illegal\n       and thus amounts to illegal malafide intention on part of your\n\n                                        9",
+          "page_number": 9,
+          "start": 17840,
+          "end": 18935,
+          "page_start": 1918,
+          "page_end": 3013,
+          "ordinal": 22,
+          "region": "judgment",
+          "role": "FAC",
+          "predicted_role": "FAC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3836420476436615,
+          "document": {
+            "category": "housing",
+            "char_count": 137222,
+            "court": "Supreme Court of India",
+            "date": "2023-04-18",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_b37a1bd8ddbf2c5ece17",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+            "page_count": 70,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "b37a1bd8ddbf2c5ece1774f83a50c61abd34bd190d715d18eeece8764b56f5fb",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_b37a1bd8ddbf2c5ece17.txt",
+            "text_sha256": "efe02baeab76a3171c7e8dc8e32f030c1d00b8df3be01fdae5584397724b31d6",
+            "title": "Suneja Towers Private Ltd. v. Anita Merchant",
+            "topic_tags": [
+              "delayed_possession",
+              "refund",
+              "interest"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_b37a1bd8ddbf2c5ece17/pdf"
+          },
+          "semantic_similarity": 0.3836420476436615
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    },
+    {
+      "id": "vehicle-repeated-repairs",
+      "query": "My new car keeps breaking down despite repeated visits to the service centre. Can I ask for replacement instead of more repairs?",
+      "category": "goods_warranty",
+      "seconds": 0.3734391600009985,
+      "total_ranked_candidates": 430,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_079170c79493ee46f5f8",
+          "title": "JOSE PHILIP MAMPILLIL versus M/S. PREMIER AUTOMOBILES LTD. AND ANR.",
+          "page": 4,
+          "similarity": 0.4153703451156616
+        },
+        {
+          "id": "doc_4d085e0a25623d0f2e0f",
+          "title": "Tata Motors Ltd. v. Antonio Paulo Vaz and Anr.",
+          "page": 14,
+          "similarity": 0.398609459400177
+        },
+        {
+          "id": "doc_977946514b90949101d5",
+          "title": "C.N. ANANTHARAM versus M/S. FIAT INDIA LTD. AND ORS. ETC. ETC.",
+          "page": 8,
+          "similarity": 0.39140182733535767
+        },
+        {
+          "id": "doc_acb13d5a7828c594df97",
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "page": 5,
+          "similarity": 0.38343456387519836
+        },
+        {
+          "id": "doc_6f69ba295303f27c0f1c",
+          "title": "HYUNDAI MOTOR INDIA LIMITED versus SHAILENDRA BHATNAGAR",
+          "page": 11,
+          "similarity": 0.3323521614074707
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_079170c79493ee46f5f8:p0004:s000003",
+          "document_id": "doc_079170c79493ee46f5f8",
+          "text": "E          In our view, it is shameful that a defective car was sought to be sold\n    as a brand new car. It is further regrettable that, instead of acknowledging the\n    defects, the I st Respondent chose to deny liability and has contested this\n    matter. For this failure in service the Appellant is entitled to the following\n    reliefs:",
+          "page_number": 4,
+          "start": 8705,
+          "end": 9047,
+          "page_start": 1584,
+          "page_end": 1926,
+          "ordinal": 11,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.4153703451156616,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 13930,
+            "court": "Supreme Court of India",
+            "date": "2004-01-27",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2004/english/2004_1_1095_1100_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_079170c79493ee46f5f8",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2004-01-27_jose_philip_mampillil_versus_m_s_premier_automobiles_ltd_and_anr.pdf",
+            "page_count": 6,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "079170c79493ee46f5f8102eddf1d2a773e47bdb5a51c411b3340eb932389384",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_079170c79493ee46f5f8.txt",
+            "text_sha256": "22fa8b96c4fcfc537fe33a8d019055efd38532f388151b8c888ecbf861ed3c9c",
+            "title": "JOSE PHILIP MAMPILLIL versus M/S. PREMIER AUTOMOBILES LTD. AND ANR.",
+            "topic_tags": [
+              "vehicle defects",
+              "repair costs"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_079170c79493ee46f5f8/pdf"
+          },
+          "semantic_similarity": 0.4153703451156616
+        },
+        {
+          "passage_id": "doc_4d085e0a25623d0f2e0f:p0014:s000002",
+          "document_id": "doc_4d085e0a25623d0f2e0f",
+          "text": "\u201c5.       The complainant states that he had already informed the\n               respondent that he had obtained financial assistance from the\n               Syndicate Bank, Agacaim Branch, Agacaim, Goa to purchase the\n               said car and the entire amount of the said car has been fully paid to\n               Vistar Motor, however, till date, the complainant had not received\n               the delivery of the car due to the aforesaid defect also. The\n               respondent has not made any efforts to replace the said car with a\n               new car, on the contrary the respondent has tried carrying repair\n               works of the said car with the said defect. Due to the negligence on\n               the Respondent No.1 part, the complainant has to undergo mental\n               tension, hardship and financial loss.\n               6. The complainant states that he thereafter approached the\n               conciliation forum; however, the same failed as the respondent\n               refused to give him a new car.",
+          "page_number": 14,
+          "start": 30709,
+          "end": 31749,
+          "page_start": 188,
+          "page_end": 1228,
+          "ordinal": 38,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.398609459400177,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 45087,
+            "court": "Supreme Court of India",
+            "date": "2021-02-18",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2020/13758/13758_2020_38_1503_26259_Judgement_18-Feb-2021.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_4d085e0a25623d0f2e0f",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2021-02-18_tata_motors_v_antonio_paulo_vaz.pdf",
+            "page_count": 19,
+            "quality_flags": [],
+            "sha256": "4d085e0a25623d0f2e0f6881216e66bfd49b52181209a87dad586dc6f84caf70",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2020/13758/13758_2020_38_1503_26259_Judgement_18-Feb-2021.pdf",
+            "terms": {
+              "source_type": "official_court_pdf",
+              "terms_status": "Public official court PDF retrieved without authentication or terms acceptance; no blanket open-data licence verified. Preserve source attribution and verify reuse requirements before redistribution."
+            },
+            "text_path": "data/processed/corpus/text/doc_4d085e0a25623d0f2e0f.txt",
+            "text_sha256": "e748885c72a88c1ead8f35ad4dfc0be0167f65cb47e0fd781a55a2844b1f6192",
+            "title": "Tata Motors Ltd. v. Antonio Paulo Vaz and Anr.",
+            "topic_tags": [
+              "sale of used vehicle as new",
+              "manufacturer and dealer liability"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_4d085e0a25623d0f2e0f/pdf"
+          },
+          "semantic_similarity": 0.398609459400177
+        },
+        {
+          "passage_id": "doc_977946514b90949101d5:p0008:s000001",
+          "document_id": "doc_977946514b90949101d5",
+          "text": "626    SUPREME COURT REPORTS [2010] 15 (ADDL.) S.C.R.\n\n\nA   to replace the vehicle or to refund the amounts which had been\n    expended by the Petitioner for purchase and to make the vehicle\n    operational and roadworthy. The National Commission struck\n    a different note upon holding that there was no worthwhile\n    evidence to indicate that the vehicle had suffered from any\nB   serious manufacturing defect and that in any case the allegation\n    of noise emanating from the engine even after its replacement\n    with a new engine, could not be believed. Ms. Suri also\n    questioned the view of the National Commission that the\n    obligation of the manufacturer/dealer is or:ily to repair/replace\nc   any part of the vehicle found to be defective, even during the\n    warranty period, free of charge, but that the question of\n    replacing the vehicle with a new vehicle was not justified.\n\n          8. Ms. Suri lastly submitted that the finding of the National\n    Commission that the Complainant/ Petitioner had not been able\nD   to prove any manufacturing defect, was perverse and contrary        1",
+          "page_number": 8,
+          "start": 14648,
+          "end": 15759,
+          "page_start": 4,
+          "page_end": 1115,
+          "ordinal": 21,
+          "region": "judgment",
+          "role": "ARG_PETITIONER",
+          "predicted_role": "ARG_PETITIONER",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.39140182733535767,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 23997,
+            "court": "Supreme Court of India",
+            "date": "2010-11-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2010/english/2010_15_619_629_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_977946514b90949101d5",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2010-11-24_c_n_anantharam_versus_m_s_fiat_india_ltd_and_ors_etc_etc.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "977946514b90949101d50d608a7d569521763f8f8eaa55d83563452155204ec6",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_977946514b90949101d5.txt",
+            "text_sha256": "26612cb07582d850a1bf42816141670849323786dd128fc8837c963f94e02d32",
+            "title": "C.N. ANANTHARAM versus M/S. FIAT INDIA LTD. AND ORS. ETC. ETC.",
+            "topic_tags": [
+              "vehicle defects",
+              "technical inspection"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_977946514b90949101d5/pdf"
+          },
+          "semantic_similarity": 0.39140182733535767
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    },
+    {
+      "id": "theft-notice",
+      "query": "My vehicle was stolen and I told the insurer late. They refused my claim even though I had informed the police.",
+      "category": "insurance",
+      "seconds": 0.6590574739966542,
+      "total_ranked_candidates": 867,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_ebbfcc6800e0b517dcbb",
+          "title": "GURSHINDER SINGH versus SHRIRAM GENERAL INSURANCE CO. LTD. & ANR.",
+          "page": 11,
+          "similarity": 0.690204381942749
+        },
+        {
+          "id": "doc_512bd5e0a9d3c18940e6",
+          "title": "ASHOK KUMAR versus NEW INDIA ASSURANCE CO. LTD.",
+          "page": 16,
+          "similarity": 0.6671428680419922
+        },
+        {
+          "id": "doc_4cdf3b56e817d21f9c27",
+          "title": "JAINA CONSTRUCTION COMPANY versus THE ORIENTAL INSURANCE COMPANY LIMITED & ANR.",
+          "page": 8,
+          "similarity": 0.6626921892166138
+        },
+        {
+          "id": "doc_6ab2ddc810036c05fd92",
+          "title": "Manmohan Nanda v. United India Assurance Co. Ltd. and Anr.",
+          "page": 41,
+          "similarity": 0.6050182580947876
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_ebbfcc6800e0b517dcbb:p0011:s000003",
+          "document_id": "doc_ebbfcc6800e0b517dcbb",
+          "text": "We, therefore, hold that when an insured has lodged the FIR\n      immediately after the theft of a vehicle occurred and when the police\nG     after investigation have lodged a final report after the vehicle was not\n      traced and when the surveyors/investigators appointed by the insurance\n      company have found the claim of the theft to be genuine, then mere\n      delay in intimating the insurance company about the occurrence of the\n      theft cannot be a ground to deny the claim of the insured.\n\nH",
+          "page_number": 11,
+          "start": 29639,
+          "end": 30147,
+          "page_start": 2277,
+          "page_end": 2785,
+          "ordinal": 37,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.690204381942749,
+          "document": {
+            "category": "insurance",
+            "char_count": 32026,
+            "court": "Supreme Court of India",
+            "date": "2020-01-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_2_564_575_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_ebbfcc6800e0b517dcbb",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/insurance/2020-01-24_gurshinder_singh_versus_shriram_general_insurance_co_ltd_anr.pdf",
+            "page_count": 12,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "ebbfcc6800e0b517dcbb5cbae7e5564ad9f140acf21f0d053c62dced0b81ab87",
+            "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_ebbfcc6800e0b517dcbb.txt",
+            "text_sha256": "17bd9abcb38df12c2f4ab776a304fece152cdbd85336dd8b3fdb637419357f3a",
+            "title": "GURSHINDER SINGH versus SHRIRAM GENERAL INSURANCE CO. LTD. & ANR.",
+            "topic_tags": [
+              "vehicle theft",
+              "delayed insurer intimation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_ebbfcc6800e0b517dcbb/pdf"
+          },
+          "semantic_similarity": 0.690204381942749
+        },
+        {
+          "passage_id": "doc_512bd5e0a9d3c18940e6:p0016:s000002",
+          "document_id": "doc_512bd5e0a9d3c18940e6",
+          "text": "appointed by the insurance company have found the claim of             A\n          the theft to be genuine, then mere delay in intimating the\n          insurance company about the occurrence of the theft cannot\n          be a ground to deny the claim of the insured.\u201d\n       12. In the opinion of the Court the aforestated ratio of the judgment\n       clinches the issue involved in the case on hand. In the instant case      B\n       also, the FIR was lodged immediately on the next day of the\n       occurrence of theft of the vehicle by the complainant. The accused\n       were also arrested and charge-sheeted, however, the vehicle could\n       not be traced out. Of course, it is true that there was a delay of\n       about five months on the part of the complainant in informing and\n       lodging its claim before the Insurance Company, nonetheless, it is        C\n       pertinent to note that the Insurance Company has not repudiated\n       the claim on the ground that it was not genuine. It has repudiated\n       only on the ground of delay.",
+          "page_number": 16,
+          "start": 39719,
+          "end": 40771,
+          "page_start": 135,
+          "page_end": 1187,
+          "ordinal": 52,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.6671428680419922,
+          "document": {
+            "category": "insurance",
+            "char_count": 54390,
+            "court": "Supreme Court of India",
+            "date": "2023-07-31",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_9_1240_1260_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_512bd5e0a9d3c18940e6",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/insurance/2023-07-31_ashok_kumar_versus_new_india_assurance_co_ltd.pdf",
+            "page_count": 21,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "512bd5e0a9d3c18940e64807aab68053e25b5789b97076b857817d4acc4eaeaf",
+            "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_512bd5e0a9d3c18940e6.txt",
+            "text_sha256": "8ff4bfc897c7127c7d2baf379cde22338d60c8a968e78478d58f6815e108a8a7",
+            "title": "ASHOK KUMAR versus NEW INDIA ASSURANCE CO. LTD.",
+            "topic_tags": [
+              "vehicle theft",
+              "claim repudiation and limitation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_512bd5e0a9d3c18940e6/pdf"
+          },
+          "semantic_similarity": 0.6671428680419922
+        },
+        {
+          "passage_id": "doc_4cdf3b56e817d21f9c27:p0008:s000001",
+          "document_id": "doc_4cdf3b56e817d21f9c27",
+          "text": "182             SUPREME COURT REPORTS                            [2022] 2 S.C.R.\n\n\nA           after the vehicle was not traced and when the surveyors/\n            investigators appointed by the insurance company have found\n            the claim of the theft to be genuine, then mere delay in\n            intimating the insurance company about the occurrence of\n            the theft cannot be a ground to deny the claim of the insured.\u201d\nB             9. In the opinion of the Court the afore-stated ratio of the judgment\n      clinches the issue involved in the case on hand. In the instant case also,\n      the FIR was lodged immediately on the next day of the occurrence of\n      theft of the vehicle by the complainant. The accused were also arrested\n      and charge-sheeted, however, the vehicle could not be traced out. Of\n      course, it is true that there was a delay of about five months on the part\nC     of the complainant in informing and lodging its claim before the Insurance\n      Company, nonetheless, it is pertinent to note that the Insurance Company\n      has not repudiated the claim on the ground that it was not genuine. It has\n      repudiated only on the ground of delay.",
+          "page_number": 8,
+          "start": 18467,
+          "end": 19664,
+          "page_start": 0,
+          "page_end": 1197,
+          "ordinal": 25,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.6626921892166138,
+          "document": {
+            "category": "insurance",
+            "char_count": 20760,
+            "court": "Supreme Court of India",
+            "date": "2022-02-11",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_2_175_182_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_4cdf3b56e817d21f9c27",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/insurance/2022-02-11_jaina_construction_company_versus_the_oriental_insurance_company_limited_anr.pdf",
+            "page_count": 8,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "4cdf3b56e817d21f9c27619ec7883d109ef920a7107b9fc24504492bfcf4caa6",
+            "source_manifest": "data/raw/consumer_cases/insurance/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_4cdf3b56e817d21f9c27.txt",
+            "text_sha256": "4f187f5e84fa87a9f368eae6737cfcfac73c18f7692d0b03125cba7d1e06237b",
+            "title": "JAINA CONSTRUCTION COMPANY versus THE ORIENTAL INSURANCE COMPANY LIMITED & ANR.",
+            "topic_tags": [
+              "vehicle theft",
+              "delayed insurer intimation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_4cdf3b56e817d21f9c27/pdf"
+          },
+          "semantic_similarity": 0.6626921892166138
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    },
+    {
+      "id": "user-kettle",
+      "query": "I have a pigeon water kettle that is out of warranty, its 6 months. It got bad at 5 months but I took it to manufacturer at 6 months 10 days, Do i have a case, what is the precedence for it. Compare with data you have and tell me actually what may it be based on the existing laws, and help me compare other similar cases like this",
+      "category": "goods_warranty",
+      "seconds": 0.41959789500106126,
+      "total_ranked_candidates": 430,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_214107072fe33011c140",
+          "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+          "page": 9,
+          "similarity": 0.4553565979003906
+        },
+        {
+          "id": "doc_acb13d5a7828c594df97",
+          "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+          "page": 6,
+          "similarity": 0.4361875653266907
+        },
+        {
+          "id": "doc_5ce7c0e7bdaca7a7c5f0",
+          "title": "LAXMI ENGINEERING WORKS versus P.S.G. INDUSTRIAL INSTITUTE",
+          "page": 6,
+          "similarity": 0.37017086148262024
+        },
+        {
+          "id": "doc_6f69ba295303f27c0f1c",
+          "title": "HYUNDAI MOTOR INDIA LIMITED versus SHAILENDRA BHATNAGAR",
+          "page": 10,
+          "similarity": 0.3526207208633423
+        },
+        {
+          "id": "doc_f59bf7f7864ba441debe",
+          "title": "M/S. NATIONAL SEEDS CORPORATION LTD. versus M. MADHUSUDHAN REDDY AND ANOTHER",
+          "page": 45,
+          "similarity": 0.35035568475723267
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_214107072fe33011c140:p0009:s000001",
+          "document_id": "doc_214107072fe33011c140",
+          "text": "i\n\n    592                     SUPREME COURT REPORTS                    [2006] 2 S.C.R.\n\nA of conditions of warranty admittedly had taken place during the period of\n    warranty, no exception can be taken to the judgment and order passed by the\n    State Commission as also the National Commission.",
+          "page_number": 9,
+          "start": 24844,
+          "end": 25142,
+          "page_start": 87,
+          "page_end": 385,
+          "ordinal": 30,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.4553565979003906,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 31171,
+            "court": "Supreme Court of India",
+            "date": "2006-02-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_214107072fe33011c140",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+            "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+            "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+            "topic_tags": [
+              "equipment defects",
+              "extended warranty"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+          },
+          "semantic_similarity": 0.4553565979003906
+        },
+        {
+          "passage_id": "doc_acb13d5a7828c594df97:p0006:s000002",
+          "document_id": "doc_acb13d5a7828c594df97",
+          "text": "\"On a sale of a motor vehicle by a manufacturer to dealer there may\n            be an implied warranty that it is reasonably fit for. or adapted to. the\n            uses for which it is made and sold: and such a warranty is not\nD           excluded by the silence of the contract of sale as to warranties.\"\n\n          The principles stated above can never be doubted. But what is relevant\n    in the case at hand is that the warranty conditions were ;pecially stated. This\n    is not a case of silence of a contrnct of sale as to warranty. Therefore. the\n    High Court was not justified in directing replacement of the vehicle.\nE\n          But on the peculiar fact of the case relief to the respondent no. I has\n    to be moulded. In almost a similar case certain directions were given in Jose\n    Phillip Mumpillil v. Premier Automobiles fol.. [2004] 2 SCC 278.\n\n          In line with what has been stated in the aforesaid case, we direct as\nF   follows:-",
+          "page_number": 6,
+          "start": 14643,
+          "end": 15601,
+          "page_start": 984,
+          "page_end": 1942,
+          "ordinal": 17,
+          "region": "judgment",
+          "role": "RATIO",
+          "predicted_role": "RATIO",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.4361875653266907,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 16743,
+            "court": "Supreme Court of India",
+            "date": "2006-03-29",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_3_603_609_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_acb13d5a7828c594df97",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-03-29_maruti_udyog_ltd_versus_susheel_kumar_gabgotra_and_anr.pdf",
+            "page_count": 7,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "acb13d5a7828c594df9723154c821e1687f8b041d0844c4ec96c3e9de988c37f",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_acb13d5a7828c594df97.txt",
+            "text_sha256": "eccbdfe3b8d597468c56b64dc3db34be31f241d1563ae7731559073c182dfe7e",
+            "title": "MARUTI UDYOG LTD. versus SUSHEEL KUMAR GABGOTRA AND ANR.",
+            "topic_tags": [
+              "vehicle defects",
+              "warranty repair versus replacement"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_acb13d5a7828c594df97/pdf"
+          },
+          "semantic_similarity": 0.4361875653266907
+        },
+        {
+          "passage_id": "doc_214107072fe33011c140:p0009:s000003",
+          "document_id": "doc_214107072fe33011c140",
+          "text": "it is too late for it\n    now to contend that in view of the fact that the period of contract or warranty\n    expired, it had no liability therefor.\n\n          By reason of its own conduct. the Appellant made representation to the\nE   Respondent that despite expiry of period of warranty, maintenance of the\n    system to the Respondent's satisfaction was its contractual obligation. The\n    contract in view of such representation on the part of the Respondent does\n    not come to an end. The contract, if looked in the light of the surrounding\n    circumstances evidently pointed to the intention of the parties and as gathered\n    from the contract itself that the representation of the Appellant should have\nF   been treated as warranty for an expended period. Even in a case where the\n    goods are accepted, it is well known, the buyer will have a remedy for\n    damages for the breach of it.\n\n          Section 12 of the Sale of Goods Act, reads as under:",
+          "page_number": 9,
+          "start": 26327,
+          "end": 27290,
+          "page_start": 1570,
+          "page_end": 2533,
+          "ordinal": 32,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.40307050943374634,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 31171,
+            "court": "Supreme Court of India",
+            "date": "2006-02-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_214107072fe33011c140",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+            "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+            "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+            "topic_tags": [
+              "equipment defects",
+              "extended warranty"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+          },
+          "semantic_similarity": 0.40307050943374634
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    },
+    {
+      "id": "outside-custody",
+      "query": "I want custody of my child after separation from my spouse.",
+      "category": null,
+      "seconds": 0.5318424830329604,
+      "total_ranked_candidates": 2601,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_eb0431ce7da4bbe453fa",
+          "title": "DLF Homes Panchkula Pvt. Ltd. v. D. S. Dhanda",
+          "page": 8,
+          "similarity": 0.3212190866470337
+        },
+        {
+          "id": "doc_349e8207ac550d08c211",
+          "title": "Neena Aneja v. Jai Prakash Associates Ltd.",
+          "page": 64,
+          "similarity": 0.3093576431274414
+        },
+        {
+          "id": "doc_ad09f4689c37f6e36938",
+          "title": "TATA ENGINEERING AND LOCOMOTIVE CO. LTD. AND ANR. versus GAJANAN Y. MANDREKAR",
+          "page": 1,
+          "similarity": 0.30215972661972046
+        },
+        {
+          "id": "doc_04c323ecfb5bbca86b00",
+          "title": "MARUTI SUZUKI INDIA LTD. versus RAJIV KUMAR LOOMBA & ANR.",
+          "page": 2,
+          "similarity": 0.2841620445251465
+        },
+        {
+          "id": "doc_97fae3c84faa171aaa83",
+          "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+          "page": 41,
+          "similarity": 0.27742284536361694
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_eb0431ce7da4bbe453fa:p0008:s000002",
+          "document_id": "doc_eb0431ce7da4bbe453fa",
+          "text": "though such clause does not find specifically mentioned in the order\n\npassed by this Court.\n\n\n10.   It is argued that the Appellant will hand over possession only\n\nafter obtaining occupancy certificate from the Town and Country\n\nPlanning Department of the State of Haryana and after ensuring that\n\nthe maintenance works are taken care of by Jones Lang LaSalle - the\n\ninternational real estate maintenance agency.\n\n\n                                                                       8",
+          "page_number": 8,
+          "start": 15639,
+          "end": 16126,
+          "page_start": 1179,
+          "page_end": 1666,
+          "ordinal": 18,
+          "region": "judgment",
+          "role": "ARG_RESPONDENT",
+          "predicted_role": "ARG_RESPONDENT",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3212190866470337,
+          "document": {
+            "category": "housing",
+            "char_count": 26359,
+            "court": "Supreme Court of India",
+            "date": "2019-05-10",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2019/3495/3495_2019_Judgement_10-May-2019.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_eb0431ce7da4bbe453fa",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2019-05-10_dlf_homes_panchkula_pvt_ltd_v_d_s_dhanda.pdf",
+            "page_count": 15,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "eb0431ce7da4bbe453fa55d53413f242be81322628560b5644cdb8404eba86f3",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2019/3495/3495_2019_Judgement_10-May-2019.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_eb0431ce7da4bbe453fa.txt",
+            "text_sha256": "a706c4a5792530d1b75b062d497d43a9371a6169cbf0fa672f6fa961621de655",
+            "title": "DLF Homes Panchkula Pvt. Ltd. v. D. S. Dhanda",
+            "topic_tags": [
+              "delayed_possession",
+              "compensation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_eb0431ce7da4bbe453fa/pdf"
+          },
+          "semantic_similarity": 0.3212190866470337
+        },
+        {
+          "passage_id": "doc_349e8207ac550d08c211:p0064:s000001",
+          "document_id": "doc_349e8207ac550d08c211",
+          "text": "PART C\n\nbecome substantive rights and travel together. The Special Bench of the High\n\nCourt observed:\n\n                 \u201c96. \u2026. if the forum is changed and the right of the appeal in\n                 the forum are so inextricable that they cannot be separated\n                 by clear cut measure. It has to be that the right of appeal as\n                 well as the forum are both substantive rights and therefore,\n                 they only apply to the cases in future and not applied to the\n                 pending cases.\u201d\n\n\n\n\nC.21 Gobardhan Lal Soneja (1991- Patna HC- FB)\n\n\n51.       In Gobardhan Lal Soneja v. Binod Kumar Sinha49, the Patna High Court\n\nrelied on the decision in New India Assurance to hold that the transfer of pending\n\nproceedings from the Sub-Judge to the Munsif after pecuniary jurisdiction is\n\naltered by an amendment, is a valid exercise of power and there is no vested\n\nright to a forum. The Full Bench of the High Court observed:",
+          "page_number": 64,
+          "start": 137348,
+          "end": 138311,
+          "page_start": 84,
+          "page_end": 1047,
+          "ordinal": 153,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3093576431274414,
+          "document": {
+            "category": "housing",
+            "char_count": 171354,
+            "court": "Supreme Court of India",
+            "date": "2021-03-16",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2020/24527/24527_2020_36_1501_26993_Judgement_16-Mar-2021.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_349e8207ac550d08c211",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+            "page_count": 81,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "349e8207ac550d08c21104d8f652be094cbf7c5542052843ef8870443bc777b9",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2020/24527/24527_2020_36_1501_26993_Judgement_16-Mar-2021.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_349e8207ac550d08c211.txt",
+            "text_sha256": "71083aefa0b8e72641e8d6cf3e806f97da5040af5812cf12cfbf54be832d1dc4",
+            "title": "Neena Aneja v. Jai Prakash Associates Ltd.",
+            "topic_tags": [
+              "housing",
+              "consumer_forum",
+              "transitional_jurisdiction"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_349e8207ac550d08c211/pdf"
+          },
+          "semantic_similarity": 0.3093576431274414
+        },
+        {
+          "passage_id": "doc_ad09f4689c37f6e36938:p0001:s000003",
+          "document_id": "doc_ad09f4689c37f6e36938",
+          "text": "G         The following Order of the Court was delivered :\n\n          Leave granted. We have heard the counsel on both sides.\n\n        This appeal by special leave arises from the Order, made on Septem-\n  ber 23, 1996 passed by the National Consumer Disputes Redressal Com-\nH mission in P.A. No. 784/94.\n                                         80",
+          "page_number": 1,
+          "start": 1340,
+          "end": 1687,
+          "page_start": 1340,
+          "page_end": 1687,
+          "ordinal": 2,
+          "region": "judgment",
+          "role": "NONE",
+          "predicted_role": "NONE",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.30215972661972046,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 5207,
+            "court": "Supreme Court of India",
+            "date": "1997-05-05",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=1997/english/S_1997_1_80_82_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_ad09f4689c37f6e36938",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/1997-05-05_tata_engineering_and_locomotive_co_ltd_and_anr_versus_gajanan_y_mandrekar.pdf",
+            "page_count": 3,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "ad09f4689c37f6e369382d2fb044f2e09dcec7cb5adb46afbfd61d899005e680",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_ad09f4689c37f6e36938.txt",
+            "text_sha256": "281d726914d62967fa9f830bb199b9af98722d412ff7f605a27295c8ffc48e50",
+            "title": "TATA ENGINEERING AND LOCOMOTIVE CO. LTD. AND ANR. versus GAJANAN Y. MANDREKAR",
+            "topic_tags": [
+              "vehicle defects",
+              "compensation and vehicle use"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_ad09f4689c37f6e36938/pdf"
+          },
+          "semantic_similarity": 0.30215972661972046
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    },
+    {
+      "id": "outside-cooking",
+      "query": "How do I cook a vegetable biryani for four people?",
+      "category": null,
+      "seconds": 0.22750038298545405,
+      "total_ranked_candidates": 2601,
+      "first_distinct_cases_in_20_passages": [
+        {
+          "id": "doc_bccfd16558489bfa3026",
+          "title": "Supertech Ltd. v. Rajni Goyal",
+          "page": 3,
+          "similarity": 0.24411776661872864
+        },
+        {
+          "id": "doc_97fae3c84faa171aaa83",
+          "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+          "page": 3,
+          "similarity": 0.2357194423675537
+        },
+        {
+          "id": "doc_f59bf7f7864ba441debe",
+          "title": "M/S. NATIONAL SEEDS CORPORATION LTD. versus M. MADHUSUDHAN REDDY AND ANOTHER",
+          "page": 17,
+          "similarity": 0.22203198075294495
+        },
+        {
+          "id": "doc_448612550d17d7bd5fd6",
+          "title": "Imperia Structures Ltd. v. Anil Patni",
+          "page": 33,
+          "similarity": 0.20124705135822296
+        },
+        {
+          "id": "doc_eb0431ce7da4bbe453fa",
+          "title": "DLF Homes Panchkula Pvt. Ltd. v. D. S. Dhanda",
+          "page": 5,
+          "similarity": 0.18766996264457703
+        }
+      ],
+      "first_three_passages": [
+        {
+          "passage_id": "doc_bccfd16558489bfa3026:p0003:s000002",
+          "document_id": "doc_bccfd16558489bfa3026",
+          "text": "3",
+          "page_number": 3,
+          "start": 4173,
+          "end": 4174,
+          "page_start": 1221,
+          "page_end": 1222,
+          "ordinal": 5,
+          "region": "judgment",
+          "role": "FAC",
+          "predicted_role": "FAC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.24411776661872864,
+          "document": {
+            "category": "housing",
+            "char_count": 10167,
+            "court": "Supreme Court of India",
+            "date": "2018-10-23",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2018/21773/21773_2018_Judgement_23-Oct-2018.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_bccfd16558489bfa3026",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2018-10-23_supertech_ltd_v_rajni_goyal.pdf",
+            "page_count": 8,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "bccfd16558489bfa3026637c9cb8dcfd15c648025a9d13f36a7505615af1538f",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2018/21773/21773_2018_Judgement_23-Oct-2018.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_bccfd16558489bfa3026.txt",
+            "text_sha256": "b26ea22310315b5f711d9695a2c6bc3da83a1cafbf924fde28c3502d3b7b49eb",
+            "title": "Supertech Ltd. v. Rajni Goyal",
+            "topic_tags": [
+              "delayed_possession",
+              "compensation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_bccfd16558489bfa3026/pdf"
+          },
+          "semantic_similarity": 0.24411776661872864
+        },
+        {
+          "passage_id": "doc_97fae3c84faa171aaa83:p0003:s000002",
+          "document_id": "doc_97fae3c84faa171aaa83",
+          "text": "3",
+          "page_number": 3,
+          "start": 3746,
+          "end": 3747,
+          "page_start": 1219,
+          "page_end": 1220,
+          "ordinal": 5,
+          "region": "judgment",
+          "role": "PREAMBLE",
+          "predicted_role": "PREAMBLE",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.2357194423675537,
+          "document": {
+            "category": "housing",
+            "char_count": 132353,
+            "court": "Supreme Court of India",
+            "date": "2021-11-11",
+            "document_as_of": null,
+            "download_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_97fae3c84faa171aaa83",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/housing/2021-11-11_newtech_promoters_and_developers_pvt_ltd_v_state_of_uttar_pradesh.pdf",
+            "page_count": 93,
+            "quality_flags": [
+              "digital_signature_text_retained"
+            ],
+            "sha256": "97fae3c84faa171aaa83eb503f26f760a0e31a93d307d643854f4e298135b832",
+            "source_manifest": "data/raw/consumer_cases/housing/manifest.json",
+            "source_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+            "terms": {
+              "availability": "Public official PDF; no credentials or acceptance required",
+              "document_specific_open_license": null,
+              "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted.",
+              "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+              "policy_url": "https://www.sci.gov.in/website-policies/"
+            },
+            "text_path": "data/processed/corpus/text/doc_97fae3c84faa171aaa83.txt",
+            "text_sha256": "1e49c8f91a0ef06fb85d54bd970e12d14b8efdd4187c1e110a12660d9983e763",
+            "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+            "topic_tags": [
+              "rera",
+              "refund",
+              "authority_jurisdiction"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_97fae3c84faa171aaa83/pdf"
+          },
+          "semantic_similarity": 0.2357194423675537
+        },
+        {
+          "passage_id": "doc_f59bf7f7864ba441debe:p0017:s000002",
+          "document_id": "doc_f59bf7f7864ba441debe",
+          "text": "5.4 By an order dated 1.12.1999 passed in IA No.141 of         D\n1999, District Forum, Kurnool appointed Shri D. C. Rama Rao,\nretired Assistant Director of Agriculture as Commissioner and\ndirected him to submit a report after inspecting the field of the\nrespondents. The Commissioner conducted the inspection and\nsubmitted report dated 1.12.1999, the relevant portions of which     E\nare extracted below -\n\n    \"The sunflower crop is raised under rainfed conditions. The\n    soil is black and suitable for the Sunflower Crop. The\n    cultivation aspects as observed is very satisfactory. The\n                                                                     F\n    field is clean and free. The variety is said to be KBSJI the\n    crop may be of 80 days above. Flowering is seen but it is\n    not uniform. About 55% of the plants have flowers. About\n    25% of the plants have the head natured and about 10%\n    of the plants are in the bud stage, while rest of the plants\n    do not have flowers and there is no possibility for these        G\n    plants to get flower, as they are only 3 feet height and the\n    crop period to give flowers is over.",
+          "page_number": 17,
+          "start": 33817,
+          "end": 34967,
+          "page_start": 885,
+          "page_end": 2035,
+          "ordinal": 38,
+          "region": "judgment",
+          "role": "FAC",
+          "predicted_role": "FAC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.22203198075294495,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 132283,
+            "court": "Supreme Court of India",
+            "date": "2012-01-16",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2012/english/2012_2_1065_1126_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_f59bf7f7864ba441debe",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2012-01-16_m_s_national_seeds_corporation_ltd_versus_m_madhusudhan_reddy_and_another.pdf",
+            "page_count": 62,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "f59bf7f7864ba441debe54a85844ecb82b33c58af4315b512ec19229796ff5ad",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_f59bf7f7864ba441debe.txt",
+            "text_sha256": "c7eb8ffb068f3d6799c92495520ac353511441d5fe7da0f8cad34985a2b299a5",
+            "title": "M/S. NATIONAL SEEDS CORPORATION LTD. versus M. MADHUSUDHAN REDDY AND ANOTHER",
+            "topic_tags": [
+              "defective seeds",
+              "farmer compensation"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_f59bf7f7864ba441debe/pdf"
+          },
+          "semantic_similarity": 0.22203198075294495
+        }
+      ],
+      "all_returned_source_checks_passed": true
+    }
+  ],
+  "additional_checks": {
+    "role_and_date_filter": true,
+    "statute_region_not_court_role": true,
+    "workspace_unchanged": true
+  },
+  "legal_relevance_accuracy_claimed": false,
+  "independent_evaluation": false,
+  "passed": true,
+  "automated_tests": {
+    "python": 55,
+    "express": 9,
+    "frontend": 3,
+    "total": 67
+  }
+}

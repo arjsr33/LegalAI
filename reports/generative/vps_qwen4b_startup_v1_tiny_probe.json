@@ -1,0 +1,48 @@
+{
+  "measured_at_utc": "2026-11-27T15:51:58.737007+00:00",
+  "model": "qwen3.5-4b-candidate",
+  "model_sha256": "25082a7dd3776cc3c741c6347d3bd04523f05796607b3fbc32fa3a25dfa1418c",
+  "hardware": {
+    "cpu_model": "AMD EPYC 9355P 32-Core Processor",
+    "logical_cpus": 2,
+    "backend": "CPU-only"
+  },
+  "fixture": "short synthetic legal passage; performance check, not a legal accuracy evaluation",
+  "wall_seconds": 4.1282,
+  "time_to_first_content_seconds": 2.4278,
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 103,
+    "total_tokens": 129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "server_timings": {
+    "cache_n": 0,
+    "prompt_n": 103,
+    "prompt_ms": 2423.916,
+    "prompt_per_token_ms": 23.53316504854369,
+    "prompt_per_second": 42.49322171230356,
+    "predicted_n": 26,
+    "predicted_ms": 1700.004,
+    "predicted_per_token_ms": 68.00016,
+    "predicted_per_second": 14.705847750946468
+  },
+  "response": "The commission ordered the builder to refund the buyer's payments with simple interest at 9 percent per year. [S1]",
+  "request_parameters": {
+    "model": "qwen3.5-4b-candidate",
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "max_tokens": 160,
+    "temperature": 0.1,
+    "seed": 42,
+    "timings": true,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "observed_generation_tokens_per_second": 14.703
+}

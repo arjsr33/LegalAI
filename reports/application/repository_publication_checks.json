@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-27T16:09:36.446248+00:00",
+  "scan_target": "actual staged Git blobs, plus extracted Office XML/PDF text",
+  "files_scanned": 262,
+  "total_staged_file_bytes": 51674787,
+  "index_snapshot_sha256_excluding_this_receipt": "eec1ce7421889566a30acef079f6bd9a051d16d3b9e4aafedf547a5deebb6978",
+  "sensitive_pattern_findings": [],
+  "forbidden_or_private_files": [],
+  "over_100MB": [],
+  "invalid_json_files": [],
+  "largest_files": [
+    {
+      "file": "models/semantic/model_quint8_avx2.onnx",
+      "bytes": 23046789
+    },
+    {
+      "file": "models/role_v2/role_classifier.joblib",
+      "bytes": 11186273
+    },
+    {
+      "file": "experiments/baseline_v1/models/baseline/role_classifier.joblib",
+      "bytes": 5600048
+    },
+    {
+      "file": "models/baseline/role_classifier.joblib",
+      "bytes": 5600048
+    },
+    {
+      "file": "output/demo/consumer-research-walkthrough.mp4",
+      "bytes": 608489
+    },
+    {
+      "file": "reports/generative/kettle_v5_4b_vps.json",
+      "bytes": 532401
+    },
+    {
+      "file": "models/semantic/tokenizer.json",
+      "bytes": 466247
+    },
+    {
+      "file": "output/presentation/deliverables/Bharat_Legal_AI_v2.pptx",
+      "bytes": 430094
+    }
+  ],
+  "office_archive_inspection": [
+    {
+      "file": "output/presentation/deliverables/Bharat_Legal_AI_v1.pptx",
+      "text_entries_inspected": 81
+    },
+    {
+      "file": "output/presentation/deliverables/Bharat_Legal_AI_v2.pptx",
+      "text_entries_inspected": 81
+    }
+  ],
+  "reviewed_nonsecret_fixtures": [
+    "Website/backend/test/public-access.test.mjs uses an explicit test-only password/hash and session secret"
+  ],
+  "private_report_excluded": true,
+  "gated_BUILD_annotations_excluded": true,
+  "large_Qwen_and_runtime_excluded": true,
+  "metadata_parquet_excluded": true,
+  "legacy_prototype_excluded": true,
+  "model_files": [
+    "experiments/baseline_v1/models/baseline/role_classifier.joblib",
+    "models/baseline/role_classifier.joblib",
+    "models/role_v2/role_classifier.joblib",
+    "models/semantic/model_quint8_avx2.onnx"
+  ],
+  "limitations": [
+    "Pattern and packaging review; not a guarantee that all possible secrets or privacy-sensitive prose can be detected automatically.",
+    "The receipt excludes its own blob from the snapshot fingerprint so that writing it does not create a self-reference."
+  ]
+}

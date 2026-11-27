@@ -1,0 +1,37 @@
+{
+  "type": "still_capture_walkthrough",
+  "is_live_interaction_recording": false,
+  "description": "Unmodified genuine React UI captures shown sequentially with an explanatory footer.",
+  "sources": [
+    {
+      "file": "output/screenshots/home.jpg",
+      "duration_seconds": 3,
+      "sha256": "fc366bff524c07cdf10b347098a5f5803be774eecdef1e3dc7d275adbcaf3589"
+    },
+    {
+      "file": "output/screenshots/search.jpg",
+      "duration_seconds": 4,
+      "sha256": "cdb62178deaea9a6139e1e7e754a371c631a3f0b4d71f52fa0fe9c3259bceb5d"
+    },
+    {
+      "file": "output/screenshots/reader.jpg",
+      "duration_seconds": 5,
+      "sha256": "ad8a9a33aaf9eb2855c8e50bb4a7dc1252f58452df63171988cd5378d2ce2a07"
+    },
+    {
+      "file": "output/screenshots/comparison.jpg",
+      "duration_seconds": 4,
+      "sha256": "f29de1a430fa2a55276bed2ba82416a83e86c58b2e0352b8f6368f1accca7359"
+    },
+    {
+      "file": "output/screenshots/packet.jpg",
+      "duration_seconds": 5,
+      "sha256": "87008711435ac19c63883fb9941bfcf91767556aef5fa2c5ff16cb7452e7cd91"
+    }
+  ],
+  "video": "output/demo/consumer-research-walkthrough.mp4",
+  "bytes": 608489,
+  "sha256": "d4b2844c20360ee3d39559c7aef1161ff5206b019de563cbd9279d7eb11fa83c",
+  "measured_duration_seconds": 19.958333,
+  "decoded_without_errors": true
+}

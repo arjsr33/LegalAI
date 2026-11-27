@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-11-26T23:08:21.944330+00:00",
+  "protocol": "SIGTERM the owning launcher; verified all three service ports/processes stopped; start from npm start; compare entire workspace response.",
+  "before_sha256": "52c4c496e74fd9ebbe2b66d10f07989fe58b7440d16294c8e29970c5c04f3381",
+  "after_sha256": "52c4c496e74fd9ebbe2b66d10f07989fe58b7440d16294c8e29970c5c04f3381",
+  "workspace_identical": true,
+  "pins_after_restart": 3,
+  "health": {
+    "application": "Bharat Legal AI",
+    "status": "ready",
+    "local_only": true,
+    "persistence": "MongoDB",
+    "gateway": "Express",
+    "evidence_service": "ready"
+  },
+  "model_retrained": false,
+  "database_path": "/home/arjun/.local/share/bharat-legal-ai/mongodb"
+}

@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-11-27T04:29:42.454091+00:00",
+  "method": "Actual local browser interaction via CUA; screenshots are authentic browser JPEGs. Developer checks, not a participant study.",
+  "observations": [
+    "Exact user kettle question submitted in Scenario search with goods_warranty filter; first cases Indochem Electronic and Maruti Udyog Gabgotra.",
+    "Both retrieved cases selected through UI and opened together; source-page links and predicted role labels visible.",
+    "A submitted 615-character scenario switched to Keyword search shows explicit 500-character limit guidance, with all 615 characters retained.",
+    "Switch back to Scenario search and resubmission of original kettle question succeeds.",
+    "Mobile viewport 390x844 inspected: innerWidth390,document scrollWidth375,no horizontal overflow,textarea/mode/submit controls visible.",
+    "Temporary mobile override reset: innerWidth1101,document scrollWidth1086. Owned earlier mobile tab closed; user HF tab untouched.",
+    "Mongo research packet retains three existing pins; comparison selection now contains the two warranty cases."
+  ],
+  "current_source_sha256": {
+    "Website/frontend/src/main.jsx": "44612e79f86f1c0f4dca2c708a253bc216d87311e213bad9c91a2c2d54585f17",
+    "Website/frontend/src/styles.css": "ebd414de4377d84fd952f46e092bee5f87250ff52f3daab3beae3e323f5308d5",
+    "Website/frontend/src/packetStore.js": "62f2e0fcdce066fe31a7ea6aa2bce27e2888a5d98afee06d52c62ee871505057",
+    "Website/backend/src/app.mjs": "8b09de81d701feb6a5947b348f9e8ec6adaa0aa054722ec38b79a2ae9b25a8fd",
+    "bharat_legal_ai/app.py": "495fdbddf767d3af7af461e46e626fd6503f3bd72cc99561384841026ad90dd7",
+    "bharat_legal_ai/semantic.py": "c5e77ecb0560ebd8b57a2d30e382a4fd177c4cf5e4d922b0279ea0836c02ea49"
+  },
+  "screenshots": {
+    "scenario-kettle-final.jpg": {
+      "sha256": "ae770cbdc714a80aeb2047e5b3b62d4e4212e3ce6fe570f069f2021852f3d5cd",
+      "bytes": 96702
+    },
+    "scenario-comparison-final.jpg": {
+      "sha256": "080f23f84292b0b4e0f41c8a810d84e52648a6caf1e254049eb35f9b7daed145",
+      "bytes": 87899
+    },
+    "scenario-mobile.jpg": {
+      "sha256": "1ecdab400bfb23e9fbfc6927a0df0868173df2e99e0b5195954a4adab399bd81",
+      "bytes": 38131
+    }
+  },
+  "passed": true,
+  "limitations": [
+    "No legal answer or outcome assessment is generated.",
+    "Semantic model does not reliably reject outside-scope inputs.",
+    "OCR artifacts and predicted role errors remain reviewable source limitations."
+  ]
+}

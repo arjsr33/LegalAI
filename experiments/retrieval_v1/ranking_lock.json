@@ -1,0 +1,8 @@
+{
+  "protocol": "Ranking fixed after development checks and before reading evaluation results. Developer-curated known-target checks, not an independent legal relevance benchmark.",
+  "sha256": {
+    "bharat_legal_ai/search.py": "22ad886d32634d0d522799f13b5300d82ccfd73f2dca9e48e5cd54d9c00d8939",
+    "data/evaluation/retrieval_queries.json": "d029b5de18ae618582bc06787b6b4a18d178694e06cc30195f11e8a06a758eaf",
+    "data/processed/corpus/manifest.json": "e4fb2e49d778e36f289f039a0f8e59e94a422e7f0c49c2891f3f9daec3b244ad"
+  }
+}

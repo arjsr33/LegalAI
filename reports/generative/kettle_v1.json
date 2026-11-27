@@ -1,0 +1,4135 @@
+{
+  "question": "I have a Pigeon water kettle with a six month warranty. It stopped working after five months, but I first took it to the manufacturer at six months and ten days. Do I have a possible claim? Compare relevant cases and explain the law, the differences, and what proof is missing.",
+  "category": "goods_warranty",
+  "seconds": 264.24967473599827,
+  "first_token_seconds": 128.3001080370159,
+  "answer": "Your scenario involves a consumer dispute regarding a Pigeon water kettle with a six-month warranty that failed after five months. You initially took the kettle to the manufacturer at six months and ten days, but the warranty period has technically expired.\n\n**Your Scenario**\nYou purchased a Pigeon water kettle with a six-month warranty. The appliance stopped working after five months. You took it to the manufacturer at six months and ten days. You are asking if you have a possible claim given that the warranty period has expired.\n\n**Relevant Provisions**\nThe primary statute governing consumer disputes in India is the **Consumer Protection Act, 2019** [S6]. Under Section 2(d), a \"consumer\" is defined as an individual who has purchased goods for personal, domestic, or other purposes. The Act establishes a clear limitation period for filing complaints. Section 70(1) states that a complaint must be filed within two years from the date the cause of action arises. However, Section 70(2) provides a mechanism for the National Commission to condone a delay if the consumer shows sufficient cause for not filing within the statutory period.\n\n**Comparable Decisions**\nThe provided evidence includes two judgments: *Indochem Electronic and Anr. vs. Addl. Collector of Customs* [S1, S3, S5] and *Laxmi Engineering Works vs. P.S.G. Industrial Institute* [S2, S4].\n*   **Indochem Case:** This case involved a dispute over warranty conditions. The Supreme Court held that if the State Commission or National Commission acts without jurisdiction, the appeal is dismissed. Crucially, the Court noted that even if the warranty period expired, the buyer retains a right to claim damages for breach of contract if the goods are accepted and the seller makes representations that the warranty should continue [S3].\n*   **Laxmi Case:** This case involved a machine purchased for commercial purposes. The court held that the appellant was not a \"consumer\" within the meaning of the Act because they purchased the machine for commercial purposes, not for self-employment. This distinction is vital for your scenario, as the Act's definition of \"consumer\" is not automatic; it depends on the purpose of the purchase [S4].\n\n**Differences and Missing Evidence**\nThere are significant differences between the provided evidence and your specific scenario:\n1.  **Purpose of Purchase:** Your scenario states the kettle was used for personal/domestic purposes (implied by \"water kettle\" and \"stopped working\"), whereas the Laxmi case involved a machine purchased for commercial purposes. If the kettle was used for commercial purposes, you may not qualify as a \"consumer\" under the Act, which would bar your claim entirely.\n2.  **Nature of Goods:** The Laxmi case involved a machine, while your scenario involves a \"water kettle.\" The distinction between \"goods\" and \"machines\" can affect the applicability of certain sections, though the core consumer protection principles remain similar.\n3.  **Missing Facts:** The evidence does not explicitly state whether the kettle was used for personal or commercial purposes. This is a critical missing fact. If the purchase was for commercial use, the \"consumer\" status in the Consumer Protection Act, 2019, might not apply, rendering the Act inapplicable.\n4.  **Statutory Limitation:** The evidence cites the Consumer Protection Act, 2019 [S6], which has a two-year limitation period for filing a complaint [S9]. Your scenario involves a claim made after the warranty expired. While the Act allows for condoning delay if there is sufficient cause, the evidence does not confirm whether you had sufficient cause to delay filing.\n5.  **Manufacturer Liability:** The evidence does not explicitly confirm that the manufacturer is the \"seller\" or \"supplier\" liable under the Act. While the manufacturer is often the seller, the Act requires the complaint to be against the seller or supplier. If the manufacturer is not considered the seller in your specific context, the claim might be barred.\n\n**Next Research Steps**\nTo determine if you have a possible claim, you must verify the following missing facts:\n1.  Confirm the specific purpose of the kettle's purchase (personal/domestic vs. commercial).\n2.  Verify if the manufacturer",
+  "events": [
+    {
+      "type": "sources",
+      "sources": [
+        {
+          "passage_id": "doc_214107072fe33011c140:p0009:s000001",
+          "document_id": "doc_214107072fe33011c140",
+          "text": "i\n\n    592                     SUPREME COURT REPORTS                    [2006] 2 S.C.R.\n\nA of conditions of warranty admittedly had taken place during the period of\n    warranty, no exception can be taken to the judgment and order passed by the\n    State Commission as also the National Commission.",
+          "page_number": 9,
+          "start": 24844,
+          "end": 25142,
+          "page_start": 87,
+          "page_end": 385,
+          "ordinal": 30,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3821070194244385,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 31171,
+            "court": "Supreme Court of India",
+            "date": "2006-02-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_214107072fe33011c140",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+            "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+            "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+            "topic_tags": [
+              "equipment defects",
+              "extended warranty"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+          },
+          "semantic_similarity": 0.3821070194244385,
+          "context_excerpt": "i\n\n    592                     SUPREME COURT REPORTS                    [2006] 2 S.C.R.\n\nA of conditions of warranty admittedly had taken place during the period of\n    warranty, no exception can be taken to the judgment and order passed by the\n    State Commission as also the National Commission.",
+          "purpose": "Semantically retrieved judgment passage; inspect its role and context",
+          "citation": "S1"
+        },
+        {
+          "passage_id": "doc_5ce7c0e7bdaca7a7c5f0:p0022:s000002",
+          "document_id": "doc_5ce7c0e7bdaca7a7c5f0",
+          "text": "So far as the present case is concerned, we must hold (in agreement\n          with the National Commission), having regard to the nature and character          C\n          of the machine and the material on record that it is not goods which the\n          appellant purchased for use by himself exclusively for the purpose of\n          earning his livelihood by means of self-employment, as explained\n          hereinabove.\n                                                                                            D\n.(                The appeal accordingly fails and is dismissed but without costs. If the\n     \u00b7,    appellant chooses to file a suit for the relief claimed in these proceedings,\n           he can do so according to law and in such a case he can claim the benefit\n           of Section 14 of the Limitation Act to exclude the period spent in prosecut-\n           ing the proceedings under the Consumer Protection Act, while computing           E\n          .the. period of limitation prescribed for such a suit.\n\n          T.N.A.                                                     Appeal dismissed.",
+          "page_number": 22,
+          "start": 67484,
+          "end": 68599,
+          "page_start": 835,
+          "page_end": 1950,
+          "ordinal": 76,
+          "region": "judgment",
+          "role": "RPC",
+          "predicted_role": "RPC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.34828507900238037,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 68600,
+            "court": "Supreme Court of India",
+            "date": "1995-04-04",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=1995/english/1995_3_174_195_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_5ce7c0e7bdaca7a7c5f0",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+            "page_count": 22,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "5ce7c0e7bdaca7a7c5f048153bdd7400132c1e813959b07fd0ef5302b68fb498",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_5ce7c0e7bdaca7a7c5f0.txt",
+            "text_sha256": "27f87bfb1005f2137010303aa411ab87e78cd73d79ae4fefb0e476a08e86ec7f",
+            "title": "LAXMI ENGINEERING WORKS versus P.S.G. INDUSTRIAL INSTITUTE",
+            "topic_tags": [
+              "industrial machinery",
+              "commercial purpose and self employment"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_5ce7c0e7bdaca7a7c5f0/pdf"
+          },
+          "semantic_similarity": 0.34828507900238037,
+          "context_excerpt": "So far as the present case is concerned, we must hold (in agreement\n          with the National Commission), having regard to the nature and character          C\n          of the machine and the material on record that it is not goods which the\n          appellant purchased for use by himself exclusively for the purpose of\n          earning his livelihood by means of self-employment, as explained\n          hereinabove.\n                                                                                            D\n.(                The appeal accordingly fails and is dismissed but without costs. If the\n     \u00b7,    appellant chooses to file a suit for the relief claimed in these proceedings,\n           he can do so according to law and in such a case he can claim the benefit\n           of Section 14 of the Limitation Act to exclude the period spent in prosecut-\n           ing the proceedings under the Consumer Protection Act, while computing           E\n          .the. period of limitation prescribed for such a suit.\n\n          T.N.A.     ",
+          "purpose": "Semantically retrieved judgment passage; inspect its role and context",
+          "citation": "S2"
+        },
+        {
+          "passage_id": "doc_214107072fe33011c140:p0009:s000003",
+          "document_id": "doc_214107072fe33011c140",
+          "text": "it is too late for it\n    now to contend that in view of the fact that the period of contract or warranty\n    expired, it had no liability therefor.\n\n          By reason of its own conduct. the Appellant made representation to the\nE   Respondent that despite expiry of period of warranty, maintenance of the\n    system to the Respondent's satisfaction was its contractual obligation. The\n    contract in view of such representation on the part of the Respondent does\n    not come to an end. The contract, if looked in the light of the surrounding\n    circumstances evidently pointed to the intention of the parties and as gathered\n    from the contract itself that the representation of the Appellant should have\nF   been treated as warranty for an expended period. Even in a case where the\n    goods are accepted, it is well known, the buyer will have a remedy for\n    damages for the breach of it.\n\n          Section 12 of the Sale of Goods Act, reads as under:",
+          "page_number": 9,
+          "start": 26327,
+          "end": 27290,
+          "page_start": 1570,
+          "page_end": 2533,
+          "ordinal": 32,
+          "region": "judgment",
+          "role": "ANALYSIS",
+          "predicted_role": "ANALYSIS",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3666682541370392,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 31171,
+            "court": "Supreme Court of India",
+            "date": "2006-02-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_214107072fe33011c140",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+            "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+            "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+            "topic_tags": [
+              "equipment defects",
+              "extended warranty"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+          },
+          "semantic_similarity": 0.3666682541370392,
+          "context_excerpt": "it is too late for it\n    now to contend that in view of the fact that the period of contract or warranty\n    expired, it had no liability therefor.\n\n          By reason of its own conduct. the Appellant made representation to the\nE   Respondent that despite expiry of period of warranty, maintenance of the\n    system to the Respondent's satisfaction was its contractual obligation. The\n    contract in view of such representation on the part of the Respondent does\n    not come to an end. The contract, if looked in the light of the surrounding\n    circumstances evidently pointed to the intention of the parties and as gathered\n    from the contract itself that the representation of the Appellant should have\nF   been treated as warranty for an expended period. Even in a case where the\n    goods are accepted, it is well known, the buyer will have a remedy for\n    damages for the breach of it.\n\n          Section 12 of the Sale of Goods Act, reads as under:",
+          "purpose": "Additional retrieved passage from this case; compare its facts and reasoning",
+          "citation": "S3"
+        },
+        {
+          "passage_id": "doc_5ce7c0e7bdaca7a7c5f0:p0006:s000003",
+          "document_id": "doc_5ce7c0e7bdaca7a7c5f0",
+          "text": "\u00b7 Soon aftc~ it was installed and operated, several defects came to light which D\n          the appellant brought to the notice of the respondent. A good aniount of\n          correspondence. took place between the parties and though the respondent\n          sent some person5 to rectify the defects, the machine could not be put in\n          proper order. The appellaI!.t states that he was suffering serious financial\n          loss on aci:ount of the defective functioning of the machine and accordingly \u00b7\n          he lodged a cOn:iplaint (No. U6of1992) before the Mabarashtra Consumer ' E\n          Disputes Redressal eommissiori claiming an amount of Rs. 4,00,000 on \u00b7\n          several counts from the respondent. The respondent appeared before the \u00b7\n          State Commission and denied the appellaJit\u2022s claim: Inter alia, it raised an\n'-... objection that since the appellant has purchased the machine for commer\u00b7\n      ',cial plirposes he is not a consumer within the meaning of the said expres- F.\n          sio.1 as defined in Section 2(d) of the Act.",
+          "page_number": 6,
+          "start": 15370,
+          "end": 16433,
+          "page_start": 1651,
+          "page_end": 2714,
+          "ordinal": 17,
+          "region": "judgment",
+          "role": "FAC",
+          "predicted_role": "FAC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.3147393465042114,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 68600,
+            "court": "Supreme Court of India",
+            "date": "1995-04-04",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=1995/english/1995_3_174_195_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_5ce7c0e7bdaca7a7c5f0",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+            "page_count": 22,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "5ce7c0e7bdaca7a7c5f048153bdd7400132c1e813959b07fd0ef5302b68fb498",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_5ce7c0e7bdaca7a7c5f0.txt",
+            "text_sha256": "27f87bfb1005f2137010303aa411ab87e78cd73d79ae4fefb0e476a08e86ec7f",
+            "title": "LAXMI ENGINEERING WORKS versus P.S.G. INDUSTRIAL INSTITUTE",
+            "topic_tags": [
+              "industrial machinery",
+              "commercial purpose and self employment"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_5ce7c0e7bdaca7a7c5f0/pdf"
+          },
+          "semantic_similarity": 0.3147393465042114,
+          "context_excerpt": "\u00b7 Soon aftc~ it was installed and operated, several defects came to light which D\n          the appellant brought to the notice of the respondent. A good aniount of\n          correspondence. took place between the parties and though the respondent\n          sent some person5 to rectify the defects, the machine could not be put in\n          proper order. The appellaI!.t states that he was suffering serious financial\n          loss on aci:ount of the defective functioning of the machine and accordingly \u00b7\n          he lodged a cOn:iplaint (No. U6of1992) before the Mabarashtra Consumer ' E\n          Disputes Redressal eommissiori claiming an amount of Rs. 4,00,000 on \u00b7\n          several counts from the respondent. The respondent appeared before the \u00b7\n          State Commission and denied the appellaJit\u2022s claim: Inter alia, it raised an\n'-... objection that since the appellant has purchased the machine for commer\u00b7\n      ',cial plirposes he is not a consumer within the meaning of the said expres- F.\n          sio.1 as defined in Section 2(d",
+          "purpose": "Additional retrieved passage from this case; compare its facts and reasoning",
+          "citation": "S4"
+        },
+        {
+          "passage_id": "doc_214107072fe33011c140:p0011:s000001",
+          "document_id": "doc_214107072fe33011c140",
+          "text": "594                      SUPREME COURT REPORTS                   [2006] 2 S.C.R.\n\nA that the State Commission and National Commission cannot be said to have\n   acted without jurisdiction, we are of the opinion that no case has been made\n   out for interference with the impugned judgment. The appeal is accordingly\n   dismissed.\n\n            However, in the facts and circumstances. of the case, there shall be no\nB order as to costs.\n   S.K.S.                                                       Appeal dismissed.\n\n\n\n\n                                                                                      .",
+          "page_number": 11,
+          "start": 30562,
+          "end": 31170,
+          "page_start": 3,
+          "page_end": 611,
+          "ordinal": 37,
+          "region": "judgment",
+          "role": "RPC",
+          "predicted_role": "RPC",
+          "corrected_role": null,
+          "prediction_model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+          "score": 0.0,
+          "document": {
+            "category": "goods_warranty",
+            "char_count": 31171,
+            "court": "Supreme Court of India",
+            "date": "2006-02-24",
+            "document_as_of": null,
+            "download_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2006/english/2006_2_584_594_EN.pdf",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_214107072fe33011c140",
+            "kind": "judgment",
+            "local_pdf": "data/raw/consumer_cases/goods_warranty/2006-02-24_indochem_electronic_and_anr_versus_addl_collector_of_customs_a_p.pdf",
+            "page_count": 11,
+            "quality_flags": [
+              "historical_ocr_may_contain_errors",
+              "running_headers_and_footnotes_retained"
+            ],
+            "sha256": "214107072fe33011c1403a841f44ce0a2eaecbcf905b1aeabaf643c473e77653",
+            "source_manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+            "source_url": "https://scr.sci.gov.in/",
+            "terms": {
+              "dataset": "Indian Supreme Court Judgments (Dattam Labs / Vanga AWS Open Data)",
+              "dataset_license": "CC-BY-4.0",
+              "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "dataset_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+              "source_type": "openly_licensed_dataset_pdf",
+              "terms_status": "Dataset provider declares CC-BY-4.0 in the AWS Open Data registry. Public unsigned object download; preserve attribution. Court text originates from official Supreme Court Reports portal."
+            },
+            "text_path": "data/processed/corpus/text/doc_214107072fe33011c140.txt",
+            "text_sha256": "c6c09a897e6f6eee6812022845a18b0f8f275dec410a3ed06133d445a156772c",
+            "title": "INDOCHEM ELECTRONIC AND ANR. versus ADDL. COLLECTOR OF CUSTOMS, A.P.",
+            "topic_tags": [
+              "equipment defects",
+              "extended warranty"
+            ],
+            "version_note": "Selected judgment snapshot; later treatment and current-law applicability require review.",
+            "pdf_url": "/api/documents/doc_214107072fe33011c140/pdf"
+          },
+          "context_excerpt": "594                      SUPREME COURT REPORTS                   [2006] 2 S.C.R.\n\nA that the State Commission and National Commission cannot be said to have\n   acted without jurisdiction, we are of the opinion that no case has been made\n   out for interference with the impugned judgment. The appeal is accordingly\n   dismissed.\n\n            However, in the facts and circumstances. of the case, there shall be no\nB order as to costs.\n   S.K.S.                                                       Appeal dismissed.\n\n\n\n\n                                                                                      .",
+          "purpose": "Predicted final-order passage; role prediction can be wrong",
+          "citation": "S5"
+        },
+        {
+          "passage_id": "doc_07b12658d5927324b472:p0022:s000002",
+          "document_id": "doc_07b12658d5927324b472",
+          "text": "(2) Where the complaint relates to any goods, the District Commission shall,\u2014\n         (a) refer a copy of the admitted complaint, within twenty-one days from the date of its admission\n    to the opposite party mentioned in the complaint directing him to give his version of the case within a\n    period of thirty days or such extended period not exceeding fifteen days as may be granted by it;\n        (b) if the opposite party on receipt of a complaint referred to him under clause (a) denies or\n    disputes the allegations contained in the complaint, or omits or fails to take any action to represent his\n    case within the time given by the District Commission, proceed to settle the consumer dispute in the\n    manner specified in clauses (c) to (g);\n        (c) if the complaint alleges a defect in the goods which cannot be determined without proper\n    analysis or test of the goods, obtain a sample of the goods from the complainant, seal it and\n    authenticate it in the manner as may be prescribed and refer the sample so sealed to the appropriate\n                                                                     e\n    laboratory along with a direction that such laboratory to make",
+          "page_number": 22,
+          "start": 73290,
+          "end": 74489,
+          "page_start": 513,
+          "page_end": 1712,
+          "ordinal": 83,
+          "region": "statute",
+          "role": null,
+          "predicted_role": null,
+          "corrected_role": null,
+          "prediction_model_sha256": null,
+          "score": 0.3550577163696289,
+          "document": {
+            "category": "statute",
+            "char_count": 158746,
+            "court": null,
+            "date": "2019-08-09",
+            "document_as_of": "2026-09-01",
+            "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_07b12658d5927324b472",
+            "kind": "statute",
+            "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+            "page_count": 42,
+            "quality_flags": [],
+            "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+            "source_manifest": "data/raw/statutes/manifest.json",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "terms": {
+              "availability": "Public official reference PDF; no credentials or term acceptance used",
+              "document_specific_open_license": null,
+              "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+            },
+            "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+            "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+            "title": "The Consumer Protection Act, 2019",
+            "topic_tags": [],
+            "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+            "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+          },
+          "semantic_similarity": 0.3550577163696289,
+          "context_excerpt": "(2) Where the complaint relates to any goods, the District Commission shall,\u2014\n         (a) refer a copy of the admitted complaint, within twenty-one days from the date of its admission\n    to the opposite party mentioned in the complaint directing him to give his version of the case within a\n    period of thirty days or such extended period not exceeding fifteen days as may be granted by it;\n        (b) if the opposite party on receipt of a complaint referred to him under clause (a) denies or\n    disputes the allegations contained in the complaint, or omits or fails to take any action to represent his\n    case within the time given by the District Commission, proceed to settle the consumer dispute in the\n    manner specified in clauses (c) to (g);\n        (c) if the complaint alleges a defect in the goods which cannot be determined without proper\n    analysis or test of the goods, obtain a sample of the goods from the complainant, seal it and\n    authenticate it in the manner as may be prescribed and refer the sample so sealed to the ",
+          "purpose": "Dated statutory reference; current applicability not independently verified",
+          "citation": "S6"
+        },
+        {
+          "passage_id": "doc_07b12658d5927324b472:p0012:s000003",
+          "document_id": "doc_07b12658d5927324b472",
+          "text": "(e) represents that the seller or the supplier has a sponsorship or approval or affiliation\n        which such seller or supplier does not have;\n             (f) makes a false or misleading representation concerning the need for, or the usefulness\n        of, any goods or services;\n             (g) gives to the public any warranty or guarantee of the performance, efficacy or length of\n        life of a product or of any goods that is not based on an adequate or proper test thereof:\n             Provided that where a defence is raised to the effect that such warranty or guarantee is\n        based on adequate or proper test, the burden of proof of such defence shall lie on the person\n        raising such defence;\n            (h) makes to the public a representation in a form that purports to be\u2014\n                (A) a warranty or guarantee of a product or of any goods or services; or\n                (B) a promise to replace, maintain or repair an article or any part thereof or to repeat\n            or continue a service until it has achieved a specified result, if such purported warranty or\n            guarantee or promise is materially misleading or if there is no reasonable prospect",
+          "page_number": 12,
+          "start": 33921,
+          "end": 35121,
+          "page_start": 2407,
+          "page_end": 3607,
+          "ordinal": 39,
+          "region": "statute",
+          "role": null,
+          "predicted_role": null,
+          "corrected_role": null,
+          "prediction_model_sha256": null,
+          "score": 0.3385850787162781,
+          "document": {
+            "category": "statute",
+            "char_count": 158746,
+            "court": null,
+            "date": "2019-08-09",
+            "document_as_of": "2026-09-01",
+            "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_07b12658d5927324b472",
+            "kind": "statute",
+            "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+            "page_count": 42,
+            "quality_flags": [],
+            "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+            "source_manifest": "data/raw/statutes/manifest.json",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "terms": {
+              "availability": "Public official reference PDF; no credentials or term acceptance used",
+              "document_specific_open_license": null,
+              "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+            },
+            "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+            "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+            "title": "The Consumer Protection Act, 2019",
+            "topic_tags": [],
+            "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+            "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+          },
+          "semantic_similarity": 0.3385850787162781,
+          "context_excerpt": "(e) represents that the seller or the supplier has a sponsorship or approval or affiliation\n        which such seller or supplier does not have;\n             (f) makes a false or misleading representation concerning the need for, or the usefulness\n        of, any goods or services;\n             (g) gives to the public any warranty or guarantee of the performance, efficacy or length of\n        life of a product or of any goods that is not based on an adequate or proper test thereof:\n             Provided that where a defence is raised to the effect that such warranty or guarantee is\n        based on adequate or proper test, the burden of proof of such defence shall lie on the person\n        raising such defence;\n            (h) makes to the public a representation in a form that purports to be\u2014\n                (A) a warranty or guarantee of a product or of any goods or services; or\n                (B) a promise to replace, maintain or repair an article or any part thereof or to repeat\n            or continue a service until it has achi",
+          "purpose": "Dated statutory reference; current applicability not independently verified",
+          "citation": "S7"
+        },
+        {
+          "passage_id": "doc_07b12658d5927324b472:p0024:s000002",
+          "document_id": "doc_07b12658d5927324b472",
+          "text": "Findings of District Commission.\u2014(1) Where the District Commission is satisfied that the\ngoods complained against suffer from any of the defects specified in the complaint or that any of the\nallegations contained in the complaint about the services or any unfair trade practices, or claims for\ncompensation under product liability are proved, it shall issue an order to the opposite party directing him\nto do one or more of the following, namely:\u2014\n        (a) to remove the defect pointed out by the appropriate laboratory from the goods in question;\n        (b) to replace the goods with new goods of similar description which shall be free from any\n    defect;\n       (c) to return to the complainant the price, or, as the case may be, the charges paid by the\n    complainant along with such interest on such price or charges as may be decided;\n                                                                     e\n        (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or\n                                                               od\n    injury suffered by the consumer due to the negligence of the opposite party:",
+          "page_number": 24,
+          "start": 82198,
+          "end": 83365,
+          "page_start": 619,
+          "page_end": 1786,
+          "ordinal": 93,
+          "region": "statute",
+          "role": null,
+          "predicted_role": null,
+          "corrected_role": null,
+          "prediction_model_sha256": null,
+          "score": 0.0,
+          "document": {
+            "category": "statute",
+            "char_count": 158746,
+            "court": null,
+            "date": "2019-08-09",
+            "document_as_of": "2026-09-01",
+            "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_07b12658d5927324b472",
+            "kind": "statute",
+            "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+            "page_count": 42,
+            "quality_flags": [],
+            "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+            "source_manifest": "data/raw/statutes/manifest.json",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "terms": {
+              "availability": "Public official reference PDF; no credentials or term acceptance used",
+              "document_specific_open_license": null,
+              "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+            },
+            "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+            "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+            "title": "The Consumer Protection Act, 2019",
+            "topic_tags": [],
+            "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+            "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+          },
+          "context_excerpt": "Findings of District Commission.\u2014(1) Where the District Commission is satisfied that the\ngoods complained against suffer from any of the defects specified in the complaint or that any of the\nallegations contained in the complaint about the services or any unfair trade practices, or claims for\ncompensation under product liability are proved, it shall issue an order to the opposite party directing him\nto do one or more of the following, namely:\u2014\n        (a) to remove the defect pointed out by the appropriate laboratory from the goods in question;\n        (b) to replace the goods with new goods of similar description which shall be free from any\n    defect;\n       (c) to return to the complainant the price, or, as the case may be, the charges paid by the\n    complainant along with such interest on such price or charges as may be decided;\n                                                                     e\n        (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or\n                             ",
+          "purpose": "General complaint limitation/remedies in the dated Act; not a contractual warranty extension",
+          "citation": "S8"
+        },
+        {
+          "passage_id": "doc_07b12658d5927324b472:p0030:s000006",
+          "document_id": "doc_07b12658d5927324b472",
+          "text": "Limitation period.\u2014(1) The District Commission, the State Commission or the National\nCommission shall not admit a complaint unless it is filed within two years from the date on which the\ncause of action has arisen.\n    (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the\nperiod specified in sub-section (1), if the complainant satisfies the District Commission, the State\nCommission or the National Commission, as the case may be, that he had sufficient cause for not filing\nthe complaint within such period:\n    Provided that no such complaint shall be entertained unless the District Commission or the State\nCommission or the National Commission, as the case may be, records its reasons for condoning such\ndelay.\n    70. Administrative control.\u2014(1) The National Commission shall have the authority to lay down\nsuch adequate standards in consultation with the Central Government from time to time, for better\n\n                                                    30",
+          "page_number": 30,
+          "start": 110771,
+          "end": 111784,
+          "page_start": 3715,
+          "page_end": 4728,
+          "ordinal": 127,
+          "region": "statute",
+          "role": null,
+          "predicted_role": null,
+          "corrected_role": null,
+          "prediction_model_sha256": null,
+          "score": 0.0,
+          "document": {
+            "category": "statute",
+            "char_count": 158746,
+            "court": null,
+            "date": "2019-08-09",
+            "document_as_of": "2026-09-01",
+            "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "extraction_status": "extracted",
+            "historical_reference": false,
+            "id": "doc_07b12658d5927324b472",
+            "kind": "statute",
+            "local_pdf": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+            "page_count": 42,
+            "quality_flags": [],
+            "sha256": "07b12658d5927324b472c3f20034b204950471c362b2cd0453427b174f17da7a",
+            "source_manifest": "data/raw/statutes/manifest.json",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+            "terms": {
+              "availability": "Public official reference PDF; no credentials or term acceptance used",
+              "document_specific_open_license": null,
+              "note": "No document-specific open licence asserted. Public access alone does not establish unrestricted reuse. The as-of date is the date printed in this file, not a guarantee of subsequent amendment coverage."
+            },
+            "text_path": "data/processed/corpus/text/doc_07b12658d5927324b472.txt",
+            "text_sha256": "ec7f000082c9333c4bb7ef4dff2ff16d332c1d14306ad27dfe00a65ca1c2cf7a",
+            "title": "The Consumer Protection Act, 2019",
+            "topic_tags": [],
+            "version_note": "Printed as of 2026-09-01; subsequent changes are not verified. The printed as-of date is 2026-09-01. This download is not a guarantee of subsequent amendment, commencement, or state-rule coverage.",
+            "pdf_url": "/api/documents/doc_07b12658d5927324b472/pdf"
+          },
+          "context_excerpt": "Limitation period.\u2014(1) The District Commission, the State Commission or the National\nCommission shall not admit a complaint unless it is filed within two years from the date on which the\ncause of action has arisen.\n    (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the\nperiod specified in sub-section (1), if the complainant satisfies the District Commission, the State\nCommission or the National Commission, as the case may be, that he had sufficient cause for not filing\nthe complaint within such period:\n    Provided that no such complaint shall be entertained unless the District Commission or the State\nCommission or the National Commission, as the case may be, records its reasons for condoning such\ndelay.\n    70. Administrative control.\u2014(1) The National Commission shall have the authority to lay down\nsuch adequate standards in consultation with the Central Government from time to time, for better\n\n                                                    30",
+          "purpose": "General complaint limitation/remedies in the dated Act; not a contractual warranty extension",
+          "citation": "S9"
+        }
+      ],
+      "notice": "AI-generated research draft. Check the cited text; citation identifiers do not prove legal correctness."
+    },
+    {
+      "type": "token",
+      "text": "Your"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": " involves"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " consumer"
+    },
+    {
+      "type": "token",
+      "text": " dispute"
+    },
+    {
+      "type": "token",
+      "text": " regarding"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " P"
+    },
+    {
+      "type": "token",
+      "text": "ige"
+    },
+    {
+      "type": "token",
+      "text": "on"
+    },
+    {
+      "type": "token",
+      "text": " water"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " with"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " six"
+    },
+    {
+      "type": "token",
+      "text": "-month"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " failed"
+    },
+    {
+      "type": "token",
+      "text": " after"
+    },
+    {
+      "type": "token",
+      "text": " five"
+    },
+    {
+      "type": "token",
+      "text": " months"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " You"
+    },
+    {
+      "type": "token",
+      "text": " initially"
+    },
+    {
+      "type": "token",
+      "text": " took"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " at"
+    },
+    {
+      "type": "token",
+      "text": " six"
+    },
+    {
+      "type": "token",
+      "text": " months"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " ten"
+    },
+    {
+      "type": "token",
+      "text": " days"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " but"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": " has"
+    },
+    {
+      "type": "token",
+      "text": " technically"
+    },
+    {
+      "type": "token",
+      "text": " expired"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n\n"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "Your"
+    },
+    {
+      "type": "token",
+      "text": " Scenario"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "You"
+    },
+    {
+      "type": "token",
+      "text": " purchased"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " P"
+    },
+    {
+      "type": "token",
+      "text": "ige"
+    },
+    {
+      "type": "token",
+      "text": "on"
+    },
+    {
+      "type": "token",
+      "text": " water"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " with"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " six"
+    },
+    {
+      "type": "token",
+      "text": "-month"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " appliance"
+    },
+    {
+      "type": "token",
+      "text": " stopped"
+    },
+    {
+      "type": "token",
+      "text": " working"
+    },
+    {
+      "type": "token",
+      "text": " after"
+    },
+    {
+      "type": "token",
+      "text": " five"
+    },
+    {
+      "type": "token",
+      "text": " months"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " You"
+    },
+    {
+      "type": "token",
+      "text": " took"
+    },
+    {
+      "type": "token",
+      "text": " it"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " at"
+    },
+    {
+      "type": "token",
+      "text": " six"
+    },
+    {
+      "type": "token",
+      "text": " months"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " ten"
+    },
+    {
+      "type": "token",
+      "text": " days"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " You"
+    },
+    {
+      "type": "token",
+      "text": " are"
+    },
+    {
+      "type": "token",
+      "text": " asking"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " you"
+    },
+    {
+      "type": "token",
+      "text": " have"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " possible"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": " given"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": " has"
+    },
+    {
+      "type": "token",
+      "text": " expired"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n\n"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "Re"
+    },
+    {
+      "type": "token",
+      "text": "levant"
+    },
+    {
+      "type": "token",
+      "text": " Pro"
+    },
+    {
+      "type": "token",
+      "text": "visions"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "The"
+    },
+    {
+      "type": "token",
+      "text": " primary"
+    },
+    {
+      "type": "token",
+      "text": " statute"
+    },
+    {
+      "type": "token",
+      "text": " governing"
+    },
+    {
+      "type": "token",
+      "text": " consumer"
+    },
+    {
+      "type": "token",
+      "text": " disputes"
+    },
+    {
+      "type": "token",
+      "text": " in"
+    },
+    {
+      "type": "token",
+      "text": " India"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Consumer"
+    },
+    {
+      "type": "token",
+      "text": " Protection"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "0"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": "9"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "6"
+    },
+    {
+      "type": "token",
+      "text": "]."
+    },
+    {
+      "type": "token",
+      "text": " Under"
+    },
+    {
+      "type": "token",
+      "text": " Section"
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "(d"
+    },
+    {
+      "type": "token",
+      "text": "),"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "consumer"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " defined"
+    },
+    {
+      "type": "token",
+      "text": " as"
+    },
+    {
+      "type": "token",
+      "text": " an"
+    },
+    {
+      "type": "token",
+      "text": " individual"
+    },
+    {
+      "type": "token",
+      "text": " who"
+    },
+    {
+      "type": "token",
+      "text": " has"
+    },
+    {
+      "type": "token",
+      "text": " purchased"
+    },
+    {
+      "type": "token",
+      "text": " goods"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " personal"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " domestic"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " or"
+    },
+    {
+      "type": "token",
+      "text": " other"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": " establishes"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " clear"
+    },
+    {
+      "type": "token",
+      "text": " limitation"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " filing"
+    },
+    {
+      "type": "token",
+      "text": " complaints"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " Section"
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "7"
+    },
+    {
+      "type": "token",
+      "text": "0"
+    },
+    {
+      "type": "token",
+      "text": "("
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": ")"
+    },
+    {
+      "type": "token",
+      "text": " states"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " complaint"
+    },
+    {
+      "type": "token",
+      "text": " must"
+    },
+    {
+      "type": "token",
+      "text": " be"
+    },
+    {
+      "type": "token",
+      "text": " filed"
+    },
+    {
+      "type": "token",
+      "text": " within"
+    },
+    {
+      "type": "token",
+      "text": " two"
+    },
+    {
+      "type": "token",
+      "text": " years"
+    },
+    {
+      "type": "token",
+      "text": " from"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " date"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " cause"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " action"
+    },
+    {
+      "type": "token",
+      "text": " arises"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " However"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " Section"
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "7"
+    },
+    {
+      "type": "token",
+      "text": "0"
+    },
+    {
+      "type": "token",
+      "text": "("
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": ")"
+    },
+    {
+      "type": "token",
+      "text": " provides"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " mechanism"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " National"
+    },
+    {
+      "type": "token",
+      "text": " Commission"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " cond"
+    },
+    {
+      "type": "token",
+      "text": "one"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " delay"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " consumer"
+    },
+    {
+      "type": "token",
+      "text": " shows"
+    },
+    {
+      "type": "token",
+      "text": " sufficient"
+    },
+    {
+      "type": "token",
+      "text": " cause"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " filing"
+    },
+    {
+      "type": "token",
+      "text": " within"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " statutory"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n\n"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "Comparable"
+    },
+    {
+      "type": "token",
+      "text": " Dec"
+    },
+    {
+      "type": "token",
+      "text": "isions"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "The"
+    },
+    {
+      "type": "token",
+      "text": " provided"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " includes"
+    },
+    {
+      "type": "token",
+      "text": " two"
+    },
+    {
+      "type": "token",
+      "text": " judgments"
+    },
+    {
+      "type": "token",
+      "text": ":"
+    },
+    {
+      "type": "token",
+      "text": " *"
+    },
+    {
+      "type": "token",
+      "text": "Ind"
+    },
+    {
+      "type": "token",
+      "text": "och"
+    },
+    {
+      "type": "token",
+      "text": "em"
+    },
+    {
+      "type": "token",
+      "text": " Electronic"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " An"
+    },
+    {
+      "type": "token",
+      "text": "r"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " vs"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " Add"
+    },
+    {
+      "type": "token",
+      "text": "l"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " Collector"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " Customs"
+    },
+    {
+      "type": "token",
+      "text": "*"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " S"
+    },
+    {
+      "type": "token",
+      "text": "3"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " S"
+    },
+    {
+      "type": "token",
+      "text": "5"
+    },
+    {
+      "type": "token",
+      "text": "]"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " *"
+    },
+    {
+      "type": "token",
+      "text": "L"
+    },
+    {
+      "type": "token",
+      "text": "ax"
+    },
+    {
+      "type": "token",
+      "text": "mi"
+    },
+    {
+      "type": "token",
+      "text": " Engineering"
+    },
+    {
+      "type": "token",
+      "text": " Works"
+    },
+    {
+      "type": "token",
+      "text": " vs"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " P"
+    },
+    {
+      "type": "token",
+      "text": ".S"
+    },
+    {
+      "type": "token",
+      "text": ".G"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " Industrial"
+    },
+    {
+      "type": "token",
+      "text": " Institute"
+    },
+    {
+      "type": "token",
+      "text": "*"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " S"
+    },
+    {
+      "type": "token",
+      "text": "4"
+    },
+    {
+      "type": "token",
+      "text": "]."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "*"
+    },
+    {
+      "type": "token",
+      "text": "  "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Ind"
+    },
+    {
+      "type": "token",
+      "text": "och"
+    },
+    {
+      "type": "token",
+      "text": "em"
+    },
+    {
+      "type": "token",
+      "text": " Case"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " This"
+    },
+    {
+      "type": "token",
+      "text": " case"
+    },
+    {
+      "type": "token",
+      "text": " involved"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " dispute"
+    },
+    {
+      "type": "token",
+      "text": " over"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " conditions"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " Supreme"
+    },
+    {
+      "type": "token",
+      "text": " Court"
+    },
+    {
+      "type": "token",
+      "text": " held"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " State"
+    },
+    {
+      "type": "token",
+      "text": " Commission"
+    },
+    {
+      "type": "token",
+      "text": " or"
+    },
+    {
+      "type": "token",
+      "text": " National"
+    },
+    {
+      "type": "token",
+      "text": " Commission"
+    },
+    {
+      "type": "token",
+      "text": " acts"
+    },
+    {
+      "type": "token",
+      "text": " without"
+    },
+    {
+      "type": "token",
+      "text": " jurisdiction"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " appeal"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " dismissed"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " Cruc"
+    },
+    {
+      "type": "token",
+      "text": "ially"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Court"
+    },
+    {
+      "type": "token",
+      "text": " noted"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " even"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": " expired"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " buyer"
+    },
+    {
+      "type": "token",
+      "text": " retains"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " right"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": " damages"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " breach"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " contract"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " goods"
+    },
+    {
+      "type": "token",
+      "text": " are"
+    },
+    {
+      "type": "token",
+      "text": " accepted"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " seller"
+    },
+    {
+      "type": "token",
+      "text": " makes"
+    },
+    {
+      "type": "token",
+      "text": " representations"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " should"
+    },
+    {
+      "type": "token",
+      "text": " continue"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "3"
+    },
+    {
+      "type": "token",
+      "text": "]."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "*"
+    },
+    {
+      "type": "token",
+      "text": "  "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "L"
+    },
+    {
+      "type": "token",
+      "text": "ax"
+    },
+    {
+      "type": "token",
+      "text": "mi"
+    },
+    {
+      "type": "token",
+      "text": " Case"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " This"
+    },
+    {
+      "type": "token",
+      "text": " case"
+    },
+    {
+      "type": "token",
+      "text": " involved"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " machine"
+    },
+    {
+      "type": "token",
+      "text": " purchased"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " court"
+    },
+    {
+      "type": "token",
+      "text": " held"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " appellant"
+    },
+    {
+      "type": "token",
+      "text": " was"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "consumer"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " within"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " meaning"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": " because"
+    },
+    {
+      "type": "token",
+      "text": " they"
+    },
+    {
+      "type": "token",
+      "text": " purchased"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " machine"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " self"
+    },
+    {
+      "type": "token",
+      "text": "-"
+    },
+    {
+      "type": "token",
+      "text": "employment"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " This"
+    },
+    {
+      "type": "token",
+      "text": " distinction"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " vital"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " your"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " as"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": "'s"
+    },
+    {
+      "type": "token",
+      "text": " definition"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "consumer"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " automatic"
+    },
+    {
+      "type": "token",
+      "text": ";"
+    },
+    {
+      "type": "token",
+      "text": " it"
+    },
+    {
+      "type": "token",
+      "text": " depends"
+    },
+    {
+      "type": "token",
+      "text": " on"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " purpose"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " purchase"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "4"
+    },
+    {
+      "type": "token",
+      "text": "]."
+    },
+    {
+      "type": "token",
+      "text": "\n\n"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "D"
+    },
+    {
+      "type": "token",
+      "text": "ifferences"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " Missing"
+    },
+    {
+      "type": "token",
+      "text": " Evidence"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "There"
+    },
+    {
+      "type": "token",
+      "text": " are"
+    },
+    {
+      "type": "token",
+      "text": " significant"
+    },
+    {
+      "type": "token",
+      "text": " differences"
+    },
+    {
+      "type": "token",
+      "text": " between"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " provided"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " your"
+    },
+    {
+      "type": "token",
+      "text": " specific"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": ":"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Purpose"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " Purchase"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " Your"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": " states"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " was"
+    },
+    {
+      "type": "token",
+      "text": " used"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " personal"
+    },
+    {
+      "type": "token",
+      "text": "/dom"
+    },
+    {
+      "type": "token",
+      "text": "estic"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": " ("
+    },
+    {
+      "type": "token",
+      "text": "im"
+    },
+    {
+      "type": "token",
+      "text": "plied"
+    },
+    {
+      "type": "token",
+      "text": " by"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "water"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "stopped"
+    },
+    {
+      "type": "token",
+      "text": " working"
+    },
+    {
+      "type": "token",
+      "text": "\"),"
+    },
+    {
+      "type": "token",
+      "text": " whereas"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " L"
+    },
+    {
+      "type": "token",
+      "text": "ax"
+    },
+    {
+      "type": "token",
+      "text": "mi"
+    },
+    {
+      "type": "token",
+      "text": " case"
+    },
+    {
+      "type": "token",
+      "text": " involved"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " machine"
+    },
+    {
+      "type": "token",
+      "text": " purchased"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " If"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " was"
+    },
+    {
+      "type": "token",
+      "text": " used"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " you"
+    },
+    {
+      "type": "token",
+      "text": " may"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " qualify"
+    },
+    {
+      "type": "token",
+      "text": " as"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "consumer"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " under"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " which"
+    },
+    {
+      "type": "token",
+      "text": " would"
+    },
+    {
+      "type": "token",
+      "text": " bar"
+    },
+    {
+      "type": "token",
+      "text": " your"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": " entirely"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Nature"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " Goods"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " L"
+    },
+    {
+      "type": "token",
+      "text": "ax"
+    },
+    {
+      "type": "token",
+      "text": "mi"
+    },
+    {
+      "type": "token",
+      "text": " case"
+    },
+    {
+      "type": "token",
+      "text": " involved"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " machine"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " while"
+    },
+    {
+      "type": "token",
+      "text": " your"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": " involves"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "water"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": ".\""
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " distinction"
+    },
+    {
+      "type": "token",
+      "text": " between"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "goods"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " and"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "mach"
+    },
+    {
+      "type": "token",
+      "text": "ines"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " can"
+    },
+    {
+      "type": "token",
+      "text": " affect"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " applic"
+    },
+    {
+      "type": "token",
+      "text": "ability"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " certain"
+    },
+    {
+      "type": "token",
+      "text": " sections"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " though"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " core"
+    },
+    {
+      "type": "token",
+      "text": " consumer"
+    },
+    {
+      "type": "token",
+      "text": " protection"
+    },
+    {
+      "type": "token",
+      "text": " principles"
+    },
+    {
+      "type": "token",
+      "text": " remain"
+    },
+    {
+      "type": "token",
+      "text": " similar"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "3"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Missing"
+    },
+    {
+      "type": "token",
+      "text": " Facts"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " does"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " explicitly"
+    },
+    {
+      "type": "token",
+      "text": " state"
+    },
+    {
+      "type": "token",
+      "text": " whether"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": " was"
+    },
+    {
+      "type": "token",
+      "text": " used"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " personal"
+    },
+    {
+      "type": "token",
+      "text": " or"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " purposes"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " This"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " critical"
+    },
+    {
+      "type": "token",
+      "text": " missing"
+    },
+    {
+      "type": "token",
+      "text": " fact"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " If"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " purchase"
+    },
+    {
+      "type": "token",
+      "text": " was"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": " use"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "consumer"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " status"
+    },
+    {
+      "type": "token",
+      "text": " in"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Consumer"
+    },
+    {
+      "type": "token",
+      "text": " Protection"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "0"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": "9"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " might"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " apply"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " rendering"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": " in"
+    },
+    {
+      "type": "token",
+      "text": "app"
+    },
+    {
+      "type": "token",
+      "text": "licable"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "4"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Stat"
+    },
+    {
+      "type": "token",
+      "text": "utory"
+    },
+    {
+      "type": "token",
+      "text": " Limit"
+    },
+    {
+      "type": "token",
+      "text": "ation"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " cites"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Consumer"
+    },
+    {
+      "type": "token",
+      "text": " Protection"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "0"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": "9"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "6"
+    },
+    {
+      "type": "token",
+      "text": "],"
+    },
+    {
+      "type": "token",
+      "text": " which"
+    },
+    {
+      "type": "token",
+      "text": " has"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " two"
+    },
+    {
+      "type": "token",
+      "text": "-year"
+    },
+    {
+      "type": "token",
+      "text": " limitation"
+    },
+    {
+      "type": "token",
+      "text": " period"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " filing"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " complaint"
+    },
+    {
+      "type": "token",
+      "text": " ["
+    },
+    {
+      "type": "token",
+      "text": "S"
+    },
+    {
+      "type": "token",
+      "text": "9"
+    },
+    {
+      "type": "token",
+      "text": "]."
+    },
+    {
+      "type": "token",
+      "text": " Your"
+    },
+    {
+      "type": "token",
+      "text": " scenario"
+    },
+    {
+      "type": "token",
+      "text": " involves"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": " made"
+    },
+    {
+      "type": "token",
+      "text": " after"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " warranty"
+    },
+    {
+      "type": "token",
+      "text": " expired"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " While"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": " allows"
+    },
+    {
+      "type": "token",
+      "text": " for"
+    },
+    {
+      "type": "token",
+      "text": " cond"
+    },
+    {
+      "type": "token",
+      "text": "oning"
+    },
+    {
+      "type": "token",
+      "text": " delay"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " there"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " sufficient"
+    },
+    {
+      "type": "token",
+      "text": " cause"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " does"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " confirm"
+    },
+    {
+      "type": "token",
+      "text": " whether"
+    },
+    {
+      "type": "token",
+      "text": " you"
+    },
+    {
+      "type": "token",
+      "text": " had"
+    },
+    {
+      "type": "token",
+      "text": " sufficient"
+    },
+    {
+      "type": "token",
+      "text": " cause"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " delay"
+    },
+    {
+      "type": "token",
+      "text": " filing"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "5"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " **"
+    },
+    {
+      "type": "token",
+      "text": "Manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " Liability"
+    },
+    {
+      "type": "token",
+      "text": ":**"
+    },
+    {
+      "type": "token",
+      "text": " The"
+    },
+    {
+      "type": "token",
+      "text": " evidence"
+    },
+    {
+      "type": "token",
+      "text": " does"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " explicitly"
+    },
+    {
+      "type": "token",
+      "text": " confirm"
+    },
+    {
+      "type": "token",
+      "text": " that"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "seller"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " or"
+    },
+    {
+      "type": "token",
+      "text": " \""
+    },
+    {
+      "type": "token",
+      "text": "supplier"
+    },
+    {
+      "type": "token",
+      "text": "\""
+    },
+    {
+      "type": "token",
+      "text": " liable"
+    },
+    {
+      "type": "token",
+      "text": " under"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " While"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " often"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " seller"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " Act"
+    },
+    {
+      "type": "token",
+      "text": " requires"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " complaint"
+    },
+    {
+      "type": "token",
+      "text": " to"
+    },
+    {
+      "type": "token",
+      "text": " be"
+    },
+    {
+      "type": "token",
+      "text": " against"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " seller"
+    },
+    {
+      "type": "token",
+      "text": " or"
+    },
+    {
+      "type": "token",
+      "text": " supplier"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " If"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "token",
+      "text": " is"
+    },
+    {
+      "type": "token",
+      "text": " not"
+    },
+    {
+      "type": "token",
+      "text": " considered"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " seller"
+    },
+    {
+      "type": "token",
+      "text": " in"
+    },
+    {
+      "type": "token",
+      "text": " your"
+    },
+    {
+      "type": "token",
+      "text": " specific"
+    },
+    {
+      "type": "token",
+      "text": " context"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": " might"
+    },
+    {
+      "type": "token",
+      "text": " be"
+    },
+    {
+      "type": "token",
+      "text": " barred"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": "\n\n"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "Next"
+    },
+    {
+      "type": "token",
+      "text": " Research"
+    },
+    {
+      "type": "token",
+      "text": " Steps"
+    },
+    {
+      "type": "token",
+      "text": "**"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "To"
+    },
+    {
+      "type": "token",
+      "text": " determine"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " you"
+    },
+    {
+      "type": "token",
+      "text": " have"
+    },
+    {
+      "type": "token",
+      "text": " a"
+    },
+    {
+      "type": "token",
+      "text": " possible"
+    },
+    {
+      "type": "token",
+      "text": " claim"
+    },
+    {
+      "type": "token",
+      "text": ","
+    },
+    {
+      "type": "token",
+      "text": " you"
+    },
+    {
+      "type": "token",
+      "text": " must"
+    },
+    {
+      "type": "token",
+      "text": " verify"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " following"
+    },
+    {
+      "type": "token",
+      "text": " missing"
+    },
+    {
+      "type": "token",
+      "text": " facts"
+    },
+    {
+      "type": "token",
+      "text": ":"
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "1"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " Confirm"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " specific"
+    },
+    {
+      "type": "token",
+      "text": " purpose"
+    },
+    {
+      "type": "token",
+      "text": " of"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " kettle"
+    },
+    {
+      "type": "token",
+      "text": "'s"
+    },
+    {
+      "type": "token",
+      "text": " purchase"
+    },
+    {
+      "type": "token",
+      "text": " ("
+    },
+    {
+      "type": "token",
+      "text": "personal"
+    },
+    {
+      "type": "token",
+      "text": "/dom"
+    },
+    {
+      "type": "token",
+      "text": "estic"
+    },
+    {
+      "type": "token",
+      "text": " vs"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " commercial"
+    },
+    {
+      "type": "token",
+      "text": ")."
+    },
+    {
+      "type": "token",
+      "text": "\n"
+    },
+    {
+      "type": "token",
+      "text": "2"
+    },
+    {
+      "type": "token",
+      "text": "."
+    },
+    {
+      "type": "token",
+      "text": " "
+    },
+    {
+      "type": "token",
+      "text": " Verify"
+    },
+    {
+      "type": "token",
+      "text": " if"
+    },
+    {
+      "type": "token",
+      "text": " the"
+    },
+    {
+      "type": "token",
+      "text": " manufacturer"
+    },
+    {
+      "type": "done",
+      "citation_check": {
+        "identifiers_valid": true,
+        "invalid_identifiers": [],
+        "cited_identifiers": [
+          "S3",
+          "S4",
+          "S6",
+          "S9"
+        ],
+        "scope": "Checks identifier existence only, not claim support or legal correctness."
+      },
+      "outside_collection": false,
+      "generation": {
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 900,
+          "prompt_tokens": 3321,
+          "total_tokens": 4221,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "model": "Local Qwen; pretrained, not legally fine-tuned by this project"
+    }
+  ],
+  "scope": "Developer functional/source-grounding inspection; not an independent legal-answer accuracy benchmark."
+}

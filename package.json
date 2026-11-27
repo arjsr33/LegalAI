@@ -1,0 +1,21 @@
+{
+  "name": "bharat-consumer-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Website/frontend",
+    "Website/backend"
+  ],
+  "scripts": {
+    "start:llm": ".venv/bin/python scripts/start_llm.py",
+    "build": "npm run build --workspace Website/frontend",
+    "start": "node scripts/start.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test:server": "npm test --workspace Website/backend",
+    "test:frontend": "npm test --workspace Website/frontend"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

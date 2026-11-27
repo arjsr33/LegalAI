@@ -1,0 +1,43 @@
+{
+  "version": "scenario_functional_v1",
+  "purpose": "Developer functional examples plus actual user kettle scenario. No independent relevance gold labels or legal-answer accuracy benchmark. Fixed before inspecting neural scenario rankings. Existing keyword evaluation remains separate.",
+  "checks": [
+    "request succeeds",
+    "source text/page/offset identity",
+    "category filtering",
+    "model retrieval metadata",
+    "manual inspection of first related passages, including outside-scope failures"
+  ],
+  "scenarios": [
+    {
+      "id": "housing-paraphrase",
+      "category": "housing",
+      "query": "I paid for a flat years ago. The handover keeps getting pushed back, and I want my money returned."
+    },
+    {
+      "id": "vehicle-repeated-repairs",
+      "category": "goods_warranty",
+      "query": "My new car keeps breaking down despite repeated visits to the service centre. Can I ask for replacement instead of more repairs?"
+    },
+    {
+      "id": "theft-notice",
+      "category": "insurance",
+      "query": "My vehicle was stolen and I told the insurer late. They refused my claim even though I had informed the police."
+    },
+    {
+      "id": "user-kettle",
+      "category": "goods_warranty",
+      "query": "I have a pigeon water kettle that is out of warranty, its 6 months. It got bad at 5 months but I took it to manufacturer at 6 months 10 days, Do i have a case, what is the precedence for it. Compare with data you have and tell me actually what may it be based on the existing laws, and help me compare other similar cases like this"
+    },
+    {
+      "id": "outside-custody",
+      "category": null,
+      "query": "I want custody of my child after separation from my spouse."
+    },
+    {
+      "id": "outside-cooking",
+      "category": null,
+      "query": "How do I cook a vegetable biryani for four people?"
+    }
+  ]
+}

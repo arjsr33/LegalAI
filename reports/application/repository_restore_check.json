@@ -1,0 +1,32 @@
+{
+  "reference_count": 55,
+  "all_existing_reference_hashes_verified": 55,
+  "representative_fresh_downloads": [
+    {
+      "source": "data/raw/consumer_cases/housing/2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+      "status": "downloaded and verified",
+      "sha256_matches": true,
+      "bytes": 212892
+    },
+    {
+      "source": "data/raw/consumer_cases/goods_warranty/1995-04-04_laxmi_engineering_works_versus_p_s_g_industrial_institute.pdf",
+      "status": "downloaded and verified",
+      "sha256_matches": true,
+      "bytes": 648675
+    },
+    {
+      "source": "data/raw/consumer_cases/insurance/2014-09-04_narinder_singh_versus_new_india_assurance_company_ltd_ors.pdf",
+      "status": "downloaded and verified",
+      "sha256_matches": true,
+      "bytes": 234407
+    },
+    {
+      "source": "data/raw/statutes/consumer_protection_act_2019_as_on_2026-09-01.pdf",
+      "status": "downloaded and verified",
+      "sha256_matches": true,
+      "bytes": 627796
+    }
+  ],
+  "existing_mismatch_preserved": true,
+  "training_annotations_downloaded": false
+}

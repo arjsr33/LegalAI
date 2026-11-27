@@ -1,0 +1,51 @@
+{
+  "kind": "isolated local bootstrap, not a published remote clone",
+  "status": "passed",
+  "source_pdf_count": 55,
+  "gated_build_annotations_present": false,
+  "existing_workspace_copied": false,
+  "corpus_counts": {
+    "documents": 55,
+    "judgments": 52,
+    "statutes": 3,
+    "pages": 1254,
+    "passages": 3360,
+    "characters": 2765717,
+    "documents_by_category": {
+      "goods_warranty": 14,
+      "housing": 18,
+      "insurance": 20,
+      "statute": 3
+    },
+    "passages_by_region": {
+      "judgment": 2601,
+      "report_material": 352,
+      "statute": 407
+    },
+    "extraction_status": {
+      "extracted": 55
+    }
+  },
+  "index": {
+    "documents": 55,
+    "judgments": 52,
+    "statutes": 3,
+    "passages": 3360,
+    "predictions": 2601,
+    "corrections": 0,
+    "categories": {
+      "goods_warranty": 14,
+      "housing": 18,
+      "insurance": 20,
+      "statute": 3
+    },
+    "pages": 1254,
+    "corpus_changed": true,
+    "newly_classified_documents": 52,
+    "seconds": 31.871371568005998,
+    "corpus_fingerprint": "29b443ff176019efc381c44c41ff8b862fc76e6546ca2f4e679fb5de7ffd1f95",
+    "prediction_scope": "Only judgment-body regions; report material, statutes and unclassified regions are unlabelled. Consumer-domain predictions require review."
+  },
+  "empty_new_workspace": true,
+  "seconds": 40.71990230598021
+}

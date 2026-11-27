@@ -1,0 +1,11 @@
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/home.jpg'
+duration 3
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/search.jpg'
+duration 4
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/reader.jpg'
+duration 5
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/comparison.jpg'
+duration 4
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/packet.jpg'
+duration 5
+file '/mnt/D4BCAF0CBCAEE866/Programming Self Study/AmityProjectLegal/output/screenshots/packet.jpg'

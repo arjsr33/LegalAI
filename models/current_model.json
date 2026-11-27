@@ -1,0 +1,24 @@
+{
+  "task": "Indian judgment passage rhetorical-role classification",
+  "experiment": "role_v2",
+  "model_path": "models/role_v2/role_classifier.joblib",
+  "sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+  "selection_report": "reports/role_v2/selection.json",
+  "verification_report": "reports/role_v2/artifact_checks.json",
+  "configuration": {
+    "profile": "words_context_structure",
+    "kind": "svc",
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "decoder": {
+    "transition_weight": 0.15,
+    "temperature": 0.5
+  },
+  "input_contract": "Whole judgment text plus supplied passage start/end offsets. Use bharat_legal_ai.model.RoleClassifier.predict_spans; predicted labels remain reviewable.",
+  "evaluation_scope": "BUILD supplied annotated spans; consumer-domain PDF segmentation and legal-answer correctness are not established by these metrics.",
+  "development_macro_f1": 0.5646063427532122,
+  "development_accuracy": 0.77439446366782,
+  "previous_test_comparison": "reports/role_v2/exploratory_test_results.json",
+  "fresh_independent_evaluation_available": false
+}

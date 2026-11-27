@@ -1,0 +1,74 @@
+{
+  "preparation_policy": "Keep official raw splits unchanged. Within train, keep the first copy of identical judgment text with identical annotation values; quarantine all copies when annotation versions disagree. Use original annotation value.text consistently for classification; preserve offsets and flag slice mismatches. Never fit vocabulary, IDF, model parameters or model selection on test.",
+  "splits": {
+    "train": {
+      "raw_judgments": 247,
+      "retained_judgments": 242,
+      "judgments_contributing_labelled_rows": 240,
+      "retained_indices_with_no_labelled_rows": [
+        69,
+        225
+      ],
+      "labelled_rows": 28010,
+      "annotation_sequences": 240
+    },
+    "dev": {
+      "raw_judgments": 30,
+      "retained_judgments": 30,
+      "judgments_contributing_labelled_rows": 30,
+      "retained_indices_with_no_labelled_rows": [],
+      "labelled_rows": 2890,
+      "annotation_sequences": 31
+    },
+    "test": {
+      "raw_judgments": 50,
+      "retained_judgments": 50,
+      "judgments_contributing_labelled_rows": 50,
+      "retained_indices_with_no_labelled_rows": [],
+      "labelled_rows": 4158,
+      "annotation_sequences": 50
+    }
+  },
+  "conflicting_identical_intervals": [
+    {
+      "split": "dev",
+      "document_index": 4,
+      "annotation_index": 1,
+      "start": 7443,
+      "end": 7603,
+      "rows": [
+        "dev:4:1:4",
+        "dev:4:1:7"
+      ],
+      "labels": [
+        "ANALYSIS",
+        "STA"
+      ],
+      "text_identical": true
+    }
+  ],
+  "out_of_order_annotation_sequences": [
+    {
+      "split": "dev",
+      "document_index": 4,
+      "annotation_index": 1,
+      "descending_start_edges": 3
+    }
+  ],
+  "known_offset_text_issues": [
+    {
+      "id": "dev:4:1:10",
+      "source_split": "dev",
+      "source_document_index": 4,
+      "annotation_index": 1,
+      "span_index": 10,
+      "label": "NONE",
+      "start": 8338,
+      "end": 8936,
+      "source_slice_characters": 598,
+      "annotation_characters": 573,
+      "annotation_is_source_slice_prefix": true
+    }
+  ],
+  "context_policy": "Separate document and annotation version; sort by source offsets; collapse identical intervals for context and sequence decoding, then broadcast predictions to every unchanged scoring row."
+}

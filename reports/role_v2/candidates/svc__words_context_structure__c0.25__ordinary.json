@@ -1,0 +1,331 @@
+{
+  "id": "svc__words_context_structure__c0.25__ordinary",
+  "created_at_utc": "2026-11-25T05:55:40.809901+00:00",
+  "configuration": {
+    "profile": "words_context_structure",
+    "kind": "svc",
+    "C": 0.25,
+    "class_weight": null
+  },
+  "feature_fingerprint": "dc5c3d888431e4f3574ed77b269ecacc669457d052e83e878c73676f948002e6",
+  "metrics": {
+    "accuracy": 0.7539792387543253,
+    "macro_f1": 0.5139191491541298,
+    "weighted_f1": 0.7232741877732459,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.6914241960183767,
+        "recall": 0.9158215010141988,
+        "f1-score": 0.7879581151832461,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.3,
+        "recall": 0.08571428571428572,
+        "f1-score": 0.13333333333333333,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.5714285714285714,
+        "recall": 0.10526315789473684,
+        "f1-score": 0.17777777777777778,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.7292993630573248,
+        "recall": 0.7882960413080895,
+        "f1-score": 0.7576509511993383,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.8648648648648649,
+        "recall": 0.6274509803921569,
+        "f1-score": 0.7272727272727273,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.9529411764705882,
+        "recall": 0.84375,
+        "f1-score": 0.8950276243093923,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.898635477582846,
+        "recall": 0.9056974459724951,
+        "f1-score": 0.9021526418786693,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.5555555555555556,
+        "recall": 0.14084507042253522,
+        "f1-score": 0.2247191011235955,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.49056603773584906,
+        "recall": 0.3611111111111111,
+        "f1-score": 0.416,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.9047619047619048,
+        "recall": 0.16379310344827586,
+        "f1-score": 0.2773722627737226,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.9058823529411765,
+        "recall": 0.8369565217391305,
+        "f1-score": 0.8700564971751412,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.7857142857142857,
+        "recall": 0.3793103448275862,
+        "f1-score": 0.5116279069767442,
+        "support": 29.0
+      },
+      "accuracy": 0.7539792387543253,
+      "macro avg": {
+        "precision": 0.6654672143177958,
+        "recall": 0.4733853510649694,
+        "f1-score": 0.5139191491541298,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.7466950381728007,
+        "recall": 0.7539792387543253,
+        "f1-score": 0.7232741877732459,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        903,
+        2,
+        1,
+        44,
+        0,
+        3,
+        5,
+        0,
+        8,
+        18,
+        0,
+        1,
+        1
+      ],
+      [
+        47,
+        6,
+        2,
+        11,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        27,
+        4,
+        4,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        91,
+        6,
+        0,
+        458,
+        5,
+        1,
+        16,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        16,
+        0,
+        0,
+        3,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        0,
+        9,
+        0,
+        162,
+        8,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        45,
+        0,
+        0,
+        461,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        111,
+        0,
+        0,
+        4,
+        0,
+        1,
+        4,
+        0,
+        20,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        43,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        26,
+        0,
+        3,
+        0
+      ],
+      [
+        28,
+        0,
+        0,
+        51,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        8,
+        0,
+        77,
+        0
+      ],
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        11
+      ]
+    ]
+  },
+  "fit_seconds": 3.201822475006338,
+  "model_bytes": 11186243,
+  "process_peak_rss_mb": 460.6328125,
+  "model_path": "models/role_v2/candidates/svc__words_context_structure__c0.25__ordinary.joblib",
+  "model_sha256": "0c8e604098836e9e21ee64ad84b96eb3384456bc69019f5781b1a37b1ca3eec4",
+  "warnings": [],
+  "converged": true,
+  "training_rows": 28010,
+  "validation_rows": 2890,
+  "test_used": false
+}

@@ -1,0 +1,159 @@
+{
+  "protocol": "Repeated transport regression over already inspected frozen queries; not a new independent evaluation. No ranking tuning.",
+  "old_service": "Python API localhost:8000",
+  "new_service": "Express/Mongo gateway localhost:3000",
+  "queries": 30,
+  "all_top_cases_and_passages_unchanged": true,
+  "checks": [
+    {
+      "id": "H01",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H02",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H03",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H04",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H05",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H06",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H07",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H08",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H09",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "H10",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G01",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G02",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G03",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G04",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G05",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G06",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G07",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G08",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G09",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "G10",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I01",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I02",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I03",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I04",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I05",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I06",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I07",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I08",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I09",
+      "same_top_cases": true,
+      "same_passages": true
+    },
+    {
+      "id": "I10",
+      "same_top_cases": true,
+      "same_passages": true
+    }
+  ]
+}

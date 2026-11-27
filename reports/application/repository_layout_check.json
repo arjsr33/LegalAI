@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "root_command": "npm start",
+  "layout": {
+    "frontend": "Website/frontend",
+    "backend": "Website/backend"
+  },
+  "production_build_passed": true,
+  "gateway_tests": {
+    "passed": 9,
+    "skipped": 0
+  },
+  "frontend_tests": {
+    "passed": 3,
+    "skipped": 0
+  },
+  "workspace_before_sha256": "ac609ffabcd23f0baa9c60065d78d992213aa5b263053e676f9ce4ba7a3a8d16",
+  "workspace_after_sha256": "ac609ffabcd23f0baa9c60065d78d992213aa5b263053e676f9ce4ba7a3a8d16",
+  "workspace_unchanged": true,
+  "pins": 3,
+  "health": {
+    "application": "Bharat Legal AI",
+    "status": "ready",
+    "local_only": true,
+    "persistence": "MongoDB",
+    "gateway": "Express",
+    "evidence_service": "ready"
+  },
+  "semantic_info": {
+    "available": true,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model_sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+    "method": "semantic cosine, maximum source/query window",
+    "dimensions": 384,
+    "maximum_tokens": 256,
+    "window_stride": 192,
+    "corpus_fingerprint": "29b443ff176019efc381c44c41ff8b862fc76e6546ca2f4e679fb5de7ffd1f95",
+    "passages": 3008,
+    "windows": 3126,
+    "fine_tuned_on_this_corpus": false,
+    "scope": "Pretrained generic English encoder; not fine-tuned on this legal corpus. Similarity is not legal confidence."
+  },
+  "owned_launcher_pid_at_check": 840299
+}

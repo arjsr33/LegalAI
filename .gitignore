@@ -1,0 +1,59 @@
+# Local runtimes, credentials and caches
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.local/
+.cache/
+.codex-attachments/
+node_modules/
+Website/frontend/dist/
+tmp/
+*.part
+models/generative/**/*.gguf
+models/generative/runtime/
+models/generative/downloads/
+models/generative/*.log
+models/generative/*.pid
+
+# Source data is restored from attributed manifests, not republished wholesale.
+data/raw/**/*.pdf
+data/raw/build/*.json
+data/raw/build/*.md
+!data/raw/build/source_manifest.json
+!data/raw/build/publisher_file_metadata.json
+!data/raw/build/quality_audit.json
+data/processed/
+data/app/
+
+# Publish the selected and comparison model, not every intermediate fit.
+models/**/*.joblib
+!models/role_v2/role_classifier.joblib
+!models/baseline/role_classifier.joblib
+
+# Personal academic copies and authoring build intermediates stay local.
+output/report/*.docx
+output/report/*.pdf
+output/report/college_report_build.json
+output/report/*qa*.json
+output/presentation/.build/
+output/presentation/previews/
+reports/application/report_package_checks.json
+reports/application/report_visual_qa.json
+.chart-data-*/
+# Report content is reproducible, but personalized exports and figures stay local.
+output/report/*
+!output/report/college_content.json
+!output/report/prototype_notes.json
+# Public publisher metadata and aggregate preparation proof contain no training text.
+!data/raw/build/publisher_README.md
+!data/processed/
+data/processed/*
+!data/processed/build/
+data/processed/build/*
+!data/processed/build/preparation_report.json
+# Historical vanilla prototype is retained locally; current website is Website/.
+/frontend/
+models/generative/cache/

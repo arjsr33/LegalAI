@@ -1,0 +1,356 @@
+{
+  "frozen_at_utc": "2026-11-25T05:59:40.661173+00:00",
+  "promoted": true,
+  "selected_candidate": "svc__words_context_structure__c1__balanced",
+  "configuration": {
+    "profile": "words_context_structure",
+    "kind": "svc",
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "decoder": {
+    "transition_weight": 0.15,
+    "temperature": 0.5
+  },
+  "dev_metrics": {
+    "accuracy": 0.77439446366782,
+    "macro_f1": 0.5646063427532122,
+    "weighted_f1": 0.7579474267025281,
+    "classification_report": {
+      "ANALYSIS": {
+        "precision": 0.7529095792300806,
+        "recall": 0.8529411764705882,
+        "f1-score": 0.7998097955301949,
+        "support": 986.0
+      },
+      "ARG_PETITIONER": {
+        "precision": 0.32432432432432434,
+        "recall": 0.17142857142857143,
+        "f1-score": 0.22429906542056074,
+        "support": 70.0
+      },
+      "ARG_RESPONDENT": {
+        "precision": 0.5263157894736842,
+        "recall": 0.2631578947368421,
+        "f1-score": 0.3508771929824561,
+        "support": 38.0
+      },
+      "FAC": {
+        "precision": 0.7821939586645469,
+        "recall": 0.846815834767642,
+        "f1-score": 0.8132231404958677,
+        "support": 581.0
+      },
+      "ISSUE": {
+        "precision": 0.782608695652174,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.7422680412371134,
+        "support": 51.0
+      },
+      "NONE": {
+        "precision": 0.9217877094972067,
+        "recall": 0.859375,
+        "f1-score": 0.889487870619946,
+        "support": 192.0
+      },
+      "PREAMBLE": {
+        "precision": 0.8996282527881041,
+        "recall": 0.9508840864440079,
+        "f1-score": 0.9245463228271251,
+        "support": 509.0
+      },
+      "PRE_NOT_RELIED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12.0
+      },
+      "PRE_RELIED": {
+        "precision": 0.4810126582278481,
+        "recall": 0.2676056338028169,
+        "f1-score": 0.3438914027149321,
+        "support": 142.0
+      },
+      "RATIO": {
+        "precision": 0.4358974358974359,
+        "recall": 0.4722222222222222,
+        "f1-score": 0.4533333333333333,
+        "support": 72.0
+      },
+      "RLC": {
+        "precision": 0.62,
+        "recall": 0.2672413793103448,
+        "f1-score": 0.37349397590361444,
+        "support": 116.0
+      },
+      "RPC": {
+        "precision": 0.8876404494382022,
+        "recall": 0.8586956521739131,
+        "f1-score": 0.8729281767955801,
+        "support": 92.0
+      },
+      "STA": {
+        "precision": 0.5517241379310345,
+        "recall": 0.5517241379310345,
+        "f1-score": 0.5517241379310345,
+        "support": 29.0
+      },
+      "accuracy": 0.77439446366782,
+      "macro avg": {
+        "precision": 0.6127725377788186,
+        "recall": 0.543690303248397,
+        "f1-score": 0.5646063427532122,
+        "support": 2890.0
+      },
+      "weighted avg": {
+        "precision": 0.7555725385397295,
+        "recall": 0.77439446366782,
+        "f1-score": 0.7579474267025281,
+        "support": 2890.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "confusion_matrix": [
+      [
+        841,
+        6,
+        4,
+        44,
+        2,
+        8,
+        9,
+        0,
+        27,
+        31,
+        5,
+        1,
+        8
+      ],
+      [
+        34,
+        12,
+        3,
+        11,
+        1,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        19,
+        6,
+        10,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        47,
+        10,
+        1,
+        492,
+        7,
+        2,
+        12,
+        0,
+        0,
+        0,
+        8,
+        0,
+        2
+      ],
+      [
+        10,
+        0,
+        0,
+        5,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        7,
+        0,
+        165,
+        10,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        21,
+        0,
+        0,
+        484,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        90,
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0,
+        38,
+        1,
+        4,
+        0,
+        3
+      ],
+      [
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0,
+        5,
+        0
+      ],
+      [
+        21,
+        0,
+        0,
+        45,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        10,
+        0,
+        79,
+        0
+      ],
+      [
+        10,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "development_macro_f1_gain": 0.12606095255746874,
+  "fold_macro_f1_gains": [
+    0.140622560936301,
+    0.13023637300965757,
+    0.13556680633783796
+  ],
+  "important_role_regressions_over_0_10": [],
+  "model_path": "models/role_v2/role_classifier.joblib",
+  "model_sha256": "ff6e99faa4b07b32afe1ebab0d702b8856a6067fd70e76349a2256a593564012",
+  "model_bytes": 11186273,
+  "package_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "plan_sha256": "f24e4b7f482dcc39b6d6b0daf4d128174a1b9db13705c216cec5a116b5d9db0d",
+  "source_sha256": {
+    "train": "9c873b3cbada7c5aed736e21045b22d98727194d16bb3bf90727d438b7241fe6",
+    "dev": "389625d27b5f3bae39f79ebb250b81b855953f4a4e02786123890437fb1f1ec5",
+    "test": "4bfc827e78378edc3df1567bb967ca834b9e6212b117b0b1047f391a97a673e3"
+  },
+  "code_sha256": {
+    "scripts/train_iterations.py": "4424859a5885e3094319f8191895e3493d115c441248ec58f727cba18e659e6e",
+    "bharat_legal_ai/__init__.py": "7f083796db71a0cd8f510e828a33da5a9baa085e9584bc2c1584cb7f051a70be",
+    "bharat_legal_ai/features.py": "ef7e5abb67a7443f166c5c3d35e0eb09a0d65edacedad39a921e31d823eafa43",
+    "bharat_legal_ai/model.py": "c15e35285e0d5de08e7ad167c49549e67f2e0aa54cfe23d1a672dc385658a656",
+    "bharat_legal_ai/sequence.py": "e5d43b8e4b14a94d91ca931fe9a35b1ab146e83429639173f1bf54c637f8ab3b"
+  },
+  "test_used_for_selection": false,
+  "test_policy": "Original test was previously inspected. Any subsequent comparison is exploratory, never a fresh unbiased final test."
+}

@@ -1,0 +1,133 @@
+{
+  "checked_at_utc": "2026-11-26T23:12:52.258107+00:00",
+  "tool": "CUA supported browser API; real localhost:3000 React website",
+  "checks": [
+    {
+      "name": "issue_search",
+      "passed": true,
+      "observation": "Delayed possession query returned 613 source passages; saved real Pioneer/Ireo evidence."
+    },
+    {
+      "name": "source_reader",
+      "passed": true,
+      "observation": "Pioneer Urban result opens PDF page 7; exact-offset text is visibly highlighted; selected evidence appears first."
+    },
+    {
+      "name": "role_review",
+      "passed": true,
+      "observation": "Applied petitioner-argument correction and cleared it; original FAC prediction restored."
+    },
+    {
+      "name": "original_pdf",
+      "passed": true,
+      "observation": "Source iframe/link points to the cached PDF at #page=7."
+    },
+    {
+      "name": "case_comparison",
+      "passed": true,
+      "observation": "Pioneer Urban and Ireo loaded side by side; both argument groups displayed (2 petitioner + 2 respondent in first case)."
+    },
+    {
+      "name": "packet_persistence",
+      "passed": true,
+      "observation": "Three source passages and demonstration notes/title survived reload."
+    },
+    {
+      "name": "rapid_navigation",
+      "passed": true,
+      "observation": "Edited notes, immediately navigated to library and back; latest draft remained visible. Temporary check suffix removed and original notes saved."
+    },
+    {
+      "name": "pdf_export",
+      "passed": true,
+      "observation": "React Export PDF produced a real download; two pages rendered and inspected. Source quotes/page links retained."
+    },
+    {
+      "name": "combined_filters",
+      "passed": true,
+      "observation": "Goods/warranty + RPC + from 2020-01-01 retained all URL parameters and returned one Hyundai 2022 passage."
+    },
+    {
+      "name": "negative_search",
+      "passed": true,
+      "observation": "Unmatched query displayed real no-match explanation."
+    },
+    {
+      "name": "clear_search",
+      "passed": true,
+      "observation": "Clearing query and submitting recovered the collection view, with no stuck spinner."
+    },
+    {
+      "name": "library_title_filter",
+      "passed": true,
+      "observation": "HYUNDAI title filter returned one document; cleared after check."
+    },
+    {
+      "name": "model_methods",
+      "passed": true,
+      "observation": "Displayed saved scores 0.565 dev, 0.550 grouped-CV and 0.650 exploratory reused test with qualifications."
+    },
+    {
+      "name": "responsive_library",
+      "passed": true,
+      "observation": "390px viewport,375px content: no horizontal overflow. Mobile menu opens and closes on navigation; closed menu hidden."
+    },
+    {
+      "name": "responsive_packet",
+      "passed": true,
+      "observation": "390px viewport,375px content: notes/export controls readable and no horizontal overflow. Temporary viewport override reset."
+    }
+  ],
+  "human_participant_study": false,
+  "expert_legal_validation": false,
+  "earlier_failures_and_repairs": [
+    "CUA screenshot service initially failed; recovered on Nov27",
+    "Audit found autosave routing/status, search-loading and stale-error issues; fixed before final captures",
+    "Comparison slicing hid respondent/ratio groups; balanced labeled previews now display both",
+    "Rapid filter changes used stale URL snapshots; filter changes now merge the current URL and form submission collects completed controls"
+  ],
+  "screenshots": [
+    {
+      "file": "output/screenshots/home.jpg",
+      "bytes": 80526,
+      "sha256": "fc366bff524c07cdf10b347098a5f5803be774eecdef1e3dc7d275adbcaf3589"
+    },
+    {
+      "file": "output/screenshots/search.jpg",
+      "bytes": 87576,
+      "sha256": "cdb62178deaea9a6139e1e7e754a371c631a3f0b4d71f52fa0fe9c3259bceb5d"
+    },
+    {
+      "file": "output/screenshots/reader.jpg",
+      "bytes": 82281,
+      "sha256": "ad8a9a33aaf9eb2855c8e50bb4a7dc1252f58452df63171988cd5378d2ce2a07"
+    },
+    {
+      "file": "output/screenshots/comparison.jpg",
+      "bytes": 78267,
+      "sha256": "f29de1a430fa2a55276bed2ba82416a83e86c58b2e0352b8f6368f1accca7359"
+    },
+    {
+      "file": "output/screenshots/packet.jpg",
+      "bytes": 91369,
+      "sha256": "87008711435ac19c63883fb9941bfcf91767556aef5fa2c5ff16cb7452e7cd91"
+    },
+    {
+      "file": "output/screenshots/mobile-library.jpg",
+      "bytes": 33630,
+      "sha256": "79ea38290437543342a48878f65132d3b15abc515ec9ad126c2397637a239ad7"
+    },
+    {
+      "file": "output/screenshots/mobile-packet.jpg",
+      "bytes": 33070,
+      "sha256": "b041d5e35b6c2bc021b4b44371e5dc7a2de19e0658b46519b2d2c6aae526a2d4"
+    }
+  ],
+  "current_source_sha256": {
+    "web/src/main.jsx": "631989fa71be73f7be50a4dfb8de5527aa8171271673eac08abbf31a39c0cfbc",
+    "web/src/styles.css": "985bed0af13884cc0048d7fd8ebf10ac0af44f11d25510d5872ce2f82e43ef60",
+    "web/src/packetStore.js": "62f2e0fcdce066fe31a7ea6aa2bce27e2888a5d98afee06d52c62ee871505057",
+    "server/src/app.mjs": "38578843837317bd30ae7a0a398e397676da28e959776b63086ddfb1c6c2b3c1"
+  },
+  "restart_evidence": "reports/application/restart_rehearsal.json"
+}

@@ -1,0 +1,20 @@
+[Unit]
+Description=Bharat Legal AI private Qwen 4B CPU service
+PartOf=bharat-legal.target
+
+[Service]
+Type=exec
+WorkingDirectory=%h/bharat-legal-ai
+Environment=LLAMA_CACHE=%h/bharat-legal-ai/models/generative/cache
+Environment=OMP_NUM_THREADS=2
+Environment=OPENBLAS_NUM_THREADS=2
+ExecStart=/usr/bin/python3 scripts/start_llm.py --model 4b --port 8081 --context 4096 --threads 2 --ubatch 64
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=45
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=bharat-legal.target

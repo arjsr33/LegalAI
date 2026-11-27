@@ -1,0 +1,32 @@
+{
+  "models/baseline/role_classifier.joblib": {
+    "snapshot": "experiments/baseline_v1/models/baseline/role_classifier.joblib",
+    "sha256": "41911159c9a58fa8343519503d5ab1d56ac12c137dcf73a5903e3c2a80f1e2e4",
+    "bytes": 5600048
+  },
+  "reports/baseline/validation_results.json": {
+    "snapshot": "experiments/baseline_v1/reports/baseline/validation_results.json",
+    "sha256": "75b8fc896a8165250f056e2d306834e61f1ceee30307ec4a87fef5f629ee35fb",
+    "bytes": 22651
+  },
+  "reports/baseline/test_results.json": {
+    "snapshot": "experiments/baseline_v1/reports/baseline/test_results.json",
+    "sha256": "bc9954325086bf420393e1ceb85a93ca8d2352333fb22a8a3f81a2bb4a4937c4",
+    "bytes": 5623
+  },
+  "data/processed/build/preparation_report.json": {
+    "snapshot": "experiments/baseline_v1/data/processed/build/preparation_report.json",
+    "sha256": "b6287da42396a7458cc62b983f4842800cf13cfbc8d45d2b634c6cd5fc96425d",
+    "bytes": 4046
+  },
+  "scripts/train_baseline.py": {
+    "snapshot": "experiments/baseline_v1/scripts/train_baseline.py",
+    "sha256": "3042f2f48d0d48b2cc36ad6862642eec52012e3795cbfbffc6bb9d1bd064fe38",
+    "bytes": 14617
+  },
+  "requirements-ml.txt": {
+    "snapshot": "experiments/baseline_v1/requirements-ml.txt",
+    "sha256": "3d46589cc863a757e744967d9ffa87627507a1503e2cd4503c0b04746e090695",
+    "bytes": 194
+  }
+}
