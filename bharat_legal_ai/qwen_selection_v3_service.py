@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 
+from . import answer_checks
 from .answer_checks import check_answer
 from .consumer_evidence_selection import SelectionError
 from .consumer_evidence_selection_v3 import (
@@ -32,12 +33,15 @@ _DRAFT_SYNTHESIS_SYSTEM = (
     "1. Directly answer the user's question in plain language — explain what the court held or "
     "what the statute provides and how it applies. Do NOT just copy-paste raw quotes.\n"
     "2. Place the exact inline citation marker like [S1] or [S2] immediately after every legal "
-    "point, holding, or statutory rule drawn from that source.\n"
+    "point, holding, or statutory rule drawn from that source. Whenever you mention a Section "
+    "number, cite the specific [S#] excerpt that states that Section number in the same paragraph "
+    "(for example [S2, S3]).\n"
     "3. Use ONLY the citation IDs provided in the supplied excerpts (such as [S1], [S2]). Never "
     "invent a case name, section number, statute, date, amount, or non-source bracketed label "
     "like [Points] or [Note].\n"
     "4. Preserve material conditions, exceptions, negations (not, cannot, unless), and "
-    "distinctions between a party's argument and the court's holding.\n"
+    "distinctions between a party's argument, an earlier forum's order (District/State/National "
+    "Commission), and the court's own holding.\n"
     "5. If records to verify are listed, close with one brief sentence noting the key case-specific "
     "facts or documents a reader should check. Use plain text or **bold** only (no single-asterisk "
     "*italics*). Do not promise legal victory or output JSON. /no_think"
@@ -275,6 +279,90 @@ def clean_prose(text):
     return cleaned.strip()
 
 
+def _attach_missing_section_anchors(text, selected_sources, checked):
+    """When prose cites a real section anchored in another LoRA-selected source, co-cite that source.
+
+    Never invents or permits any section number absent from the LoRA-selected sources; the
+    caller always re-verifies the result with unmodified check_answer().
+    """
+    issues = checked.get("section_issues") or []
+    if not issues or not checked.get("identifiers_valid"):
+        return text
+
+    source_by_id = {src["citation"]: src for src in selected_sources}
+    anchors_by_id = {cid: answer_checks._anchors(src) for cid, src in source_by_id.items()}
+
+    def _find_anchor_source(section, local_ids):
+        local_docs = {source_by_id[cid].get("document_id") for cid in local_ids if cid in source_by_id}
+        candidates = []
+        for cid, anc in anchors_by_id.items():
+            if section in anc.get("sections", ()):
+                same_doc = 0 if source_by_id[cid].get("document_id") in local_docs else 1
+                is_statute = 0 if anc.get("statute") else 1
+                candidates.append((is_statute, same_doc, int(cid[1:]), cid))
+        if not candidates:
+            return None
+        candidates.sort()
+        return candidates[0][3]
+
+    extra_by_block = {}
+    for issue in issues:
+        idx = issue.get("paragraph_index")
+        sec = issue.get("section")
+        local_ids = issue.get("cited_identifiers") or []
+        anchor_cid = _find_anchor_source(sec, local_ids)
+        if not anchor_cid:
+            # At least one section is truly absent from all LoRA-selected excerpts -> abort repair.
+            return text
+        extra_by_block.setdefault(idx, [])
+        if anchor_cid not in local_ids and anchor_cid not in extra_by_block[idx]:
+            extra_by_block[idx].append(anchor_cid)
+
+    if not extra_by_block:
+        return text
+
+    def _inject_ids(block_text, extra_ids):
+        # Prefer merging into the last [S#] citation bracket in the block for clean prose.
+        matches = list(re.finditer(r"\[(\s*S\d+(?:\s*(?:[,;]|\band\b)\s*S\d+)*\s*)\]", block_text))
+        if matches:
+            last = matches[-1]
+            existing = re.findall(r"S\d+", last.group(1))
+            merged_ids = sorted(set(existing) | set(extra_ids), key=lambda cid: int(cid[1:]))
+            replacement = "[" + ", ".join(merged_ids) + "]"
+            return block_text[:last.start()] + replacement + block_text[last.end():]
+        cite = "[" + ", ".join(sorted(set(extra_ids), key=lambda cid: int(cid[1:]))) + "]"
+        stripped = block_text.rstrip()
+        if stripped and stripped[-1] in ".;:":
+            return stripped[:-1] + " " + cite + stripped[-1] + block_text[len(stripped):]
+        return stripped + " " + cite + block_text[len(stripped):]
+
+    # Walk the exact same paragraph/list-item boundaries as answer_checks._blocks().
+    block_counter = 0
+    rebuilt_paragraphs = []
+    para_parts = re.split(r"(\n\s*\n)", text)
+    for pi, part in enumerate(para_parts):
+        if pi % 2 == 1:
+            rebuilt_paragraphs.append(part)
+            continue
+        item_parts = re.split(r"(\n(?=\s*(?:[-*]|\d+\.)\s+))", part)
+        rebuilt_items = []
+        for ii, item in enumerate(item_parts):
+            if ii % 2 == 1:
+                rebuilt_items.append(item)
+                continue
+            non_heading = [
+                ln for ln in item.splitlines()
+                if not re.fullmatch(r"\s*(?:#{1,6}\s+.+|\*\*[^*]+\*\*)\s*", ln)
+            ]
+            if "\n".join(non_heading).strip():
+                block_counter += 1
+                if block_counter in extra_by_block:
+                    item = _inject_ids(item, extra_by_block[block_counter])
+            rebuilt_items.append(item)
+        rebuilt_paragraphs.append("".join(rebuilt_items))
+    return "".join(rebuilt_paragraphs)
+
+
 def validate_synthesized_prose(raw_prose, selected_sources, status, fallback_markdown, fallback_checked):
     """Verify Stage 2 prose cites only selected source IDs and anchors any section numbers."""
     cleaned = clean_prose(raw_prose)
@@ -284,6 +372,14 @@ def validate_synthesized_prose(raw_prose, selected_sources, status, fallback_mar
         return fallback_markdown, fallback_checked, True
 
     checked = check_answer(cleaned, selected_sources)
+    if checked["identifiers_valid"] and checked["section_numbers_anchored"] is False:
+        repaired = _attach_missing_section_anchors(cleaned, selected_sources, checked)
+        if repaired != cleaned:
+            rechecked = check_answer(repaired, selected_sources)
+            if rechecked["identifiers_valid"] and rechecked["section_numbers_anchored"] is not False:
+                cleaned = repaired
+                checked = rechecked
+
     if status == "draft":
         if (not checked["identifiers_valid"]
                 or checked["section_numbers_anchored"] is False

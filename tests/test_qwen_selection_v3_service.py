@@ -96,6 +96,45 @@ class QwenSelectionV3ServiceTests(unittest.TestCase):
         self.assertIn("**9% interest**", cleaned)
         self.assertIn("[S1]", cleaned)
 
+    def test_validate_synthesized_prose_attaches_selected_section_anchor_and_rejects_invented_section(self):
+        s1 = {
+            **self.passage,
+            "citation": "S1",
+            "text": "The insurance cover was obtained solely to protect against theft or natural calamity, with no direct nexus to profit generation.",
+            "context_excerpt": "The insurance cover was obtained solely to protect against theft or natural calamity, with no direct nexus to profit generation.",
+        }
+        s2 = {
+            **self.passage,
+            "id": "doc_inv_v3_1:p0005:s000001",
+            "passage_id": "doc_inv_v3_1:p0005:s000001",
+            "page_number": 5,
+            "citation": "S2",
+            "text": "The National Commission held that the commercial enterprise is a consumer in terms of Section 2(1)(d) of the Act, 1986.",
+            "context_excerpt": "The National Commission held that the commercial enterprise is a consumer in terms of Section 2(1)(d) of the Act, 1986.",
+        }
+        fallback_checked = {"verified_spans_count": 2, "identifiers_valid": True, "section_numbers_anchored": True}
+        # Cross-source section reference anchored in LoRA-selected S2 should be repaired cleanly.
+        prose = (
+            "The insurance cover protected against theft or natural calamity without a direct profit nexus [S1].\n\n"
+            "Accordingly, the enterprise qualifies as a consumer under Section 2(1)(d) of the Act [S1]."
+        )
+        out, checked, used_fallback = qwen_selection_v3_service.validate_synthesized_prose(
+            prose, [s1, s2], "draft", "FALLBACK", fallback_checked,
+        )
+        self.assertFalse(used_fallback)
+        self.assertTrue(checked["synthesized"])
+        self.assertTrue(checked["identifiers_valid"])
+        self.assertTrue(checked["section_numbers_anchored"])
+        self.assertIn("[S1, S2]", out)
+
+        # Genuinely invented Section 99 absent from all LoRA-selected sources must still fall back.
+        bad_prose = "The court awarded relief under Section 99 of the Act based on the insurance policy [S1]."
+        out_bad, _, used_fallback_bad = qwen_selection_v3_service.validate_synthesized_prose(
+            bad_prose, [s1, s2], "draft", "FALLBACK", fallback_checked,
+        )
+        self.assertTrue(used_fallback_bad)
+        self.assertEqual(out_bad, "FALLBACK")
+
     def test_app_v3_protocol_enforces_lora_manifest_checksum_and_streams_exact_quotes(self):
         gen_dir = self.root / "models/generative"
         gen_dir.mkdir(parents=True)
