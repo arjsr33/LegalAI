@@ -1,0 +1,23 @@
+[Unit]
+Description=Bharat Legal AI authenticated public API gateway
+After=bharat-legal-mongo.service bharat-legal-python.service
+PartOf=bharat-legal.target
+
+[Service]
+Type=exec
+WorkingDirectory=%h/bharat-legal-ai
+EnvironmentFile=%h/.config/bharat-legal-ai/server.env
+Environment=NODE_ENV=production
+ExecStartPre=/usr/bin/python3 deploy/vps/wait_ready.py --tcp 27018 --timeout 90
+ExecStartPre=/usr/bin/python3 deploy/vps/wait_ready.py --http http://127.0.0.1:8000/api/health --timeout 90
+ExecStart=/usr/bin/node Website/backend/src/index.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=200
+TimeoutStopSec=45
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=bharat-legal.target

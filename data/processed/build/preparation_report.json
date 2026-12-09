@@ -1,0 +1,147 @@
+{
+  "prepared_at_utc": "2026-11-25T05:37:54.345743+00:00",
+  "policy": "Keep official raw splits unchanged. Within train, keep the first copy of identical judgment text with identical annotation values; quarantine all copies when annotation versions disagree. Use original annotation value.text consistently for classification; preserve offsets and flag slice mismatches. Never fit vocabulary, IDF, model parameters or model selection on test.",
+  "source_revision": "fc6664bae469e6c47acf253704622d593dc7465e",
+  "source_sha256": {
+    "train": "9c873b3cbada7c5aed736e21045b22d98727194d16bb3bf90727d438b7241fe6",
+    "dev": "389625d27b5f3bae39f79ebb250b81b855953f4a4e02786123890437fb1f1ec5",
+    "test": "4bfc827e78378edc3df1567bb967ca834b9e6212b117b0b1047f391a97a673e3"
+  },
+  "indexing": "Source document, annotation and span indices are zero-based.",
+  "raw_judgments": {
+    "train": 247,
+    "dev": 30,
+    "test": 50
+  },
+  "cross_split_judgment_overlap": {
+    "train_dev": {
+      "exact": 0,
+      "whitespace_normalized": 0
+    },
+    "train_test": {
+      "exact": 0,
+      "whitespace_normalized": 0
+    },
+    "dev_test": {
+      "exact": 0,
+      "whitespace_normalized": 0
+    }
+  },
+  "training_exclusions": [
+    {
+      "judgment_sha256": "17b495d25df3e4e55f27549e88ed5312581b6cbfe4affcbba9916e4d27883c90",
+      "source_document_indices": [
+        93,
+        224
+      ],
+      "excluded_indices": [
+        224
+      ],
+      "kept_index": 93,
+      "reason": "identical_annotation_duplicate"
+    },
+    {
+      "judgment_sha256": "4585ad1373ca01f6d9e25162c8c728380c95a80f1a3acb8b185cd25a55438ef4",
+      "source_document_indices": [
+        124,
+        207
+      ],
+      "excluded_indices": [
+        124,
+        207
+      ],
+      "kept_index": null,
+      "reason": "conflicting_annotation_versions"
+    },
+    {
+      "judgment_sha256": "b6ba2297fae291938cce8c715bed7eb140d79941fc91c6d9f6b16b314d4dc653",
+      "source_document_indices": [
+        186,
+        232
+      ],
+      "excluded_indices": [
+        186,
+        232
+      ],
+      "kept_index": null,
+      "reason": "conflicting_annotation_versions"
+    }
+  ],
+  "annotation_text_issues": [
+    {
+      "id": "dev:4:1:10",
+      "source_split": "dev",
+      "source_document_index": 4,
+      "annotation_index": 1,
+      "span_index": 10,
+      "label": "NONE",
+      "start": 8338,
+      "end": 8936,
+      "source_slice_characters": 598,
+      "annotation_characters": 573,
+      "annotation_is_source_slice_prefix": true
+    }
+  ],
+  "splits": {
+    "train": {
+      "judgments": 242,
+      "spans": 28010,
+      "label_counts": {
+        "ANALYSIS": 10418,
+        "ARG_PETITIONER": 1174,
+        "ARG_RESPONDENT": 672,
+        "FAC": 5649,
+        "ISSUE": 361,
+        "NONE": 1413,
+        "PREAMBLE": 3938,
+        "PRE_NOT_RELIED": 129,
+        "PRE_RELIED": 1341,
+        "RATIO": 663,
+        "RLC": 741,
+        "RPC": 1053,
+        "STA": 458
+      },
+      "jsonl_sha256": "4c3ade3f2ca7d9be1f9dfed75b172af9082a47a9f5af77a47b35bb22c7d9fcba"
+    },
+    "dev": {
+      "judgments": 30,
+      "spans": 2890,
+      "label_counts": {
+        "ANALYSIS": 986,
+        "ARG_PETITIONER": 70,
+        "ARG_RESPONDENT": 38,
+        "FAC": 581,
+        "ISSUE": 51,
+        "NONE": 192,
+        "PREAMBLE": 509,
+        "PRE_NOT_RELIED": 12,
+        "PRE_RELIED": 142,
+        "RATIO": 72,
+        "RLC": 116,
+        "RPC": 92,
+        "STA": 29
+      },
+      "jsonl_sha256": "c5826b3cde0b47025a62b063345940922d665790737569ee0c2c6b5ae132f73e"
+    },
+    "test": {
+      "judgments": 50,
+      "spans": 4158,
+      "label_counts": {
+        "ANALYSIS": 1256,
+        "ARG_PETITIONER": 253,
+        "ARG_RESPONDENT": 82,
+        "FAC": 933,
+        "ISSUE": 43,
+        "NONE": 250,
+        "PREAMBLE": 723,
+        "PRE_NOT_RELIED": 1,
+        "PRE_RELIED": 141,
+        "RATIO": 131,
+        "RLC": 87,
+        "RPC": 197,
+        "STA": 61
+      },
+      "jsonl_sha256": "21b885ebed0be94c8d0aa198d4f6a164fbb2bc08f7622983d570fda44f5e6c91"
+    }
+  }
+}

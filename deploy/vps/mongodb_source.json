@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-11-27",
+  "status": "official_checksum_endpoint_verified_archive_not_downloaded_by_this_preparation",
+  "version": "9.0.4",
+  "platform": "Ubuntu 26.04 x86_64",
+  "archive_name": "mongodb-linux-x86_64-ubuntu2604-9.0.4.tgz",
+  "archive_url": "https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2604-9.0.4.tgz",
+  "checksum_url": "https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2604-9.0.4.tgz.sha256",
+  "sha256": "b11e8183acad92f776b8bb5a22e1c6cb27b47246fce0f9e22342ed42bcdf2229",
+  "platform_support_url": "https://www.mongodb.com/docs/community-platform-support/",
+  "download_page": "https://www.mongodb.com/try/download/community",
+  "notes": [
+    "Official platform matrix lists MongoDB 9.0.4+ for Ubuntu 26.04.",
+    "Pinned for reproducibility, not an assertion that this is the newest security release.",
+    "The helper verifies archive bytes against this pinned official checksum before extracting or executing anything."
+  ]
+}

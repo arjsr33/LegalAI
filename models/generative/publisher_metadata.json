@@ -1,0 +1,25 @@
+{
+  "model_api_url": "https://huggingface.co/api/models/lmstudio-community/Qwen3.5-2B-GGUF",
+  "model_revision": "bb84e11355a036e28f080c7793fa6d22b7c4e344",
+  "license": "apache-2.0",
+  "model_file": {
+    "type": "file",
+    "oid": "b55fda7c30a9f3b8939bfd7eb4735bf4c75dbe62",
+    "size": 1270808032,
+    "lfs": {
+      "oid": "0bfe35afc9f05b7fac3fa04925e051ac7939a42a8a17ea11afc99701bea826cc",
+      "size": 1270808032,
+      "pointerSize": 135
+    },
+    "xetHash": "d97438bdfb705334a9ec568ec87f57f2d6929da2bccf7e61bab37ee002e75533",
+    "path": "Qwen3.5-2B-Q4_K_M.gguf"
+  },
+  "runtime_release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12810",
+  "runtime_published_at": "2026-11-27T08:11:21Z",
+  "runtime_asset": {
+    "name": "llama-b12810-bin-ubuntu-x64.tar.gz",
+    "size": 23465392,
+    "digest": "sha256:63b94be37dcc34cb4933554d4f998e9649841b23da7ffc71d1f66d63762464d7",
+    "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12810/llama-b12810-bin-ubuntu-x64.tar.gz"
+  }
+}

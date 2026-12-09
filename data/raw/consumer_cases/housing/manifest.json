@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "collection": "Indian consumer-dispute housing research corpus",
+  "purpose": "Bounded research corpus, not an outcome-prediction training set",
+  "target_count": 20,
+  "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+  "documents": [
+    {
+      "title": "Pioneer Urban Land and Infrastructure Ltd. v. Govindan Raghavan",
+      "court": "Supreme Court of India",
+      "date": "2019-04-02",
+      "source_url": "https://api.sci.gov.in/supremecourt/2018/46308/46308_2018_Judgement_02-Apr-2019.pdf",
+      "local_filename": "2019-04-02_pioneer_urban_land_and_infrastructure_ltd_v_govindan_raghavan.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund",
+        "one_sided_terms"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2018/46308/46308_2018_Judgement_02-Apr-2019.pdf",
+      "status": "downloaded",
+      "sha256": "f340103d3de2d4e6a71a67c7a606bdf66ade63d9ca02d617e99968d1146ad287",
+      "bytes": 212892,
+      "pages": 22,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Fortune Infrastructure v. Trevor D Lima",
+      "court": "Supreme Court of India",
+      "date": "2018-03-12",
+      "source_url": "https://api.sci.gov.in/supremecourt/2016/42922/42922_2016_Judgement_12-Mar-2018.pdf",
+      "local_filename": "2018-03-12_fortune_infrastructure_v_trevor_d_lima.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2016/42922/42922_2016_Judgement_12-Mar-2018.pdf",
+      "status": "downloaded",
+      "sha256": "5455a12275bad06421383a7ce034b8f29cd1cd4b4ff1a74e95b2132f7fc3c0cd",
+      "bytes": 185917,
+      "pages": 22,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Kolkata West International City Pvt. Ltd. v. Devasis Rudra",
+      "court": "Supreme Court of India",
+      "date": "2019-03-25",
+      "source_url": "https://api.sci.gov.in/supremecourt/2017/1592/1592_2017_Judgement_25-Mar-2019.pdf",
+      "local_filename": "2019-03-25_kolkata_west_international_city_pvt_ltd_v_devasis_rudra.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2017/1592/1592_2017_Judgement_25-Mar-2019.pdf",
+      "status": "downloaded",
+      "sha256": "f1a2d0e67061d6faf34e4f6d2a2692d81350f6fd45b1acfe440657ccafc248f7",
+      "bytes": 49646,
+      "pages": 7,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Imperia Structures Ltd. v. Anil Patni",
+      "court": "Supreme Court of India",
+      "date": "2020-11-02",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf",
+      "local_filename": "2020-11-02_imperia_structures_ltd_v_anil_patni.pdf",
+      "topic_tags": [
+        "consumer_forum",
+        "rera",
+        "refund"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf",
+      "status": "downloaded",
+      "sha256": "448612550d17d7bd5fd6fe891daa04b378a1bc2f698b7a6580e3eba97eb9e327",
+      "bytes": 261104,
+      "pages": 45,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Wg. Cdr. Arifur Rahman Khan and Aleya Sultana v. DLF Southern Homes Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "date": "2020-08-24",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/27240/27240_2019_33_1501_23551_Judgement_24-Aug-2020.pdf",
+      "local_filename": "2020-08-24_wg_cdr_arifur_rahman_khan_and_aleya_sultana_v_dlf_southern_homes_pvt_ltd.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "compensation"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/27240/27240_2019_33_1501_23551_Judgement_24-Aug-2020.pdf",
+      "status": "downloaded",
+      "sha256": "1fa6095791523e1a455c4915fa970b79d23dc199daf99c6cdfa4798d148a7bc6",
+      "bytes": 581723,
+      "pages": 53,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor",
+      "court": "Supreme Court of India",
+      "date": "2022-04-07",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/26982/26982_2019_2_1501_34781_Judgement_07-Apr-2022.pdf",
+      "local_filename": "2022-04-07_experion_developers_pvt_ltd_v_sushma_ashok_shiroor.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund",
+        "interest"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/26982/26982_2019_2_1501_34781_Judgement_07-Apr-2022.pdf",
+      "status": "downloaded",
+      "sha256": "e0375cdc219a3ba31bed4f694d7ed4aa28d3f05a91ed689432b988b96f614474",
+      "bytes": 296831,
+      "pages": 24,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Laureate Buildwell Pvt. Ltd. v. Charanjeet Singh",
+      "court": "Supreme Court of India",
+      "date": "2021-07-22",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/27595/27595_2019_33_1501_28766_Judgement_22-Jul-2021.pdf",
+      "local_filename": "2021-07-22_laureate_buildwell_pvt_ltd_v_charanjeet_singh.pdf",
+      "topic_tags": [
+        "refund",
+        "subsequent_purchaser"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/27595/27595_2019_33_1501_28766_Judgement_22-Jul-2021.pdf",
+      "status": "downloaded",
+      "sha256": "ca56e1dafcee2b04ffc00947082e504d06215cb4069c896633018fe1c350a701",
+      "bytes": 839245,
+      "pages": 18,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Supertech Ltd. v. Rajni Goyal",
+      "court": "Supreme Court of India",
+      "date": "2018-10-23",
+      "source_url": "https://api.sci.gov.in/supremecourt/2018/21773/21773_2018_Judgement_23-Oct-2018.pdf",
+      "local_filename": "2018-10-23_supertech_ltd_v_rajni_goyal.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "compensation"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2018/21773/21773_2018_Judgement_23-Oct-2018.pdf",
+      "status": "downloaded",
+      "sha256": "bccfd16558489bfa3026637c9cb8dcfd15c648025a9d13f36a7505615af1538f",
+      "bytes": 297862,
+      "pages": 8,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Samruddhi Co-operative Housing Society Ltd. v. Mumbai Mahalaxmi Construction Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "date": "2022-01-11",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/11334/11334_2019_34_1501_32532_Judgement_11-Jan-2022.pdf",
+      "local_filename": "2022-01-11_samruddhi_co_operative_housing_society_ltd_v_mumbai_mahalaxmi_construction_pvt_ltd.pdf",
+      "topic_tags": [
+        "occupancy_certificate",
+        "deficiency_in_service"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/11334/11334_2019_34_1501_32532_Judgement_11-Jan-2022.pdf",
+      "status": "downloaded",
+      "sha256": "55310871198ce407f7e291c59863b54e92fd4ce16e61e2ebda250cdda395a47e",
+      "bytes": 210958,
+      "pages": 18,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "NBCC India Ltd. v. Shri Ram Trivedi",
+      "court": "Supreme Court of India",
+      "date": "2021-03-08",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/38326/38326_2019_36_27_26738_Judgement_08-Mar-2021.pdf",
+      "local_filename": "2021-03-08_nbcc_india_ltd_v_shri_ram_trivedi.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "compensation"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/38326/38326_2019_36_27_26738_Judgement_08-Mar-2021.pdf",
+      "status": "downloaded",
+      "sha256": "b15bcb36cb7c4090b42d1a88c30e1fb1e6e88b22efed74821a2fb4c5914394ef",
+      "bytes": 92517,
+      "pages": 11,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh",
+      "court": "Supreme Court of India",
+      "date": "2021-11-11",
+      "source_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+      "local_filename": "2021-11-11_newtech_promoters_and_developers_pvt_ltd_v_state_of_uttar_pradesh.pdf",
+      "topic_tags": [
+        "rera",
+        "refund",
+        "authority_jurisdiction"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2021/5013/5013_2021_14_1502_31099_Judgement_11-Nov-2021.pdf",
+      "status": "downloaded",
+      "sha256": "97fae3c84faa171aaa83eb503f26f760a0e31a93d307d643854f4e298135b832",
+      "bytes": 572767,
+      "pages": 93,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "DLF Homes Panchkula Pvt. Ltd. v. D. S. Dhanda",
+      "court": "Supreme Court of India",
+      "date": "2019-05-10",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/3495/3495_2019_Judgement_10-May-2019.pdf",
+      "local_filename": "2019-05-10_dlf_homes_panchkula_pvt_ltd_v_d_s_dhanda.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "compensation"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/3495/3495_2019_Judgement_10-May-2019.pdf",
+      "status": "downloaded",
+      "sha256": "eb0431ce7da4bbe453fa55d53413f242be81322628560b5644cdb8404eba86f3",
+      "bytes": 110605,
+      "pages": 15,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Ireo Grace Realtech Pvt. Ltd. v. Abhishek Khanna",
+      "court": "Supreme Court of India",
+      "date": "2021-01-11",
+      "source_url": "https://api.sci.gov.in/supremecourt/2019/23235/23235_2019_38_1501_25365_Judgement_11-Jan-2021.pdf",
+      "local_filename": "2021-01-11_ireo_grace_realtech_pvt_ltd_v_abhishek_khanna.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund",
+        "one_sided_terms"
+      ],
+      "retrieved_at_utc": "2026-11-24T02:23:05.979105+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2019/23235/23235_2019_38_1501_25365_Judgement_11-Jan-2021.pdf",
+      "status": "downloaded",
+      "sha256": "75b60d8ae2ceb421c4ac820db84f414a70c95b05a74d89ce0e574e58bb0d0a71",
+      "bytes": 543119,
+      "pages": 55,
+      "verification": "PDF parsed; first two pages extracted for title verification"
+    },
+    {
+      "title": "Neena Aneja v. Jai Prakash Associates Ltd.",
+      "court": "Supreme Court of India",
+      "date": "2021-03-16",
+      "source_url": "https://api.sci.gov.in/supremecourt/2020/24527/24527_2020_36_1501_26993_Judgement_16-Mar-2021.pdf",
+      "local_filename": "2021-03-16_neena_aneja_v_jai_prakash_associates_ltd.pdf",
+      "topic_tags": [
+        "housing",
+        "consumer_forum",
+        "transitional_jurisdiction"
+      ],
+      "retrieved_at_utc": "2026-11-24T19:54:43.992930+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2020/24527/24527_2020_36_1501_26993_Judgement_16-Mar-2021.pdf",
+      "status": "downloaded",
+      "bytes": 589998,
+      "sha256": "349e8207ac550d08c21104d8f652be094cbf7c5542052843ef8870443bc777b9",
+      "pages": 81,
+      "verification": "PDF parsed and first two pages inspected for title"
+    },
+    {
+      "title": "Debashis Sinha v. R. N. R. Enterprise",
+      "court": "Supreme Court of India",
+      "date": "2023-02-09",
+      "source_url": "https://api.sci.gov.in/supremecourt/2020/20174/20174_2020_14_3_41701_Judgement_09-Feb-2023.pdf",
+      "local_filename": "2023-02-09_debashis_sinha_v_r_n_r_enterprise.pdf",
+      "topic_tags": [
+        "housing",
+        "amenities",
+        "deficiency_in_service"
+      ],
+      "retrieved_at_utc": "2026-11-24T19:54:43.992930+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2020/20174/20174_2020_14_3_41701_Judgement_09-Feb-2023.pdf",
+      "status": "downloaded",
+      "bytes": 67936,
+      "sha256": "77a0828b26aa812f5e4ebedf5208e90beb67a49f630eab9f18f2d63ba88fcb91",
+      "pages": 13,
+      "verification": "PDF parsed and first two pages inspected for title"
+    },
+    {
+      "title": "Dharmendra Sharma v. Agra Development Authority",
+      "court": "Supreme Court of India",
+      "date": "2024-09-06",
+      "source_url": "https://api.sci.gov.in/supremecourt/2023/49676/49676_2023_7_1503_55375_Judgement_06-Sep-2024.pdf",
+      "local_filename": "2024-09-06_dharmendra_sharma_v_agra_development_authority.pdf",
+      "topic_tags": [
+        "housing",
+        "deficiency_in_service",
+        "refund"
+      ],
+      "retrieved_at_utc": "2026-11-24T19:54:43.992930+00:00",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      },
+      "http_status": 200,
+      "final_url": "https://api.sci.gov.in/supremecourt/2023/49676/49676_2023_7_1503_55375_Judgement_06-Sep-2024.pdf",
+      "status": "downloaded",
+      "bytes": 236631,
+      "sha256": "b54aeb32beaf0d2875cbba7c58ed421d10f6b1ef3d266ae78ba40a02fc813779",
+      "pages": 19,
+      "verification": "PDF parsed and first two pages inspected for title"
+    },
+    {
+      "title": "Suneja Towers Private Ltd. v. Anita Merchant",
+      "court": "Supreme Court of India",
+      "date": "2023-04-18",
+      "source_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+      "final_url": "https://api.sci.gov.in/supremecourt/2022/12560/12560_2022_6_1502_43671_Judgement_18-Apr-2023.pdf",
+      "local_filename": "2023-04-18_suneja_towers_private_ltd_v_anita_merchant.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "refund",
+        "interest"
+      ],
+      "retrieved_at_utc": "2026-11-24T19:55:44.603077+00:00",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 544508,
+      "sha256": "b37a1bd8ddbf2c5ece1774f83a50c61abd34bd190d715d18eeece8764b56f5fb",
+      "pages": 70,
+      "verification": "First two pages inspected for title, consumer-dispute relevance, and judgment date.",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      }
+    },
+    {
+      "title": "Rajnesh Sharma v. Business Park Town Planners Ltd.",
+      "court": "Supreme Court of India",
+      "date": "2025-09-24",
+      "source_url": "https://api.sci.gov.in/supremecourt/2023/17752/17752_2023_9_1501_64519_Judgement_24-Sep-2025.pdf",
+      "final_url": "https://api.sci.gov.in/supremecourt/2023/17752/17752_2023_9_1501_64519_Judgement_24-Sep-2025.pdf",
+      "local_filename": "2025-09-24_rajnesh_sharma_v_business_park_town_planners_ltd.pdf",
+      "topic_tags": [
+        "delayed_possession",
+        "plot_allotment",
+        "compensation"
+      ],
+      "retrieved_at_utc": "2026-11-24T19:55:44.603077+00:00",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 327776,
+      "sha256": "d9be971191cef92dbf620bb6599942697f6bf03b3921b2dbc34d7d85d1f56cd8",
+      "pages": 15,
+      "verification": "First two pages inspected for title, consumer-dispute relevance, and judgment date.",
+      "terms_availability": {
+        "availability": "Public official PDF; no credentials or acceptance required",
+        "policy_url": "https://www.sci.gov.in/website-policies/",
+        "document_specific_open_license": null,
+        "policy_checked_at_utc": "2026-11-24T19:55:44.603077+00:00",
+        "note": "General website copyright policy permits reproduction with prominent source acknowledgement, prohibits misleading/objectionable/derogatory use and excludes identified third-party copyrighted material. No document-specific open licence or unrestricted ML-training rights asserted."
+      }
+    }
+  ],
+  "downloaded_count": 18,
+  "shortfall_note": "18 source-checked official Supreme Court judgments retained against an approximate target of 20. Collection stopped without adding weakly related cases or duplicate orders.",
+  "scope_note": "Bounded housing/builder consumer-dispute research collection, including related RERA and forum-jurisdiction decisions. Not a comprehensive corpus and not outcome-prediction labels."
+}

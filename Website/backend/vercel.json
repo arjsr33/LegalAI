@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "express",
+  "installCommand": "npm ci --prefix ../..",
+  "functions": {
+    "app.mjs": { "maxDuration": 300 }
+  }
+}

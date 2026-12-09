@@ -1,0 +1,5 @@
+# Systemd drop-in template for running the verified v3 GGUF LoRA on top of
+# Qwen3.5-4B-Q4_K_M.gguf via llama-server --lora (VPS loopback only).
+[Service]
+ExecStart=
+ExecStart=/usr/bin/python3 scripts/start_llm.py --model 4b --port 8081 --context 4096 --threads 2 --ubatch 64 --alias qwen3.5-4b-v3-lora --lora models/generative/adapters/bharat_legal_v3_lora_f16.gguf --lora-sha256 acfe024515480eb2dc51ee9ecfee7124a68f9d9b3a32b29dc40140d401252a60

@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-11-24T20:03:05.701201+00:00",
+  "purpose": "Raw data for a local Indian consumer-dispute research prototype",
+  "collections": {
+    "housing": {
+      "purpose": "curated_judgment_retrieval_corpus",
+      "manifest": "data/raw/consumer_cases/housing/manifest.json",
+      "verified_documents": 18,
+      "pages": 589,
+      "bytes": 6022035,
+      "outcome_training_labels_supplied": false
+    },
+    "goods_warranty": {
+      "purpose": "curated_judgment_retrieval_corpus",
+      "manifest": "data/raw/consumer_cases/goods_warranty/source_manifest.json",
+      "verified_documents": 14,
+      "pages": 194,
+      "bytes": 5661592,
+      "outcome_training_labels_supplied": false
+    },
+    "insurance": {
+      "purpose": "curated_judgment_retrieval_corpus",
+      "manifest": "data/raw/consumer_cases/insurance/source_manifest.json",
+      "verified_documents": 20,
+      "pages": 368,
+      "bytes": 6520937,
+      "outcome_training_labels_supplied": false
+    },
+    "statutes": {
+      "purpose": "statutory_reference",
+      "manifest": "data/raw/statutes/manifest.json",
+      "verified_documents": 3,
+      "pages": 103,
+      "bytes": 1304311,
+      "outcome_training_labels_supplied": false
+    }
+  },
+  "errors": [],
+  "training_dataset": {
+    "name": "opennyaiorg/InRhetoricalRoles",
+    "manifest": "data/raw/build/source_manifest.json",
+    "purpose": "supervised_rhetorical_role_classification",
+    "judgments": 327,
+    "labelled_spans": 36034,
+    "roles": [
+      "ANALYSIS",
+      "ARG_PETITIONER",
+      "ARG_RESPONDENT",
+      "FAC",
+      "ISSUE",
+      "NONE",
+      "PREAMBLE",
+      "PRE_NOT_RELIED",
+      "PRE_RELIED",
+      "RATIO",
+      "RLC",
+      "RPC",
+      "STA"
+    ],
+    "all_publisher_checksums_verified": true,
+    "quality_warnings": [
+      "Source annotations contain text/offset inconsistencies; inspect the recorded spans before preprocessing. Raw files remain unchanged.",
+      "Repeated judgment texts exist within a split; annotation versions may differ. Choose and record a deduplication policy before training."
+    ],
+    "cross_split_duplicate_text_counts": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    },
+    "license_note": "Metadata differs from original authors' explicit dataset terms; retain both and clarify before redistribution."
+  },
+  "total_data_file_bytes": 43827676,
+  "status": "verified_with_documented_source_quality_warnings",
+  "coverage_note": "Selected judgments support prototype research and evaluation. The collection is not exhaustive and supplies no expert legal-outcome labels."
+}

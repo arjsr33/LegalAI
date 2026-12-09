@@ -1,0 +1,3 @@
+# Optional isolated Parquet reader; do not install into the frozen ML environment.
+# .venv/bin/python -m pip install --only-binary=:all: --no-deps --target .cache/metadata-python --cache-dir .cache/pip -r requirements-metadata.txt
+pyarrow==26.0.1

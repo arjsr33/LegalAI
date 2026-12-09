@@ -1,0 +1,10 @@
+{
+  "retrieved_at_utc": "2026-11-27T15:53:19.539831+00:00",
+  "original_model": "Qwen/Qwen3.5-4B",
+  "original_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "license_url": "https://huggingface.co/Qwen/Qwen3.5-4B/raw/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/LICENSE",
+  "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+  "candidate_model_download_status_local": "not_downloaded_on_laptop",
+  "candidate_model_download_status_vps": "verified; see reports/generative/vps_qwen4b_source_manifest.json",
+  "scope": "Publisher metadata and licence only; model is a candidate, not promoted and not legally fine-tuned by this project."
+}

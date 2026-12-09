@@ -1,0 +1,18 @@
+[Unit]
+Description=Bharat Legal AI private MongoDB workspace
+PartOf=bharat-legal.target
+
+[Service]
+Type=exec
+WorkingDirectory=%h/bharat-legal-ai
+ExecStartPre=/usr/bin/install -d -m 0700 %h/.local/share/bharat-legal-ai/mongodb
+ExecStart=%h/.local/opt/bharat-legal-ai/mongodb-9.0.4/bin/mongod --bind_ip 127.0.0.1 --port 27018 --dbpath %h/.local/share/bharat-legal-ai/mongodb --wiredTigerCacheSizeGB 0.25 --quiet
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=90
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=bharat-legal.target

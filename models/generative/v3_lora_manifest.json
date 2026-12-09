@@ -1,0 +1,45 @@
+{
+  "manifest_version": "consumer_evidence_selection_v3_lora_manifest_v1",
+  "created_at_utc": "2026-12-08T02:32:00+00:00",
+  "status": "active_production_preview",
+  "purpose": "v3 evidence-selection LoRA adapter on top of pinned Qwen/Qwen3.5-4B GGUF (loopback only); server renders all displayed quotations from exact UTF-8 source intervals.",
+  "protocol": "consumer_evidence_selection_v3",
+  "source_model": "Qwen/Qwen3.5-4B",
+  "model_repo": "lmstudio-community/Qwen3.5-4B-GGUF",
+  "revision": "f9f88ac3e234be915e23811a6d28ea287bdb927e",
+  "model_file": "models/generative/candidates/qwen3.5-4b/Qwen3.5-4B-Q4_K_M.gguf",
+  "bytes": 2707513696,
+  "sha256": "25082a7dd3776cc3c741c6347d3bd04523f05796607b3fbc32fa3a25dfa1418c",
+  "quantization": "Q4_K_M",
+  "license": "Apache-2.0",
+  "text_only": true,
+  "lora": {
+    "experiment": "consumer_selection_v3_stage3c_4b_lora_v1",
+    "checkpoint": "adapter-epoch-4",
+    "optimizer_step": 92,
+    "rank": 16,
+    "alpha": 32.0,
+    "outtype": "f16",
+    "tensor_pairs": 128,
+    "total_tensors": 256,
+    "file": "models/generative/adapters/bharat_legal_v3_lora_f16.gguf",
+    "bytes": 42484960,
+    "sha256": "acfe024515480eb2dc51ee9ecfee7124a68f9d9b3a32b29dc40140d401252a60",
+    "source_safetensors_sha256": "02d7b2b58668133fda97b88d89233db63a2d9fd4109d78bc24456f48de2a2116"
+  },
+  "runtime": {
+    "name": "llama.cpp",
+    "release": "b12810",
+    "server_binary": "models/generative/runtime/llama-b12810/llama-server"
+  },
+  "server": {
+    "base_url": "http://127.0.0.1:8081/v1",
+    "model_alias": "qwen3.5-4b-v3-lora",
+    "context_tokens": 4096,
+    "cpu_threads": 2,
+    "batch_threads": 2,
+    "parallel_requests": 1,
+    "gpu_layers": 0,
+    "enable_thinking": false
+  }
+}

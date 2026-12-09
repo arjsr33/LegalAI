@@ -1,0 +1,44 @@
+[
+  {
+    "type": "directory",
+    "oid": "f52965e3c6ad3990875779c9e66d462c6a513437",
+    "size": 0,
+    "path": "data"
+  },
+  {
+    "type": "file",
+    "oid": "6d627599ec9ade70fc6ff526967501bc03cc5876",
+    "size": 2354,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "4b24bfab7b5505b30682b5589937b954837c247d",
+    "size": 2555,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "c17038a10aee6a3c53047b484efb2ae1ffb35f4a",
+    "size": 1904536,
+    "path": "dev.json"
+  },
+  {
+    "type": "file",
+    "oid": "172bdbca001fa6854cf67b663145cfff3807eaed",
+    "size": 2820551,
+    "path": "test.json"
+  },
+  {
+    "type": "file",
+    "oid": "5162f5fe335fbe976252356a5e8c8da21d5e2a14",
+    "size": 19593714,
+    "lfs": {
+      "oid": "****************************************************************",
+      "size": 19593714,
+      "pointerSize": 133
+    },
+    "xetHash": "****************************************************************",
+    "path": "train.json"
+  }
+]

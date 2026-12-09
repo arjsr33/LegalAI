@@ -1,0 +1,42 @@
+{
+  "installed_at_utc": "2026-11-27T09:52:23.636754+00:00",
+  "status": "downloaded_and_checksum_verified",
+  "purpose": "Optional pretrained explanation layer; independently trained rhetorical-role classifier remains separate",
+  "source_model": "Qwen/Qwen3.5-2B",
+  "model_repo": "lmstudio-community/Qwen3.5-2B-GGUF",
+  "revision": "bb84e11355a036e28f080c7793fa6d22b7c4e344",
+  "model_file": "models/generative/Qwen3.5-2B-Q4_K_M.gguf",
+  "bytes": 1270808032,
+  "sha256": "0bfe35afc9f05b7fac3fa04925e051ac7939a42a8a17ea11afc99701bea826cc",
+  "quantization": "Q4_K_M",
+  "license": "Apache-2.0",
+  "text_only": true,
+  "model_url": "https://huggingface.co/lmstudio-community/Qwen3.5-2B-GGUF/resolve/bb84e11355a036e28f080c7793fa6d22b7c4e344/Qwen3.5-2B-Q4_K_M.gguf",
+  "model_card_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
+  "quantizer_card_url": "https://huggingface.co/lmstudio-community/Qwen3.5-2B-GGUF",
+  "runtime": {
+    "name": "llama.cpp",
+    "release": "b12810",
+    "version_output": "version: 1.1.0-dev (build 12810, commit ca123ba76)\nbuilt with GNU 11.4.0 for Linux x86_64",
+    "license": "MIT",
+    "archive_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12810/llama-b12810-bin-ubuntu-x64.tar.gz",
+    "archive_bytes": 23465392,
+    "archive_sha256": "63b94be37dcc34cb4933554d4f998e9649841b23da7ffc71d1f66d63762464d7",
+    "server_binary": "models/generative/runtime/llama-b12810/llama-server"
+  },
+  "server": {
+    "base_url": "http://127.0.0.1:8081/v1",
+    "model_alias": "qwen3.5-2b-local",
+    "context_tokens": 6144,
+    "cpu_threads": 2,
+    "batch_threads": 2,
+    "parallel_requests": 1,
+    "gpu_layers": 0,
+    "enable_thinking": false
+  },
+  "limitations": [
+    "Pretrained model; not trained or validated as a source of Indian legal advice.",
+    "Generated explanations need source grounding and human review.",
+    "No vision projector is downloaded; use extracted text, not image prompts."
+  ]
+}
