@@ -97,7 +97,15 @@ export async function createApp({ db, pythonBaseUrl = 'http://127.0.0.1:8000', s
     response.json({ ...stats, ...edits, persistence: 'MongoDB', gateway: 'Express' });
   });
   app.get('/api/model', async (request, response) => response.json({ ...(await pythonJson('/api/model')),
-    services: { website: 'React and Tailwind CSS', gateway: 'Express with Helmet', persistence: 'MongoDB', evidence_index: 'Read-only SQLite FTS5', classifier: 'Local CPU role_v2' } }));
+    services: {
+      website: 'React 19 and Tailwind CSS v4',
+      gateway: 'Express with Helmet',
+      authentication: 'MongoDB Atlas · bcrypt (cost 12) · HS256 JWT',
+      persistence: 'MongoDB',
+      evidence_index: 'Read-only SQLite FTS5 + all-MiniLM-L6-v2 ONNX',
+      classifier: 'Local CPU role_v2 (LinearSVC)',
+      generative: 'Qwen3.5-4B (Q4_K_M) + v3 LoRA via llama.cpp b12810',
+    } }));
   app.get('/api/search', async (request, response) => {
     const query = new URLSearchParams(new URL(request.originalUrl, 'http://local').search);
     const role = query.get('role');

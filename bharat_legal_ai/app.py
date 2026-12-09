@@ -601,10 +601,22 @@ def create_app(database_path=None, project_root=ROOT):
     @app.get("/api/model")
     def model_information():
         metrics = {}
-        for key, relative in (("v2", "reports/role_v2/summary.json"), ("baseline", "reports/baseline/test_results.json")):
+        for key, relative in (
+            ("v2", "reports/role_v2/summary.json"),
+            ("baseline", "reports/baseline/test_results.json"),
+            ("generative_v3", "reports/generative/v3_lora_summary.json"),
+        ):
             path = project_root / relative
             metrics[key] = json.loads(path.read_text()) if path.exists() else None
-        return {"name": manager.info()["name"], "model": manager.info(), "registry": manager.registry(), "reports": metrics, "roles": list(ROLES)}
+        return {
+            "name": manager.info()["name"],
+            "model": manager.info(),
+            "registry": manager.registry(),
+            "reports": metrics,
+            "roles": list(ROLES),
+            "answer_protocol": answer_protocol,
+            "two_stage_synthesis": synthesis_enabled,
+        }
 
     frontend = project_root / "frontend"
     if frontend.is_dir():

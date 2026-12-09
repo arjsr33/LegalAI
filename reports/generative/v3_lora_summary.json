@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "model_id": "Qwen/Qwen3.5-4B",
+  "adapter_name": "bharat_legal_v3_lora_f16.gguf",
+  "model_alias": "qwen3.5-4b-v3-lora",
+  "protocol": "consumer_evidence_selection_v3",
+  "training": {
+    "hardware": "NVIDIA A100-SXM4-80GB (bfloat16)",
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "trainable_parameters": 21233664,
+    "total_parameters": 4226984960,
+    "train_examples": 90,
+    "dev_examples": 17,
+    "selected_epoch": 4,
+    "selected_step": 92
+  },
+  "v6_fresh_gate": {
+    "passed": true,
+    "passed_checks": 7,
+    "total_checks": 7,
+    "unseen_judgments": 6,
+    "total_questions": 18,
+    "candidate_acceptable": 17,
+    "base_acceptable": 3,
+    "candidate_substantive_acceptable": 14,
+    "base_substantive_acceptable": 0,
+    "substantive_total": 15,
+    "candidate_abstention_acceptable": 3,
+    "abstention_total": 3,
+    "candidate_unacceptable": 0,
+    "candidate_material_unsupported_claims": 0,
+    "candidate_mechanical_pass": 18,
+    "candidate_outside_collection_pass": 3,
+    "base_outside_collection_pass": 0,
+    "outside_collection_total": 3,
+    "reviewer": "Arjun K",
+    "review_date": "2026-12-09",
+    "decision": "Approved"
+  },
+  "llamacpp_parity": {
+    "runtime": "llama.cpp b12810",
+    "quantization": "Q4_K_M",
+    "lora_tensors_loaded": 256,
+    "lora_bytes": 42484960,
+    "dev_total": 17,
+    "dev_mechanical_pass": 17,
+    "dev_route_matches_pytorch_bf16": 17,
+    "dev_route_matches_gold": 17,
+    "dev_draft_mean_jaccard_vs_pytorch": 0.8571
+  }
+}
