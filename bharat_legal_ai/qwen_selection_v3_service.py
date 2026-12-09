@@ -1,8 +1,15 @@
-"""Production service adapter for consumer_evidence_selection_v3 over llama.cpp."""
+"""Production service adapter for consumer_evidence_selection_v3 over llama.cpp.
+
+Stage 1 uses the fine-tuned v3 LoRA adapter (SelectionPlanJSON) to route scope
+(draft / insufficient_evidence / outside_collection) and select exact UTF-8
+verified passages. Stage 2 synthesizes natural, source-cited legal prose
+grounded strictly in those LoRA-selected passages.
+"""
 from __future__ import annotations
 
 import re
 
+from .answer_checks import check_answer
 from .consumer_evidence_selection import SelectionError
 from .consumer_evidence_selection_v3 import (
     PROTOCOL,
@@ -15,6 +22,46 @@ from .grounded_protocol import DraftProtocolError
 
 
 MAX_EXCERPTS = 8
+
+_DRAFT_SYNTHESIS_SYSTEM = (
+    "You are Bharat Legal AI, a concise and accurate Indian consumer-law research assistant. "
+    "Write a clear, natural, readable answer to the user's question in 2 to 4 short paragraphs "
+    "(or brief bullet points when listing distinct holdings or conditions) based STRICTLY on "
+    "the verified source excerpts supplied below.\n"
+    "Rules:\n"
+    "1. Directly answer the user's question in plain language — explain what the court held or "
+    "what the statute provides and how it applies. Do NOT just copy-paste raw quotes.\n"
+    "2. Place the exact inline citation marker like [S1] or [S2] immediately after every legal "
+    "point, holding, or statutory rule drawn from that source.\n"
+    "3. Use ONLY the citation IDs provided in the supplied excerpts (such as [S1], [S2]). Never "
+    "invent a case name, section number, statute, date, amount, or non-source bracketed label "
+    "like [Points] or [Note].\n"
+    "4. Preserve material conditions, exceptions, negations (not, cannot, unless), and "
+    "distinctions between a party's argument and the court's holding.\n"
+    "5. If records to verify are listed, close with one brief sentence noting the key case-specific "
+    "facts or documents a reader should check. Use plain text or **bold** only (no single-asterisk "
+    "*italics*). Do not promise legal victory or output JSON. /no_think"
+)
+
+_INSUFFICIENT_SYNTHESIS_SYSTEM = (
+    "You are Bharat Legal AI, a concise and accurate Indian consumer-law research assistant. "
+    "The supplied facts and sources are NOT sufficient to decide the user's personal claim or "
+    "entitlement to relief.\n"
+    "Write a clear, helpful 2-paragraph response:\n"
+    "1. Directly explain why a definite conclusion cannot be given without the specific facts "
+    "and records of the dispute, and clearly list the key records or facts that need to be verified.\n"
+    "2. If historical background excerpts [S#] are supplied below, briefly explain what those "
+    "decisions or provisions establish as general legal context (citing [S#] inline) while making "
+    "clear they do not automatically decide the user's specific dispute.\n"
+    "Base every legal statement strictly on the supplied excerpts. Use ONLY [S#] citation markers "
+    "(never invent tags like [Points]). Use plain text or **bold** only (no single-asterisk *italics*). "
+    "Never invent case names, section numbers, or rules. Do not output JSON. /no_think"
+)
+
+_THINK_BLOCK_RE = re.compile(r"<think>.*?</think>", re.DOTALL)
+_OUTER_FENCE_RE = re.compile(r"^```(?:markdown|md|text)?\s*\n(.*?)\n```\s*$", re.DOTALL | re.IGNORECASE)
+_STRAY_TAG_RE = re.compile(r"[ \t]*\[(?:Points?|Notes?|Review|Context|Summary|Source)\][ \t]*(?=[.,;:\r\n]|$)", re.IGNORECASE)
+_SINGLE_ITALIC_RE = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
 
 
 def prepare(question, candidates):
@@ -65,8 +112,8 @@ def prepare(question, candidates):
     return sources, source_input, messages, schema
 
 
-def render(raw, sources, source_input):
-    """Validate SelectionPlanJSON strictly and render exact UTF-8 server-copied passages."""
+def extract_selection(raw, sources, source_input):
+    """Validate Stage 1 SelectionPlanJSON and annotate selected sources with verified UTF-8 quotes."""
     try:
         result = render_selection_v3(raw, source_input)
     except (SelectionError, ValueError, TypeError) as error:
@@ -78,8 +125,9 @@ def render(raw, sources, source_input):
 
     lines = []
     cited_ids = []
+    selected_entries = {}
 
-    def _add_quote_block(entry):
+    def _record_entry(entry, kind):
         sid = entry["source_id"]
         src = by_id[sid]
         title = src["document"]["title"]
@@ -87,13 +135,18 @@ def render(raw, sources, source_input):
         role = entry["role"]
         if sid not in cited_ids:
             cited_ids.append(sid)
+        bucket = selected_entries.setdefault(sid, {"kind": kind, "roles": [], "quotes": []})
+        if role and role not in bucket["roles"]:
+            bucket["roles"].append(role)
+        if entry["quote"] not in bucket["quotes"]:
+            bucket["quotes"].append(entry["quote"])
         lines.append(f"**{title} · PDF page {page}** — {role} [{sid}]")
         lines.append(f"“{entry['quote']}” [{sid}]")
 
     if status == "draft":
         lines.append("## Relevant passages")
         for obs in answer["observations"]:
-            _add_quote_block(obs)
+            _record_entry(obs, "observation")
     elif status == "insufficient_evidence":
         lines.append("## Insufficient evidence for a direct conclusion")
     else:
@@ -105,13 +158,36 @@ def render(raw, sources, source_input):
     if answer.get("historical_context"):
         lines.append("## Historical context from cited proceeding (not an individual ruling)")
         for ctx in answer["historical_context"]:
-            _add_quote_block(ctx)
+            _record_entry(ctx, "historical_context")
             lines.append(f"*{ctx['scope']}*")
 
-    if answer.get("review_topics"):
+    review_topics = answer.get("review_topics") or []
+    if review_topics:
         lines.append("## Records and points to verify")
-        for topic in answer["review_topics"]:
+        for topic in review_topics:
             lines.append(f"- {topic}")
+
+    annotated_sources = []
+    selected_sources = []
+    for row in sources:
+        sid = row["citation"]
+        picked = selected_entries.get(sid)
+        if picked:
+            enriched = {
+                **row,
+                "selected_by_model": True,
+                "selection_kind": picked["kind"],
+                "selected_role": "; ".join(picked["roles"]),
+                "selected_quotes": picked["quotes"],
+            }
+            selected_sources.append(enriched)
+        else:
+            enriched = {**row, "selected_by_model": False}
+        annotated_sources.append(enriched)
+
+    # Order selected_sources in the LoRA's chosen citation order
+    order_index = {sid: idx for idx, sid in enumerate(cited_ids)}
+    selected_sources.sort(key=lambda row: order_index.get(row["citation"], 999))
 
     checked = {
         "identifiers_valid": bool(cited_ids) if status == "draft" else True,
@@ -126,4 +202,104 @@ def render(raw, sources, source_input):
         "status": status,
         "scope": "Server-copied exact UTF-8 source intervals under consumer_evidence_selection_v3. Legal applicability requires review.",
     }
-    return "\n\n".join(lines), checked, status
+    return {
+        "status": status,
+        "annotated_sources": annotated_sources,
+        "selected_sources": selected_sources,
+        "review_topics": review_topics,
+        "not_established": answer["not_established"],
+        "fallback_markdown": "\n\n".join(lines),
+        "fallback_checked": checked,
+    }
+
+
+def render(raw, sources, source_input):
+    """Validate SelectionPlanJSON strictly and render exact UTF-8 server-copied passages."""
+    extracted = extract_selection(raw, sources, source_input)
+    return extracted["fallback_markdown"], extracted["fallback_checked"], extracted["status"]
+
+
+def render_outside_collection():
+    """Clear natural-language scope explanation for non-consumer questions."""
+    return (
+        "This question falls outside Bharat Legal AI's current collection, which covers Indian "
+        "consumer disputes involving **housing & builders**, **defective goods & warranties**, "
+        "and **insurance claims** (based on 52 Supreme Court judgments and 3 dated consumer/housing statutes).\n\n"
+        "Because this collection does not contain legal authorities governing your topic, I cannot "
+        "provide a source-grounded answer here. Try asking about a consumer dispute in housing, "
+        "goods/warranties, or insurance claims."
+    )
+
+
+def build_synthesis_messages(question, status, selected_sources, review_topics):
+    """Build Stage 2 prose synthesis messages grounded strictly in LoRA-selected excerpts."""
+    if status == "outside_collection":
+        return None
+    system = _DRAFT_SYNTHESIS_SYSTEM if status == "draft" else _INSUFFICIENT_SYNTHESIS_SYSTEM
+    parts = [f"User question: {question.strip()}"]
+    if selected_sources:
+        parts.append("\nVerified source excerpts selected for this answer:")
+        for src in selected_sources:
+            doc = src["document"]
+            meta = [f"{doc.get('title') or src['document_id']}"]
+            if doc.get("date"):
+                meta.append(str(doc["date"]))
+            meta.append(f"PDF page {src['page_number']}")
+            if src.get("section_number"):
+                meta.append(f"Section {src['section_number']}")
+            if src.get("selected_role"):
+                meta.append(src["selected_role"])
+            header = f"[{src['citation']}] " + " · ".join(meta)
+            quotes = src.get("selected_quotes") or [src["context_excerpt"]]
+            body = " ".join(" ".join(q.split()) for q in quotes)
+            parts.append(f"{header}\n{body}")
+    else:
+        parts.append("\nNo case excerpts directly resolve this dispute.")
+    if review_topics:
+        parts.append("\nPoints / records that still need verification:")
+        for topic in review_topics:
+            parts.append(f"- {topic}")
+    return [
+        {"role": "system", "content": system},
+        {"role": "user", "content": "\n".join(parts)},
+    ]
+
+
+def clean_prose(text):
+    cleaned = _THINK_BLOCK_RE.sub("", text or "").strip()
+    fence = _OUTER_FENCE_RE.match(cleaned)
+    if fence:
+        cleaned = fence.group(1).strip()
+    cleaned = _STRAY_TAG_RE.sub("", cleaned)
+    cleaned = _SINGLE_ITALIC_RE.sub(r"\1", cleaned)
+    return cleaned.strip()
+
+
+def validate_synthesized_prose(raw_prose, selected_sources, status, fallback_markdown, fallback_checked):
+    """Verify Stage 2 prose cites only selected source IDs and anchors any section numbers."""
+    cleaned = clean_prose(raw_prose)
+    if len(cleaned) < 40:
+        return fallback_markdown, fallback_checked, True
+    if cleaned.startswith("{") and cleaned.endswith("}"):
+        return fallback_markdown, fallback_checked, True
+
+    checked = check_answer(cleaned, selected_sources)
+    if status == "draft":
+        if (not checked["identifiers_valid"]
+                or checked["section_numbers_anchored"] is False
+                or not checked["cited_identifiers"]):
+            return fallback_markdown, fallback_checked, True
+    elif status == "insufficient_evidence":
+        if checked["section_numbers_anchored"] is False:
+            return fallback_markdown, fallback_checked, True
+        if checked["cited_identifiers"] and not checked["identifiers_valid"]:
+            return fallback_markdown, fallback_checked, True
+
+    merged = {
+        **checked,
+        "verified_spans_count": fallback_checked["verified_spans_count"],
+        "status": status,
+        "synthesized": True,
+        "scope": "Qwen3.5-4B answer synthesized strictly from v3 LoRA-selected source passages. Inspect the linked original sources below.",
+    }
+    return cleaned, merged, False

@@ -1,0 +1,27 @@
+{
+  "objective": "Improve CPU rhetorical-role classification while preserving the completed baseline experiment",
+  "selection_data": "Official development split: 30 judgments, including both supplied annotation versions",
+  "raw_training_judgments": 247,
+  "clean_training_judgments": 242,
+  "clean_training_spans": 28010,
+  "baseline_dev_macro_f1": 0.43854539019574346,
+  "baseline_test_status": "Already inspected; any v2 comparison on these 50 judgments is exploratory",
+  "features": ["words", "words_structure", "words_context", "words_context_structure", "words_char_structure", "words_char_context_structure"],
+  "stage_1": "Six feature ablations: ordinary LinearSVC C=1, random_state=42, same train/dev rows",
+  "stage_2": "Two strongest feature families: balanced weights at C=1 and ordinary weights at C=0.25 and C=4; one LogisticRegression lbfgs C=1 comparison on the best family",
+  "classifier_fit_budget": 19,
+  "decoder": {
+    "method": "Optional train-only smoothed Markov sequence decoding of classifier decision scores",
+    "transition_weights": [0.0, 0.15, 0.35, 0.6],
+    "score_temperatures": [0.5, 1.0, 2.0],
+    "nonzero_decoder_comparison_budget": 9,
+    "training_labels_used_for": "Start, transition, end count estimation only",
+    "inference_inputs": "Passage text, neighboring text, offsets, position, classifier scores; never neighboring gold labels"
+  },
+  "robustness_check": "Fixed 3-fold StratifiedGroupKFold on cleaned training judgments, random_state=42, comparing baseline and selected v2; refit vocabularies and transitions within every fold; internal robustness evidence, not fresh independent final testing",
+  "stopping_rule": "Complete the bounded round. Promote only if development macro-F1 improves by at least 0.01 and grouped-fold evidence supports improvement without an unexplained large degradation in supported important roles. If results do not support promotion, preserve baseline and document the failure; do not enlarge the grid indefinitely.",
+  "test_policy": "Select features, hyperparameters and decoder on development only; freeze selection before one optional exploratory reused-test comparison. Never choose or retune based on that reused test result.",
+  "source_quality_policy": "Preserve raw files. Group context by split, document and annotation version; sort offsets; collapse identical intervals for context and decoding, broadcasting predictions back to all official scoring rows. Retain and report the known dev conflicting labels and text/offset mismatch.",
+  "external_models_required": false,
+  "new_labelled_data_required_for": "A genuinely fresh, independently labelled final evaluation if stronger generalization claims are desired"
+}

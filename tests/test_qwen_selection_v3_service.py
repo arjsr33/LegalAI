@@ -86,6 +86,16 @@ class QwenSelectionV3ServiceTests(unittest.TestCase):
         self.assertEqual(st_out, "outside_collection")
         self.assertIn("Outside collection scope", md_out)
 
+    def test_clean_prose_strips_non_source_tags_and_italics(self):
+        raw = "<think>drafting</think>\n[Points]\nIn *Beta Homes v. Kiran*, the court ordered a refund [S1] and **9% interest** [Note]."
+        cleaned = qwen_selection_v3_service.clean_prose(raw)
+        self.assertNotIn("<think>", cleaned)
+        self.assertNotIn("[Points]", cleaned)
+        self.assertNotIn("[Note]", cleaned)
+        self.assertIn("In Beta Homes v. Kiran,", cleaned)
+        self.assertIn("**9% interest**", cleaned)
+        self.assertIn("[S1]", cleaned)
+
     def test_app_v3_protocol_enforces_lora_manifest_checksum_and_streams_exact_quotes(self):
         gen_dir = self.root / "models/generative"
         gen_dir.mkdir(parents=True)
@@ -102,13 +112,15 @@ class QwenSelectionV3ServiceTests(unittest.TestCase):
             "lora": {"file": "models/generative/bharat_legal_v3_lora_f16.gguf", "sha256": lora_sha},
         }), encoding="utf-8")
 
-        def fake_stream(messages, schema, stats):
+        def fake_stream(messages, schema, stats, *, lora_scale=None):
+            self.assertEqual(lora_scale, 1.0)
             stats.update(finish_reason="stop", stream_completed=True)
             return iter(['{"status":"draft","passages":["S1.1"],"review_topics":[]}'])
 
         env = {
             "LOCAL_LLM_PROTOCOL": qwen_selection_v3_service.PROTOCOL,
             "LOCAL_LLM_MANIFEST": "models/generative/v3_lora_manifest.json",
+            "LOCAL_LLM_SYNTHESIS": "0",
         }
         with patch.dict("os.environ", env), \
              TestClient(create_app(self.db_path, self.root)) as client, \
@@ -119,8 +131,9 @@ class QwenSelectionV3ServiceTests(unittest.TestCase):
             resp = client.post("/api/answer", json={"question": "What did Beta Homes order?"})
             self.assertEqual(resp.status_code, 200)
             events = [json.loads(ln) for ln in resp.text.splitlines()]
-            self.assertEqual([e["type"] for e in events], ["sources", "progress", "token", "done"])
-            self.assertIn("Rs. 10,00,000/-", events[2]["text"])
+            self.assertEqual([e["type"] for e in events], ["sources", "progress", "sources", "token", "done"])
+            self.assertTrue(events[2]["sources"][0]["selected_by_model"])
+            self.assertIn("Rs. 10,00,000/-", events[3]["text"])
             self.assertEqual(events[-1]["protocol"], qwen_selection_v3_service.PROTOCOL)
             self.assertTrue(events[-1]["quotations_match_excerpts"])
 
@@ -128,6 +141,76 @@ class QwenSelectionV3ServiceTests(unittest.TestCase):
             lora_file.write_bytes(b"TAMPERED")
             resp_bad = client.post("/api/answer", json={"question": "What did Beta Homes order?"})
             self.assertEqual(resp_bad.status_code, 503)
+
+    def test_app_v3_two_stage_synthesis_streams_prose_and_falls_back_on_bad_citation(self):
+        gen_dir = self.root / "models/generative"
+        gen_dir.mkdir(parents=True)
+        lora_file = gen_dir / "bharat_legal_v3_lora_f16.gguf"
+        lora_bytes = b"GGUF-FICTIONAL-TEST-LORA-BYTES"
+        lora_file.write_bytes(lora_bytes)
+        lora_sha = hashlib.sha256(lora_bytes).hexdigest()
+
+        manifest_path = gen_dir / "v3_lora_manifest.json"
+        manifest_path.write_text(json.dumps({
+            "source_model": qwen_preview.MODEL_SOURCE,
+            "sha256": qwen_preview.MODEL_SHA256,
+            "server": {"model_alias": "qwen3.5-4b-v3-lora"},
+            "lora": {"file": "models/generative/bharat_legal_v3_lora_f16.gguf", "sha256": lora_sha},
+        }), encoding="utf-8")
+
+        def fake_stage1(messages, schema, stats, *, lora_scale=None):
+            self.assertEqual(lora_scale, 1.0)
+            stats.update(finish_reason="stop", stream_completed=True)
+            return iter(['{"status":"draft","passages":["S1.1"],"review_topics":["order"]}'])
+
+        def fake_stage2_good(messages, max_tokens=450, stats=None, *, temperature=0.15, lora_scale=None):
+            self.assertEqual(lora_scale, 0.0)
+            stats.update(finish_reason="stop", stream_completed=True)
+            return iter([
+                "In Beta Homes v. Kiran, the court directed the builder to refund ",
+                "Rs. 10,00,000/- with 9% simple interest within two months [S1].",
+            ])
+
+        def fake_stage2_bad(messages, max_tokens=450, stats=None, *, temperature=0.15, lora_scale=None):
+            stats.update(finish_reason="stop", stream_completed=True)
+            return iter(["The court ordered a refund with interest under an invented citation [S99]."])
+
+        env = {
+            "LOCAL_LLM_PROTOCOL": qwen_selection_v3_service.PROTOCOL,
+            "LOCAL_LLM_MANIFEST": "models/generative/v3_lora_manifest.json",
+        }
+        with patch.dict("os.environ", env), \
+             TestClient(create_app(self.db_path, self.root)) as client, \
+             patch("bharat_legal_ai.app.qwen_preview.named_case_evidence", return_value=None), \
+             patch("bharat_legal_ai.app.choose_evidence", return_value=[self.passage]), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.stream_selection_v3", side_effect=fake_stage1), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.stream_prose", side_effect=fake_stage2_good), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.info", return_value={"available": True, "models": ["qwen3.5-4b-v3-lora"]}):
+            resp = client.post("/api/answer", json={"question": "What refund did Beta Homes order?"})
+            self.assertEqual(resp.status_code, 200)
+            events = [json.loads(ln) for ln in resp.text.splitlines()]
+            tokens = "".join(e["text"] for e in events if e["type"] == "token")
+            self.assertIn("Beta Homes v. Kiran", tokens)
+            self.assertIn("[S1]", tokens)
+            self.assertTrue(events[-1]["synthesized"])
+            self.assertTrue(events[-1]["citation_check"]["identifiers_valid"])
+            annotated = [e for e in events if e["type"] == "sources"][-1]["sources"]
+            self.assertTrue(annotated[0]["selected_by_model"])
+            self.assertIn("Rs. 10,00,000/-", annotated[0]["selected_quotes"][0])
+
+        with patch.dict("os.environ", env), \
+             TestClient(create_app(self.db_path, self.root)) as client, \
+             patch("bharat_legal_ai.app.qwen_preview.named_case_evidence", return_value=None), \
+             patch("bharat_legal_ai.app.choose_evidence", return_value=[self.passage]), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.stream_selection_v3", side_effect=fake_stage1), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.stream_prose", side_effect=fake_stage2_bad), \
+             patch("bharat_legal_ai.app.LocalAnswerModel.info", return_value={"available": True, "models": ["qwen3.5-4b-v3-lora"]}):
+            resp = client.post("/api/answer", json={"question": "What did the builder have to refund?"})
+            self.assertEqual(resp.status_code, 200)
+            events = [json.loads(ln) for ln in resp.text.splitlines()]
+            self.assertTrue(any(e["type"] == "replace" for e in events))
+            self.assertFalse(events[-1]["synthesized"])
+            self.assertTrue(events[-1]["citation_check"]["identifiers_valid"])
 
     def test_setup_llm_server_command_verifies_lora_path_and_sha256(self):
         fake_dest = self.root / "models/generative"

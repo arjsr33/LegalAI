@@ -1,0 +1,72 @@
+{
+  "version": "consumer_evidence_selection_v2_protocol_v1",
+  "recorded_date": "2026-12-06",
+  "purpose": "Evaluate repaired mechanical evidence-ID selection (v2) first on matched publisher Qwen3.5-4B versus a separately fitted evidence-selection LoRA adapter on Colab T4, then gate on 18 fresh questions from six new disjoint official case families (V5).",
+  "frozen_prior_state": {
+    "previous_step74_adapter_sha256": "d875db4be45e4e8c1f9dbc581e296278202789fb6c5c50b443c985d79d495dda",
+    "literal_wire_v1_step74_adapter_sha256": "6a9d2df309d7a145f62d3473906d6b4463391f3e0874691e7a177613b60d1db5",
+    "both_existing_adapters_remain_unpromoted": true,
+    "excluded_inspected_reserved_sets": [
+      "V2 (consumer_expansion_v2 reserved 18-case set)",
+      "V3 (consumer_literal_wire_v1 fresh 18-case set)",
+      "V4 (consumer_evidence_selection_v1 fresh 18-case set)"
+    ]
+  },
+  "controlled_change": {
+    "module": "bharat_legal_ai/consumer_evidence_selection_v2.py",
+    "protocol": "consumer_evidence_selection_v2",
+    "changes_from_v1": [
+      "Raise MAX_EXCERPT from 2400 to 6000 (matching sft_runtime.py) so verified long excerpts do not fail preparation.",
+      "Reset sticky reported-speech suppression at numbered paragraphs and deliberation transitions, and order passage inventory chronologically by document and page.",
+      "Enforce status-coupled, duplicate-free JSON plans in both llama.cpp JSON Schema (oneOf + strictly-ordered prefixItems) and PyTorch SelectionPlanJSON DFA, and preserve schema property insertion order (avoiding sort_keys=True which scrambled status behind passages in run_consumer_evidence_selection.py).",
+      "Allow optional bounded historical context_passages (0-2 verified UTF-8 source intervals with explicit non-entitlement scope) on insufficient_evidence while keeping observations strictly empty."
+    ],
+    "preserved_invariants": [
+      "Exact UTF-8 byte-offset replay from unchanged source excerpts for every displayed quote.",
+      "Strict rejection of unknown IDs, duplicate IDs, duplicate review topics, paraphrases, extra fields, and route-passage mismatches.",
+      "Zero free-text legal prose generation from the LLM.",
+      "Separate reporting of mechanical citation/schema validation and blinded semantic legal quality."
+    ]
+  },
+  "staged_gpu_experiment_plan": {
+    "stage_1_matched_publisher_4b_dev_baseline": {
+      "description": "Run unadapted publisher Qwen/Qwen3.5-4B (revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) on the 17 approved DEV cases under consumer_evidence_selection_v2 + SelectionPlanJSON with greedy decoding (seed 3407, max_new_tokens 128, chat EOS 248046). Establish the true zero-shot 4B baseline before any LoRA training.",
+      "gpu_budget": "Single T4 inference pass (~3-5 minutes), ephemeral storage, encrypted backup before release."
+    },
+    "stage_2_training_data_approval_and_coverage": {
+      "description": "Before fitting a v2 evidence-selection LoRA adapter, expand and obtain explicit maintainer approval for selection targets (status, passages, context_passages, review_topics) covering: (a) distractor/irrelevant passages (currently 0/31 in train drafts), (b) multi-document comparisons (currently 0/37 in train), (c) party submission vs lower order vs deciding-court reasoning vs operative order separation (currently only 1 submission span in train), (d) multi-clause operative remedies, (e) bounded historical context on warranted abstentions, and (f) outside_collection examples (currently 0/37 in train). Preserve strict family-level disjointness from train, dev, V2, V3, V4, and V5."
+    },
+    "stage_3_matched_lora_4b_dev_selection": {
+      "description": "Fit a separately versioned Qwen/Qwen3.5-4B LoRA adapter on the approved v2 selection training split with gradient accumulation >= 4 (effective batch >= 4), linear warmup (10% of steps) + cosine decay, lr 5e-5, rank 8, alpha 16, lora_dropout 0.05, saving full checkpoints every epoch/10 steps. Select the checkpoint by generated-answer legal rubric + exact mechanical checks on the 17 DEV cases (with token loss logged strictly as a diagnostic, never as the sole selector). Compare matched publisher 4B vs adapted 4B under the identical SelectionPlanJSON decoder."
+    },
+    "stage_4_fresh_v5_independent_acceptance_gate": {
+      "target_inventory": {
+        "families": 6,
+        "pairs": 18,
+        "substantive": 15,
+        "warranted_abstentions": 3,
+        "domains": {
+          "goods": 2,
+          "housing": 2,
+          "insurance": 2
+        }
+      },
+      "disjointness": "Freeze six brand-new official case families disjoint from all prior train, dev, held, V2, V3, and V4 families and aliases before training Stage 3.",
+      "arms": {
+        "base": "Publisher Qwen/Qwen3.5-4B under consumer_evidence_selection_v2 + SelectionPlanJSON",
+        "candidate": "Frozen Stage-3 LoRA adapter under the exact same consumer_evidence_selection_v2 + SelectionPlanJSON"
+      },
+      "acceptance_thresholds": {
+        "minimum_acceptable": 15,
+        "minimum_substantive_acceptable": 12,
+        "maximum_unacceptable": 0,
+        "maximum_material_unsupported_legal_claims": 0,
+        "required_mechanical_passes": 18,
+        "required_chat_eos": 18,
+        "candidate_must_match_or_exceed_base_acceptable": true
+      },
+      "blinding_and_custody": "Seal blinded ratings before unmasking; keep unavailable slots in denominator; keep references, ratings, and arm key in local custody.",
+      "post_gate_serving_verification": "Even after a V5 pass, verify GGUF/quantized serving parity, named-case + topic retrieval accuracy, and VPS resource/browser behavior before any maintainer-authorized promotion."
+    }
+  }
+}

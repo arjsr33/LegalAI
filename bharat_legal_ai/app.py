@@ -220,6 +220,7 @@ def create_app(database_path=None, project_root=ROOT):
         raise ValueError("Unknown local answer protocol")
     cited_preview = answer_protocol == qwen_preview.PROTOCOL
     selection_v3 = answer_protocol == qwen_selection_v3_service.PROTOCOL
+    synthesis_enabled = selection_v3 and os.environ.get("LOCAL_LLM_SYNTHESIS", "1") != "0"
     answer_cache, answer_cache_lock = OrderedDict(), threading.Lock()
     @asynccontextmanager
     async def lifespan(application):
@@ -310,6 +311,7 @@ def create_app(database_path=None, project_root=ROOT):
             if model_info.get('models') and declared_alias not in model_info['models']:
                 raise HTTPException(503, 'The running answer-model alias does not match its configured provenance manifest')
         v3_source_input = None
+        lora_active = False
         if cited_preview:
             if (not os.environ.get('LOCAL_LLM_MANIFEST') or manifest.get('source_model') != qwen_preview.MODEL_SOURCE
                     or manifest.get('sha256') != qwen_preview.MODEL_SHA256 or declared_alias != qwen_preview.MODEL_ALIAS
@@ -326,6 +328,7 @@ def create_app(database_path=None, project_root=ROOT):
                 raise HTTPException(503, 'The v3 evidence-selection service requires a verified Qwen 4B manifest and matching alias')
             lora_meta = manifest.get('lora')
             if lora_meta is not None:
+                lora_active = True
                 lora_rel = lora_meta.get('file') if isinstance(lora_meta, dict) else None
                 lora_sha = lora_meta.get('sha256') if isinstance(lora_meta, dict) else None
                 if not lora_rel or not lora_sha:
@@ -342,7 +345,8 @@ def create_app(database_path=None, project_root=ROOT):
         else:
             messages, schema = build_messages(body.question, evidence), response_schema(evidence)
         cache_key = sha256(json.dumps([body.model_dump(mode="json"), evidence, model_signature,
-                                      model_info.get('models'), answer_protocol, messages, schema], sort_keys=True).encode())
+                                      model_info.get('models'), answer_protocol, synthesis_enabled,
+                                      messages, schema], sort_keys=True).encode())
         with answer_cache_lock:
             saved = answer_cache.get(cache_key)
             if saved and time.monotonic() - saved['at'] > 1800:
@@ -351,13 +355,17 @@ def create_app(database_path=None, project_root=ROOT):
         def stream():
             def event(value):
                 return json.dumps(value, ensure_ascii=False) + "\n"
-            yield event({"type": "sources", "sources": evidence,
-                         "prompt_protocol": answer_protocol,
-                         "prompt_sha256": sha256(json.dumps(messages, ensure_ascii=False).encode()),
-                         "model_manifest_sha256": model_signature,
-                         "model_aliases": model_info.get('models', []),
-                         "response_schema_sha256": sha256(json.dumps(schema, sort_keys=True).encode()),
-                         "notice": "AI-generated research draft. Check the cited text; citation identifiers do not prove legal correctness."})
+            base_sources_event = {
+                "type": "sources",
+                "sources": saved['sources'] if saved and saved.get('sources') else evidence,
+                "prompt_protocol": answer_protocol,
+                "prompt_sha256": sha256(json.dumps(messages, ensure_ascii=False).encode()),
+                "model_manifest_sha256": model_signature,
+                "model_aliases": model_info.get('models', []),
+                "response_schema_sha256": sha256(json.dumps(schema, sort_keys=True).encode()),
+                "notice": "AI-generated research draft. Check the cited text; citation identifiers do not prove legal correctness.",
+            }
+            yield event(base_sources_event)
             if saved:
                 yield event({"type": "cache", "notice": "Reused the previous local draft for the same question and source excerpts."})
                 yield event({"type": "token", "text": saved['content']})
@@ -365,11 +373,16 @@ def create_app(database_path=None, project_root=ROOT):
                 return
             content = ""
             generation = {}
+            final_sources = evidence
             try:
                 if cited_preview:
                     tokens = answer_model.stream_selection(messages, schema, stats=generation)
                 elif selection_v3:
-                    tokens = answer_model.stream_selection_v3(messages, schema, stats=generation)
+                    if synthesis_enabled:
+                        yield event({"type": "stage", "stage": "selecting",
+                                     "message": "Selecting verified legal sources with Qwen 4B LoRA…"})
+                    tokens = (answer_model.stream_selection_v3(messages, schema, stats=generation, lora_scale=1.0)
+                              if lora_active else answer_model.stream_selection_v3(messages, schema, stats=generation))
                 else:
                     tokens = answer_model.stream(body.question, evidence, stats=generation)
                 for token in tokens:
@@ -380,14 +393,65 @@ def create_app(database_path=None, project_root=ROOT):
                     raise DraftProtocolError('The model reached its output limit; its incomplete draft was withheld')
                 if generation.get('finish_reason') != 'stop' or not generation.get('stream_completed'):
                     raise DraftProtocolError('The model did not confirm a complete response; its draft was withheld')
+
+                synthesized = False
+                synth_stats = None
+                already_streamed = False
                 if cited_preview:
                     content, checked = qwen_preview.render(content, evidence)
                     outside = False
                     insufficient = not checked['cited_identifiers']
                 elif selection_v3:
-                    content, checked, v3_status = qwen_selection_v3_service.render(content, evidence, v3_source_input)
+                    extracted = qwen_selection_v3_service.extract_selection(content, evidence, v3_source_input)
+                    v3_status = extracted["status"]
+                    final_sources = extracted["annotated_sources"]
                     outside = v3_status == 'outside_collection'
                     insufficient = v3_status == 'insufficient_evidence'
+                    yield event({**base_sources_event, "sources": final_sources})
+                    if outside:
+                        content = (qwen_selection_v3_service.render_outside_collection()
+                                   if synthesis_enabled else extracted["fallback_markdown"])
+                        checked = extracted["fallback_checked"]
+                    elif synthesis_enabled:
+                        synth_messages = qwen_selection_v3_service.build_synthesis_messages(
+                            body.question, v3_status, extracted["selected_sources"], extracted["review_topics"],
+                        )
+                        yield event({"type": "stage", "stage": "synthesizing",
+                                     "message": "Writing answer grounded in selected sources…"})
+                        synth_stats = {}
+                        prose_chunks = []
+                        try:
+                            prose_stream = answer_model.stream_prose(
+                                synth_messages, max_tokens=450, stats=synth_stats,
+                                lora_scale=(0.0 if lora_active else None),
+                            )
+                            for chunk in prose_stream:
+                                prose_chunks.append(chunk)
+                                yield event({"type": "token", "text": chunk})
+                            already_streamed = True
+                            raw_prose = "".join(prose_chunks)
+                            if (synth_stats.get("finish_reason") not in ("stop", "length")
+                                    or not synth_stats.get("stream_completed")):
+                                raise AnswerUnavailable("Stage 2 synthesis did not complete cleanly")
+                            content, checked, used_fallback = qwen_selection_v3_service.validate_synthesized_prose(
+                                raw_prose, extracted["selected_sources"], v3_status,
+                                extracted["fallback_markdown"], extracted["fallback_checked"],
+                            )
+                            if used_fallback:
+                                yield event({"type": "replace", "text": content})
+                            else:
+                                synthesized = True
+                                if content != raw_prose:
+                                    yield event({"type": "replace", "text": content})
+                        except AnswerUnavailable:
+                            content = extracted["fallback_markdown"]
+                            checked = extracted["fallback_checked"]
+                            if prose_chunks:
+                                yield event({"type": "replace", "text": content})
+                                already_streamed = True
+                    else:
+                        content = extracted["fallback_markdown"]
+                        checked = extracted["fallback_checked"]
                 else:
                     content, structured = render_draft(content, evidence)
                     checked = citation_check(content, evidence)
@@ -399,14 +463,20 @@ def create_app(database_path=None, project_root=ROOT):
                 done = {"type": "done", "citation_check": checked,
                              "outside_collection": outside, "insufficient_evidence": insufficient,
                              "protocol": answer_protocol, "quotations_match_excerpts": True,
+                             "synthesized": synthesized,
                              "generation": generation,
+                             **({"synthesis_generation": synth_stats} if synth_stats else {}),
                              "model": declared_alias if (selection_v3 and declared_alias) else (
                                  qwen_preview.MODEL_SOURCE if cited_preview else
                                  "Local Qwen; pretrained, not legally fine-tuned by this project")}
-                yield event({"type": "token", "text": content})
+                if not already_streamed:
+                    yield event({"type": "token", "text": content})
                 if ((checked['identifiers_valid'] and checked['section_numbers_anchored']) or unsupported):
                     with answer_cache_lock:
-                        answer_cache[cache_key] = {'at': time.monotonic(), 'content': content, 'done': done}
+                        answer_cache[cache_key] = {
+                            'at': time.monotonic(), 'content': content,
+                            'done': done, 'sources': final_sources,
+                        }
                         while len(answer_cache) > 4:
                             answer_cache.popitem(last=False)
                 yield event(done)

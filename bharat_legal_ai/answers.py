@@ -129,9 +129,12 @@ class LocalAnswerModel:
         try:
             with self._open_loopback(self.base_url + '/v1/models', timeout=2) as response:
                 data = json.load(response)
-            return {'available': True, 'models': [item['id'] for item in data.get('data', [])],
-                    'training': 'Publisher-pretrained instruction model; retrieved source context, no project legal fine-tuning.',
-                    'local_only': True}
+            models = [item['id'] for item in data.get('data', [])]
+            has_lora = any('lora' in m.lower() for m in models)
+            training = ('Qwen3.5-4B with project-trained consumer-law evidence-selection LoRA adapter (loopback only).'
+                        if has_lora else
+                        'Publisher-pretrained instruction model; retrieved source context, no project legal fine-tuning.')
+            return {'available': True, 'models': models, 'training': training, 'local_only': True}
         except (OSError, ValueError):
             return {'available': False, 'reason': 'Start the prepared local answer model with npm run start:llm', 'local_only': True}
 
@@ -141,20 +144,29 @@ class LocalAnswerModel:
     def stream_selection(self, messages, schema, stats=None):
         return self._stream(messages, schema, 96, stats)
 
-    def stream_selection_v3(self, messages, schema, stats=None):
-        return self._stream(messages, schema, 128, stats, temperature=0.0, top_k=1, preserve_schema_order=True)
+    def stream_selection_v3(self, messages, schema, stats=None, *, lora_scale=None):
+        return self._stream(messages, schema, 128, stats, temperature=0.0, top_k=1,
+                            preserve_schema_order=True, lora_scale=lora_scale)
 
-    def _stream(self, messages, schema, max_tokens, stats, *, temperature=0.1, top_k=None, preserve_schema_order=False):
+    def stream_prose(self, messages, max_tokens=450, stats=None, *, temperature=0.15, lora_scale=None):
+        return self._stream(messages, None, max_tokens, stats, temperature=temperature,
+                            preserve_schema_order=False, lora_scale=lora_scale)
+
+    def _stream(self, messages, schema, max_tokens, stats, *, temperature=0.1, top_k=None,
+                preserve_schema_order=False, lora_scale=None):
         if not self.lock.acquire(blocking=False):
             raise AnswerUnavailable('Another answer is being drafted on this CPU. Please wait and retry.')
         try:
             run_stats = {} if stats is None else stats
             payload = {'messages': messages, 'stream': True, 'temperature': temperature,
                        'max_tokens': max_tokens, 'stream_options': {'include_usage': True},
-                       'response_format': {'type': 'json_schema', 'schema': schema},
                        'chat_template_kwargs': {'enable_thinking': False}}
+            if schema is not None:
+                payload['response_format'] = {'type': 'json_schema', 'schema': schema}
             if top_k is not None:
                 payload['top_k'] = top_k
+            if lora_scale is not None:
+                payload['lora'] = [{'id': 0, 'scale': float(lora_scale)}]
             raw_body = (serialize_selection_request_v2(payload) if preserve_schema_order
                         else json.dumps(payload).encode())
             request = urllib.request.Request(self.base_url + '/v1/chat/completions',
